@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lawmindadvocates.in/sitemap.xml

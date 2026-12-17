@@ -4,7 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LawMind Legal Services</title>
-<meta name="claude:search" content="Trilingual (English, Marathi, Hindi) website of an advocate's law office, LawMind Legal Services. Visitors accept a Bar Council disclaimer, then see the advocate's qualifications, areas of practice, office hours, an appointment request form that sends to WhatsApp, a daily legal-awareness blog, law updates and office contact. Navy and gold law firm homepage with a scales-of-justice illustration.">
+<meta name="claude:search" content="Trilingual (English, Marathi, Hindi) website of an advocate's law office, LawMind Legal Services. Visitors accept a Bar Council disclaimer, then see the advocate's qualifications, areas of practice, office hours, an appointment request form that sends to WhatsApp, a daily legal-awareness blog with topic filters and shareable article links, law updates, FAQ, document checklists and office contact. Navy and gold law firm homepage with a scales-of-justice illustration.">
+<meta name="description" content="LawMind Legal Services – Adv. Vijaykant Upadhyay, advocate at Nallasopara West, Palghar. Civil, co-operative housing society, family, cheque bounce and bank recovery (DRT) matters. Office hours 7–11 PM; online consultation by appointment.">
+<link rel="canonical" href="https://lawmindadvocates.in/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LawMind Legal Services">
+<meta property="og:title" content="LawMind Legal Services – Adv. Vijaykant Upadhyay">
+<meta property="og:description" content="Advocate at Nallasopara West, Palghar. Civil, housing society, family, cheque bounce and bank recovery matters. Legal-awareness blog in English, मराठी, हिंदी.">
+<meta property="og:url" content="https://lawmindadvocates.in/">
+<meta property="og:image" content="https://lawmindadvocates.in/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0f1f3d">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LegalService","name":"LawMind Legal Services","url":"https://lawmindadvocates.in/","image":"https://lawmindadvocates.in/og.png","telephone":"+91-9967823430","email":"Lawmind@myyahoo.com","founder":{"@type":"Person","name":"Adv. Vijaykant Upadhyay"},"address":{"@type":"PostalAddress","streetAddress":"Shop No. 229, Satyam Shivam Shopping Complex, Near Nallasopara Station, Platform No. 1","addressLocality":"Nallasopara West","addressRegion":"Maharashtra","postalCode":"401203","addressCountry":"IN"},"areaServed":["Vasai","Nallasopara","Virar","Palghar","Mumbai"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -72,7 +86,7 @@ nav a.bk{background:var(--gold);color:var(--navy);font-weight:700;border-radius:
     </a>
     <div class="hr">
       <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="mr">मराठी</button><button type="button" data-l="hi">हिंदी</button></div>
-      <nav class="scroll" aria-label="Sections"><a href="#about" data-t="n_adv"></a><a href="#practice" data-t="n_prac"></a><a href="#blog" data-t="n_blog"></a><a href="#updates" data-t="n_upd"></a><a href="#contact" data-t="n_con"></a><a class="bk" href="#appointment" data-t="n_appt"></a></nav>
+      <nav class="scroll" aria-label="Sections"><a href="#about" data-t="n_adv"></a><a href="#practice" data-t="n_prac"></a><a href="#blog" data-t="n_blog"></a><a href="#updates" data-t="n_upd"></a><a href="#faq" data-t="n_faq"></a><a href="#contact" data-t="n_con"></a><a class="bk" href="#appointment" data-t="n_appt"></a></nav>
     </div>
   </div>
 </header>
@@ -251,12 +265,19 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
 .post ul{margin:0 0 12px;padding-left:20px}
 .post li{margin-bottom:6px}
 .post .src{font-size:14px;color:var(--mut)}
+.post.hl{box-shadow:0 0 0 3px var(--gold)}
+.post .cl{background:none;border:0;padding:8px 0;min-height:40px;font:600 14px var(--sans);color:var(--mut);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.flt button{min-height:40px;padding:6px 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px var(--sans);border-radius:20px;cursor:pointer}
+.flt button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.flt button:focus-visible,.post .cl:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .more{margin-top:24px;min-height:46px;padding:10px 22px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:600 16px var(--sans);border-radius:3px;cursor:pointer}
 </style>
 <section id="blog" style="background:var(--soft)">
   <div class="wrap">
     <h2 data-t="b_h"></h2>
     <p class="lead" data-t="b_lead"></p>
+    <div class="flt" id="flt" role="group" aria-label="Topics"></div>
     <div class="bg" id="bg"></div>
     <button class="more" id="more" type="button" hidden data-t="b_more"></button>
   </div>
@@ -275,6 +296,30 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
     <h2 data-t="u_h"></h2>
     <p class="lead" data-t="u_lead"></p>
     <ol class="ul" id="ul"></ol>
+  </div>
+</section>
+
+<style>
+.fq{margin-top:24px;border-top:1px solid var(--line)}
+.fq details{border-bottom:1px solid var(--line)}
+.fq summary{cursor:pointer;font-weight:700;padding:16px 0;min-height:48px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}
+.fq details[open] summary::after{content:"–"}
+.fq p{margin:0 0 16px;color:var(--ink)}
+.ck{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px;margin-top:24px}
+.ck div{border:1px solid var(--line);border-top:3px solid var(--gold);padding:20px;background:var(--bg)}
+.ck h4{font:700 21px/1.25 var(--serif);margin:0 0 10px}
+.ck ul{margin:0;padding-left:20px}.ck li{margin-bottom:6px;text-align:justify}
+.ck small{display:block;margin-top:10px;color:var(--mut);font-size:13.5px}
+</style>
+<section id="faq" style="background:var(--soft)">
+  <div class="wrap">
+    <h2 data-t="fq_h"></h2>
+    <div class="fq" id="fq"></div>
+    <h3 style="margin-top:44px" data-t="ck_h"></h3>
+    <p class="lead" data-t="ck_lead"></p>
+    <div class="ck" id="ck"></div>
   </div>
 </section>
 
@@ -326,7 +371,7 @@ p_h:"Areas of practice",p_courts:"Courts &amp; forums",
 ap_h:"Request an appointment",ap_lead:"Fill in the details and tap the button. Your request opens in WhatsApp, addressed to the office, for you to send.",l_nm:"Full name",l_ph:"Mobile number",l_mt:"Nature of matter",l_dt:"Preferred date",l_md:"Consultation mode",m1:"Office visit",m2:"Online – video",m3:"Online – phone",l_br:"Brief description (optional)",br_ph:"Court, case number if any, and a short note on the issue",send:"Send request on WhatsApp",hw_h:"How it works",
 steps:[["Send your request","Your details reach the office on WhatsApp at +91 99678 23430."],["Confirmation","The office replies with an available slot and the consultation terms."],["Share papers","For online consultations, send your case papers (PDF) at least 48 hours before the slot."],["Consultation","Meet at the office between 7 and 11 PM, or join the video or phone call at the confirmed time."]],
 ap_note:"Please do not send confidential documents until your appointment is confirmed. Sending a request does not create an advocate–client relationship.",e_pre:"Please enter ",e_nm:"your name",e_ph:"a 10-digit mobile number",e_and:" and ",
-b_h:"Blog – know the law",b_lead:"Short legal-awareness notes, added regularly. They give general information only and are not legal advice for any particular case.",b_read:"Read the article",b_law:"Law",b_more:"Show older articles",b_none:"Articles could not be loaded. Please refresh the page.",
+n_faq:"FAQ",fq_h:"Frequently asked questions",ck_h:"Document checklists",ck_lead:"Documents commonly needed in some frequent matters. Requirements can differ from case to case.",ck_note:"General list only; the court or authority may ask for more.",b_all:"All",b_copy:"Copy link",b_copied:"Link copied",b_h:"Blog – know the law",b_lead:"Short legal-awareness notes, added regularly. They give general information only and are not legal advice for any particular case.",b_read:"Read the article",b_law:"Law",b_more:"Show older articles",b_none:"Articles could not be loaded. Please refresh the page.",
 u_h:"Law updates",u_lead:"Changes in the law that affect matters handled at this office.",
 c_h:"Office &amp; contact",c_addr:"Office address",c_addrv:"Shop No. 229, Satyam Shivam Shopping Complex, Near Nallasopara Station, Platform No. 1, Nallasopara West, Dist. Palghar – 401203, Maharashtra",c_map:"Open in Google Maps",c_mob:"Mobile",c_mail:"Email",
 f_db:"Disclaimer:",f_d:"As per the rules of the Bar Council of India, advocates are not permitted to solicit work or advertise. The information on this website is true and genuine, is for general information only, and does not constitute legal advice or create an advocate–client relationship.",f_pb:"Privacy:",f_p:"This website does not store the details you type in the appointment form. They go only into the WhatsApp message you choose to send, and are used only to respond to your request."},
@@ -338,7 +383,7 @@ p_h:"कार्यक्षेत्र",p_courts:"न्यायालये
 ap_h:"भेटीची वेळ मागा",ap_lead:"माहिती भरा आणि बटण दाबा. तुमची विनंती कार्यालयाच्या WhatsApp वर पाठवण्यासाठी तयार होऊन उघडेल.",l_nm:"पूर्ण नाव",l_ph:"मोबाइल क्रमांक",l_mt:"प्रकरणाचा प्रकार",l_dt:"सोयीची तारीख",l_md:"सल्ल्याची पद्धत",m1:"कार्यालयात भेट",m2:"ऑनलाइन – व्हिडिओ",m3:"ऑनलाइन – फोन",l_br:"थोडक्यात माहिती (ऐच्छिक)",br_ph:"न्यायालय, प्रकरण क्रमांक असल्यास, आणि समस्येबद्दल थोडक्यात",send:"WhatsApp वर विनंती पाठवा",hw_h:"प्रक्रिया",
 steps:[["विनंती पाठवा","तुमची माहिती +91 99678 23430 या WhatsApp क्रमांकावर कार्यालयाला मिळते."],["निश्चिती","कार्यालय उपलब्ध वेळ आणि सल्ल्याच्या अटी कळवते."],["कागदपत्रे पाठवा","ऑनलाइन सल्ल्यासाठी, ठरलेल्या वेळेच्या किमान 48 तास आधी प्रकरणाची कागदपत्रे (PDF) पाठवा."],["सल्ला","सायं. 7 ते रात्री 11 दरम्यान कार्यालयात भेटा, किंवा ठरलेल्या वेळी व्हिडिओ/फोन कॉलवर जोडा."]],
 ap_note:"भेट निश्चित होईपर्यंत गोपनीय कागदपत्रे पाठवू नका. विनंती पाठवल्याने वकील–पक्षकार संबंध निर्माण होत नाही.",e_pre:"कृपया ",e_nm:"तुमचे नाव",e_ph:"10 अंकी मोबाइल क्रमांक",e_and:" आणि ",e_post:" भरा.",
-b_h:"ब्लॉग – कायदा जाणून घ्या",b_lead:"नियमितपणे प्रसिद्ध होणाऱ्या कायदेविषयक जागृतीपर छोट्या नोंदी. या केवळ सर्वसाधारण माहितीसाठी आहेत; कोणत्याही विशिष्ट प्रकरणासाठी कायदेशीर सल्ला नाहीत.",b_read:"संपूर्ण लेख वाचा",b_law:"कायदा",b_more:"जुने लेख पाहा",b_none:"लेख लोड होऊ शकले नाहीत. कृपया पान रिफ्रेश करा.",
+n_faq:"प्रश्नोत्तरे",fq_h:"नेहमी विचारले जाणारे प्रश्न",ck_h:"कागदपत्रांची यादी",ck_lead:"काही नेहमीच्या प्रकरणांत सामान्यतः लागणारी कागदपत्रे. प्रत्येक प्रकरणानुसार आवश्यकता वेगळी असू शकते.",ck_note:"ही केवळ सर्वसाधारण यादी आहे; न्यायालय किंवा प्राधिकारी अधिक कागदपत्रे मागू शकतात.",b_all:"सर्व",b_copy:"लिंक कॉपी करा",b_copied:"लिंक कॉपी झाली",b_h:"ब्लॉग – कायदा जाणून घ्या",b_lead:"नियमितपणे प्रसिद्ध होणाऱ्या कायदेविषयक जागृतीपर छोट्या नोंदी. या केवळ सर्वसाधारण माहितीसाठी आहेत; कोणत्याही विशिष्ट प्रकरणासाठी कायदेशीर सल्ला नाहीत.",b_read:"संपूर्ण लेख वाचा",b_law:"कायदा",b_more:"जुने लेख पाहा",b_none:"लेख लोड होऊ शकले नाहीत. कृपया पान रिफ्रेश करा.",
 u_h:"कायद्यातील बदल",u_lead:"या कार्यालयात हाताळल्या जाणाऱ्या प्रकरणांवर परिणाम करणारे कायद्यातील बदल.",
 c_h:"कार्यालय व संपर्क",c_addr:"कार्यालयाचा पत्ता",c_addrv:"दुकान क्र. 229, सत्यम शिवम शॉपिंग कॉम्प्लेक्स, नालासोपारा स्टेशनजवळ, प्लॅटफॉर्म क्र. 1, नालासोपारा (पश्चिम), जि. पालघर – 401203, महाराष्ट्र",c_map:"Google Maps मध्ये उघडा",c_mob:"मोबाइल",c_mail:"ईमेल",
 f_db:"अस्वीकरण:",f_d:"भारतीय विधिज्ञ परिषदेच्या नियमांनुसार वकिलांना काम मागण्याची किंवा जाहिरात करण्याची परवानगी नाही. या संकेतस्थळावरील माहिती खरी व अचूक असून केवळ सर्वसाधारण माहितीसाठी आहे; ती कायदेशीर सल्ला नाही आणि त्यातून वकील–पक्षकार संबंध निर्माण होत नाही.",f_pb:"गोपनीयता:",f_p:"भेटीच्या अर्जात तुम्ही भरलेली माहिती हे संकेतस्थळ साठवत नाही. ती फक्त तुम्ही पाठवायचे ठरवलेल्या WhatsApp संदेशात जाते आणि केवळ तुमच्या विनंतीला उत्तर देण्यासाठी वापरली जाते."},
@@ -350,7 +395,7 @@ p_h:"कार्यक्षेत्र",p_courts:"न्यायालय �
 ap_h:"अपॉइंटमेंट का अनुरोध करें",ap_lead:"विवरण भरें और बटन दबाएँ। आपका अनुरोध कार्यालय के WhatsApp पर भेजने के लिए तैयार होकर खुलेगा।",l_nm:"पूरा नाम",l_ph:"मोबाइल नंबर",l_mt:"मामले का प्रकार",l_dt:"सुविधाजनक तारीख़",l_md:"परामर्श का तरीक़ा",m1:"कार्यालय में मुलाक़ात",m2:"ऑनलाइन – वीडियो",m3:"ऑनलाइन – फ़ोन",l_br:"संक्षिप्त विवरण (वैकल्पिक)",br_ph:"न्यायालय, केस नंबर यदि हो, और समस्या के बारे में संक्षेप में",send:"WhatsApp पर अनुरोध भेजें",hw_h:"प्रक्रिया",
 steps:[["अनुरोध भेजें","आपका विवरण +91 99678 23430 पर WhatsApp के ज़रिए कार्यालय तक पहुँचता है।"],["पुष्टि","कार्यालय उपलब्ध समय और परामर्श की शर्तें बताता है।"],["दस्तावेज़ भेजें","ऑनलाइन परामर्श के लिए, तय समय से कम से कम 48 घंटे पहले केस के दस्तावेज़ (PDF) भेजें।"],["परामर्श","शाम 7 से रात 11 बजे के बीच कार्यालय में मिलें, या तय समय पर वीडियो/फ़ोन कॉल से जुड़ें।"]],
 ap_note:"अपॉइंटमेंट की पुष्टि होने तक गोपनीय दस्तावेज़ न भेजें। अनुरोध भेजने से अधिवक्ता–मुवक्किल संबंध नहीं बनता।",e_pre:"कृपया ",e_nm:"अपना नाम",e_ph:"10 अंकों का मोबाइल नंबर",e_and:" और ",e_post:" भरें।",
-b_h:"ब्लॉग – क़ानून जानें",b_lead:"नियमित रूप से जोड़े जाने वाले क़ानूनी जागरूकता के छोटे लेख। ये केवल सामान्य जानकारी के लिए हैं; किसी विशेष मामले के लिए क़ानूनी सलाह नहीं हैं।",b_read:"पूरा लेख पढ़ें",b_law:"क़ानून",b_more:"पुराने लेख देखें",b_none:"लेख लोड नहीं हो सके। कृपया पेज रीफ़्रेश करें।",
+n_faq:"सवाल-जवाब",fq_h:"अक्सर पूछे जाने वाले प्रश्न",ck_h:"दस्तावेज़ों की सूची",ck_lead:"कुछ आम मामलों में आमतौर पर ज़रूरी दस्तावेज़। हर मामले में आवश्यकता अलग हो सकती है।",ck_note:"यह केवल सामान्य सूची है; न्यायालय या प्राधिकारी और दस्तावेज़ माँग सकते हैं।",b_all:"सभी",b_copy:"लिंक कॉपी करें",b_copied:"लिंक कॉपी हो गया",b_h:"ब्लॉग – क़ानून जानें",b_lead:"नियमित रूप से जोड़े जाने वाले क़ानूनी जागरूकता के छोटे लेख। ये केवल सामान्य जानकारी के लिए हैं; किसी विशेष मामले के लिए क़ानूनी सलाह नहीं हैं।",b_read:"पूरा लेख पढ़ें",b_law:"क़ानून",b_more:"पुराने लेख देखें",b_none:"लेख लोड नहीं हो सके। कृपया पेज रीफ़्रेश करें।",
 u_h:"क़ानूनी अपडेट",u_lead:"इस कार्यालय में संभाले जाने वाले मामलों को प्रभावित करने वाले क़ानूनी बदलाव।",
 c_h:"कार्यालय और संपर्क",c_addr:"कार्यालय का पता",c_addrv:"दुकान नं. 229, सत्यम शिवम शॉपिंग कॉम्प्लेक्स, नालासोपारा स्टेशन के पास, प्लेटफ़ॉर्म नं. 1, नालासोपारा (पश्चिम), ज़िला पालघर – 401203, महाराष्ट्र",c_map:"Google Maps में खोलें",c_mob:"मोबाइल",c_mail:"ईमेल",
 f_db:"अस्वीकरण:",f_d:"बार काउंसिल ऑफ इंडिया के नियमों के अनुसार अधिवक्ताओं को काम माँगने या विज्ञापन करने की अनुमति नहीं है। इस वेबसाइट की जानकारी सत्य और वास्तविक है, केवल सामान्य जानकारी के लिए है, और यह न तो क़ानूनी सलाह है न इससे अधिवक्ता–मुवक्किल संबंध बनता है।",f_pb:"गोपनीयता:",f_p:"अपॉइंटमेंट फ़ॉर्म में भरी गई जानकारी यह वेबसाइट संग्रहीत नहीं करती। वह केवल उस WhatsApp संदेश में जाती है जिसे आप भेजना चुनते हैं, और केवल आपके अनुरोध का उत्तर देने के लिए उपयोग होती है।"}
@@ -372,23 +417,36 @@ en:[["1 July 2024","New criminal laws in force","The Bharatiya Nyaya Sanhita, Bh
 mr:[["1 जुलै 2024","नवीन फौजदारी कायदे लागू","भारतीय न्याय संहिता, भारतीय नागरिक सुरक्षा संहिता आणि भारतीय साक्ष्य अधिनियम यांनी IPC, CrPC आणि भारतीय पुरावा कायद्याची जागा घेतली. उदा., दंडाधिकाऱ्यांमार्फत पोलीस तपासासाठीचा अर्ज आता BNSS कलम 175(3) अंतर्गत केला जातो (पूर्वी CrPC कलम 156(3))."],["2019","गृहनिर्माण संस्थांसाठी स्वतंत्र प्रकरण","महाराष्ट्र सहकारी संस्था अधिनियम, 1960 मध्ये सहकारी गृहनिर्माण संस्थांसाठी विशेष तरतुदी असलेले प्रकरण XIII-B समाविष्ट करण्यात आले."],["2017","महाराष्ट्रात स्थावर संपदा नियमन","स्थावर संपदा (विनियमन व विकास) अधिनियम, 2016 अंतर्गत महारेरा कार्यरत झाले; नोंदणीकृत प्रकल्पांच्या प्रवर्तकांविरुद्ध खरेदीदारांच्या तक्रारी ते हाताळते."],["2015","चेक बाऊन्स प्रकरण कुठे दाखल करावे","परक्राम्य संलेख अधिनियमात दुरुस्ती होऊन, कलम 138 च्या तक्रारी चेक घेणाऱ्याची बँक शाखा जिथे आहे तिथे दाखल करण्याची तरतूद झाली."]],
 hi:[["1 जुलाई 2024","नए आपराधिक क़ानून लागू","भारतीय न्याय संहिता, भारतीय नागरिक सुरक्षा संहिता और भारतीय साक्ष्य अधिनियम ने IPC, CrPC और भारतीय साक्ष्य अधिनियम का स्थान लिया। उदाहरण के लिए, मजिस्ट्रेट के माध्यम से पुलिस जाँच का आवेदन अब BNSS की धारा 175(3) के तहत होता है (पहले CrPC की धारा 156(3))।"],["2019","हाउसिंग सोसाइटियों के लिए अलग अध्याय","महाराष्ट्र सहकारी संस्था अधिनियम, 1960 में सहकारी आवास संस्थाओं के लिए विशेष प्रावधानों वाला अध्याय XIII-B जोड़ा गया।"],["2017","महाराष्ट्र में रियल एस्टेट नियमन","रियल एस्टेट (विनियमन और विकास) अधिनियम, 2016 के तहत महारेरा ने काम शुरू किया; यह पंजीकृत परियोजनाओं के प्रमोटरों के विरुद्ध आवंटियों की शिकायतें सुनता है।"],["2015","चेक बाउंस का मामला कहाँ दायर करें","परक्राम्य लिखत अधिनियम में संशोधन कर प्रावधान किया गया कि धारा 138 की शिकायतें वहाँ दायर हों जहाँ चेक पाने वाले की बैंक शाखा है।"]]};
 
+const CATS={"en": {"housing": "Housing societies", "civil": "Civil", "banking": "Banking", "family": "Family", "other": "Other"}, "mr": {"housing": "गृहनिर्माण संस्था", "civil": "दिवाणी", "banking": "बँकिंग", "family": "कौटुंबिक", "other": "इतर"}, "hi": {"housing": "हाउसिंग सोसाइटी", "civil": "दीवानी", "banking": "बैंकिंग", "family": "पारिवारिक", "other": "अन्य"}};
+const FAQ={"en": [["What should I bring to the first meeting?", "All papers connected with the matter – agreements, notices, court papers, receipts and letters – along with identity proof and a short written note of the events in date order. Please carry originals for reference and a set of copies."], ["How does an online consultation work?", "Send a request through the appointment form. The office replies on WhatsApp with an available slot and the consultation terms. For online consultations, send your papers as PDF at least 48 hours before the slot, then join the video or phone call at the confirmed time."], ["Can I get legal advice directly on WhatsApp?", "Advice depends on the documents and full facts, so it is given only in a scheduled consultation. The WhatsApp number is meant for appointment requests."], ["Will my information be kept confidential?", "Yes. Communications made to an advocate in the course of professional engagement are protected by law (Section 132, Bharatiya Sakshya Adhiniyam, 2023), and papers shared are kept confidential."], ["Are the blog articles legal advice?", "No. They explain the general law for awareness. The right course in any matter depends on its own facts and documents, and laws can change."], ["Which areas are covered?", "Matters in Vasai, Nallasopara, Virar and Palghar district, and before forums in Mumbai including the Debts Recovery Tribunals and the Bombay High Court."]], "mr": [["पहिल्या भेटीला काय घेऊन यावे?", "प्रकरणाशी संबंधित सर्व कागदपत्रे – करारनामे, नोटिसा, न्यायालयीन कागदपत्रे, पावत्या व पत्रव्यवहार – तसेच ओळखपत्र आणि घटनाक्रम तारखेनुसार लिहिलेली छोटी टिपणी. संदर्भासाठी मूळ कागदपत्रे आणि त्यांच्या प्रती सोबत आणाव्यात."], ["ऑनलाइन सल्ला कसा होतो?", "भेटीच्या अर्जाद्वारे विनंती पाठवा. कार्यालय WhatsApp वर उपलब्ध वेळ आणि सल्ल्याच्या अटी कळवते. ऑनलाइन सल्ल्यासाठी ठरलेल्या वेळेच्या किमान 48 तास आधी कागदपत्रे PDF स्वरूपात पाठवा आणि ठरलेल्या वेळी व्हिडिओ किंवा फोन कॉलवर जोडा."], ["WhatsApp वर थेट कायदेशीर सल्ला मिळेल का?", "सल्ला कागदपत्रे आणि संपूर्ण तथ्यांवर अवलंबून असतो, म्हणून तो केवळ ठरलेल्या भेटीतच दिला जातो. WhatsApp क्रमांक भेटीच्या विनंतीसाठी आहे."], ["माझी माहिती गोपनीय ठेवली जाईल का?", "होय. व्यावसायिक कामकाजादरम्यान वकिलांना केलेला संवाद कायद्याने संरक्षित आहे (कलम 132, भारतीय साक्ष्य अधिनियम, 2023), आणि दिलेली कागदपत्रे गोपनीय ठेवली जातात."], ["ब्लॉगमधील लेख म्हणजे कायदेशीर सल्ला आहे का?", "नाही. ते जागृतीसाठी सर्वसाधारण कायदा समजावतात. कोणत्याही प्रकरणातील योग्य मार्ग त्या प्रकरणातील तथ्ये व कागदपत्रांवर अवलंबून असतो, आणि कायदे बदलू शकतात."], ["कोणत्या भागातील प्रकरणे हाताळली जातात?", "वसई, नालासोपारा, विरार आणि पालघर जिल्ह्यातील प्रकरणे, तसेच कर्ज वसुली न्यायाधिकरणे व मुंबई उच्च न्यायालयासह मुंबईतील न्यायिक मंचांसमोरील प्रकरणे."]], "hi": [["पहली मुलाक़ात में क्या लेकर आएँ?", "मामले से जुड़े सभी काग़ज़ – अनुबंध, नोटिस, अदालती काग़ज़, रसीदें और पत्राचार – साथ में पहचान पत्र और घटनाओं का तारीख़वार छोटा लिखित विवरण। संदर्भ के लिए मूल दस्तावेज़ और उनकी प्रतियाँ साथ लाएँ।"], ["ऑनलाइन परामर्श कैसे होता है?", "अपॉइंटमेंट फ़ॉर्म से अनुरोध भेजें। कार्यालय WhatsApp पर उपलब्ध समय और परामर्श की शर्तें बताता है। ऑनलाइन परामर्श के लिए तय समय से कम से कम 48 घंटे पहले दस्तावेज़ PDF में भेजें और तय समय पर वीडियो या फ़ोन कॉल से जुड़ें।"], ["क्या WhatsApp पर सीधे क़ानूनी सलाह मिल सकती है?", "सलाह दस्तावेज़ों और पूरे तथ्यों पर निर्भर करती है, इसलिए वह केवल तय परामर्श में दी जाती है। WhatsApp नंबर अपॉइंटमेंट के अनुरोध के लिए है।"], ["क्या मेरी जानकारी गोपनीय रहेगी?", "हाँ। पेशेवर कार्य के दौरान अधिवक्ता से किया गया संवाद क़ानून द्वारा संरक्षित है (धारा 132, भारतीय साक्ष्य अधिनियम, 2023), और दिए गए दस्तावेज़ गोपनीय रखे जाते हैं।"], ["क्या ब्लॉग के लेख क़ानूनी सलाह हैं?", "नहीं। वे जागरूकता के लिए सामान्य क़ानून समझाते हैं। किसी भी मामले में सही रास्ता उसके अपने तथ्यों और दस्तावेज़ों पर निर्भर करता है, और क़ानून बदल सकते हैं।"], ["किन क्षेत्रों के मामले देखे जाते हैं?", "वसई, नालासोपारा, विरार और पालघर ज़िले के मामले, तथा ऋण वसूली अधिकरणों और बॉम्बे उच्च न्यायालय सहित मुंबई के मंचों के समक्ष मामले।"]]};
+const CK={"en": [["Deemed conveyance (MOFA s.11)", ["Application in the prescribed form, signed by the person authorised by the society's resolution", "Society registration certificate and list of members", "Copies of members' registered agreements for sale, with Index II", "7/12 extract or property card of the land", "Approved plans, Commencement Certificate and Occupancy Certificate (if issued)", "Copy of the notice to the promoter demanding conveyance, with proof of delivery", "Title documents and search report, if available"]], ["Cheque bounce complaint (NI Act s.138)", ["Original dishonoured cheque", "Bank's return memo showing the reason", "Copy of the demand notice, with postal receipts and proof of delivery", "Documents showing the debt or liability – agreement, invoices, ledger or messages", "If the payee is a company or firm: resolution or authority for the person filing", "Identity proof of the complainant"]], ["Mutual consent divorce (HMA s.13B)", ["Proof of marriage – marriage certificate, invitation card or photographs", "Identity and address proof of both spouses", "Details showing which court has jurisdiction (place of marriage or of residence)", "Details of separate residence for one year or more", "Written terms agreed between the spouses – alimony, stridhan and articles, custody and visitation of children", "Details of children, if any"]]], "mr": [["मानीव अभिहस्तांतरण (MOFA कलम 11)", ["विहित नमुन्यातील अर्ज, संस्थेच्या ठरावाद्वारे प्राधिकृत व्यक्तीच्या सहीने", "संस्था नोंदणी प्रमाणपत्र आणि सभासदांची यादी", "सभासदांच्या नोंदणीकृत विक्री करारनाम्यांच्या प्रती, सूची II सह", "जमिनीचा 7/12 उतारा किंवा मालमत्ता पत्रक", "मंजूर नकाशे, बांधकाम प्रारंभ प्रमाणपत्र आणि भोगवटा प्रमाणपत्र (दिले असल्यास)", "अभिहस्तांतरणाची मागणी करणाऱ्या प्रवर्तकाला दिलेल्या नोटिसीची प्रत, पोहोचीच्या पुराव्यासह", "मालकी हक्काची कागदपत्रे व शोध अहवाल, उपलब्ध असल्यास"]], ["चेक बाऊन्स तक्रार (परक्राम्य संलेख अधिनियम कलम 138)", ["न वटलेला मूळ चेक", "कारण नमूद असलेला बँकेचा रिटर्न मेमो", "मागणी नोटिसीची प्रत, टपाल पावत्या व पोहोचीच्या पुराव्यासह", "कर्ज किंवा देयता दाखवणारी कागदपत्रे – करार, बिले, खातेवही किंवा संदेश", "चेक घेणारी कंपनी किंवा फर्म असल्यास: तक्रार दाखल करणाऱ्या व्यक्तीचा ठराव किंवा अधिकारपत्र", "तक्रारदाराचा ओळखीचा पुरावा"]], ["परस्पर संमतीने घटस्फोट (हिंदू विवाह कायदा कलम 13B)", ["विवाहाचा पुरावा – विवाह प्रमाणपत्र, लग्नपत्रिका किंवा छायाचित्रे", "दोघांचे ओळख व पत्त्याचे पुरावे", "कोणत्या न्यायालयाला अधिकारक्षेत्र आहे हे दाखवणारा तपशील (विवाहाचे किंवा राहण्याचे ठिकाण)", "एक वर्ष किंवा अधिक काळ वेगळे राहत असल्याचा तपशील", "पती-पत्नीमध्ये ठरलेल्या लेखी अटी – पोटगी, स्त्रीधन व वस्तू, मुलांचा ताबा व भेटीचा हक्क", "मुले असल्यास त्यांचा तपशील"]]], "hi": [["डीम्ड कन्वेयन्स (MOFA धारा 11)", ["निर्धारित प्रारूप में आवेदन, सोसाइटी के प्रस्ताव द्वारा अधिकृत व्यक्ति के हस्ताक्षर से", "सोसाइटी पंजीकरण प्रमाणपत्र और सदस्यों की सूची", "सदस्यों के पंजीकृत बिक्री अनुबंधों की प्रतियाँ, इंडेक्स II सहित", "ज़मीन का 7/12 उतारा या प्रॉपर्टी कार्ड", "स्वीकृत नक़्शे, कमेंसमेंट सर्टिफ़िकेट और ऑक्युपेंसी सर्टिफ़िकेट (यदि जारी हुआ हो)", "कन्वेयन्स की माँग करते हुए प्रमोटर को दिए नोटिस की प्रति, प्राप्ति के प्रमाण सहित", "स्वामित्व दस्तावेज़ और सर्च रिपोर्ट, यदि उपलब्ध हों"]], ["चेक बाउंस शिकायत (परक्राम्य लिखत अधिनियम धारा 138)", ["अनादरित मूल चेक", "कारण सहित बैंक का रिटर्न मेमो", "माँग नोटिस की प्रति, डाक रसीदों और प्राप्ति के प्रमाण सहित", "कर्ज़ या देनदारी दिखाने वाले दस्तावेज़ – अनुबंध, बिल, खाता-बही या संदेश", "यदि चेक पाने वाला कंपनी या फ़र्म है: शिकायत दायर करने वाले व्यक्ति का प्रस्ताव या प्राधिकार पत्र", "शिकायतकर्ता का पहचान प्रमाण"]], ["आपसी सहमति से तलाक़ (हिंदू विवाह अधिनियम धारा 13B)", ["विवाह का प्रमाण – विवाह प्रमाणपत्र, निमंत्रण पत्र या तस्वीरें", "दोनों पक्षों के पहचान और पते के प्रमाण", "किस न्यायालय का क्षेत्राधिकार है यह दिखाने वाला विवरण (विवाह या निवास का स्थान)", "एक वर्ष या अधिक समय से अलग रहने का विवरण", "पति-पत्नी के बीच तय लिखित शर्तें – भरण-पोषण राशि, स्त्रीधन व सामान, बच्चों की कस्टडी और मुलाक़ात", "बच्चे हों तो उनका विवरण"]]]};
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let lang='en',posts=null,showAll=false;
+let lang='en',posts=null,showAll=false,cat='all';
 try{const s=localStorage.getItem('lm_lang');if(T[s])lang=s}catch(e){}
 
 function renderPosts(){
   const box=$('bg'),t=T[lang];
+  const have=new Set((posts||[]).map(p=>p.cat||'other'));
+  $('flt').innerHTML=['all',...Object.keys(CATS.en).filter(c=>have.has(c))].map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cat}">${c==='all'?t.b_all:CATS[lang][c]}</button>`).join('');
   if(!posts){box.innerHTML='';return}
   if(!posts.length){box.innerHTML=`<p>${t.b_none}</p>`;$('more').hidden=true;return}
   const loc={en:'en-IN',mr:'mr-IN',hi:'hi-IN'}[lang];
-  const list=showAll?posts:posts.slice(0,6);
+  const pool=cat==='all'?posts:posts.filter(p=>(p.cat||'other')===cat);
+  const list=showAll?pool:pool.slice(0,6);
   box.innerHTML=list.map(p=>{const c=p[lang]||p.en,[y,m,d]=String(p.date).split('-').map(Number);
     const dt=y?new Date(y,m-1,d).toLocaleDateString(loc,{day:'numeric',month:'long',year:'numeric'}):'';
-    return `<article class="post"><div class="tg">${esc(c.tag)} · ${esc(dt)}</div><h3>${esc(c.t)}</h3><p>${esc(c.s)}</p><details><summary>${t.b_read}</summary><ul>${(c.b||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="src">${t.b_law}: ${esc(c.law)}</p></details></article>`}).join('');
-  $('more').hidden=showAll||posts.length<=6;
+    const id='post-'+String(p.id||'').replace(/[^a-z0-9-]/gi,'');
+    return `<article class="post" id="${id}"><div class="tg">${esc(c.tag)} · ${esc(dt)}</div><h3>${esc(c.t)}</h3><p>${esc(c.s)}</p><details><summary>${t.b_read}</summary><ul>${(c.b||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="src">${t.b_law}: ${esc(c.law)}</p></details><button type="button" class="cl" data-id="${id}">${t.b_copy}</button></article>`}).join('');
+  $('more').hidden=showAll||pool.length<=6;
 }
-
+function openHash(){
+  const m=location.hash.match(/^#(post-[a-z0-9-]+)$/i);if(!m||!posts)return;
+  if(!$(m[1])){cat='all';showAll=true;renderPosts()}
+  const el=$(m[1]);if(!el)return;
+  el.querySelector('details').open=true;el.classList.add('hl');
+  if($('gate').classList.contains('off'))el.scrollIntoView({block:'start'});
+}
 function apply(l){
   lang=l;const t=T[l];
   document.documentElement.lang=l;
@@ -403,6 +461,8 @@ function apply(l){
   $('steps').innerHTML=t.steps.map(s=>`<li><b>${s[0]}</b>${s[1]}</li>`).join('');
   $('ul').innerHTML=UPS[l].map(u=>`<li><time>${u[0]}</time><b>${u[1]}</b><p>${u[2]}</p></li>`).join('');
   $('err').textContent='';
+  $('fq').innerHTML=FAQ[l].map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+  $('ck').innerHTML=CK[l].map(c=>`<div><h4>${c[0]}</h4><ul>${c[1].map(x=>`<li>${x}</li>`).join('')}</ul><small>${t.ck_note}</small></div>`).join('');
   renderPosts();build();
   try{localStorage.setItem('lm_lang',l)}catch(e){}
 }
@@ -429,9 +489,14 @@ send.addEventListener('click',e=>{
   if(miss.length){e.preventDefault();$('err').textContent=t.e_pre+miss.join(t.e_and)+(t.e_post||'.');}
 });
 $('more').addEventListener('click',()=>{showAll=true;renderPosts()});
+$('flt').addEventListener('click',e=>{const b=e.target.closest('button[data-c]');if(!b)return;cat=b.dataset.c;showAll=false;renderPosts()});
+$('bg').addEventListener('click',e=>{const b=e.target.closest('.cl');if(!b)return;const url=location.origin+location.pathname+'#'+b.dataset.id;
+  const done=()=>{b.textContent=T[lang].b_copied;setTimeout(()=>{b.textContent=T[lang].b_copy},2000)};
+  try{navigator.clipboard.writeText(url).then(done,()=>{history.replaceState(null,'','#'+b.dataset.id);done()})}catch(err){history.replaceState(null,'','#'+b.dataset.id);done()}});
+addEventListener('hashchange',openHash);
 
 fetch('posts.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
-  posts=(Array.isArray(j.posts)?j.posts:[]).filter(p=>p&&p.en).sort((a,b)=>String(b.date).localeCompare(String(a.date)));renderPosts();
+  posts=(Array.isArray(j.posts)?j.posts:[]).filter(p=>p&&p.en).sort((a,b)=>String(b.date).localeCompare(String(a.date)));renderPosts();openHash();
 }).catch(()=>{posts=[];renderPosts()});
 
 apply(lang);
@@ -439,7 +504,7 @@ apply(lang);
 const gate=$('gate');let ok=false;
 try{ok=sessionStorage.getItem('lm_ok')==='1'}catch(e){}
 if(ok)gate.classList.add('off');else $('agree').focus();
-$('agree').addEventListener('click',()=>{gate.classList.add('off');try{sessionStorage.setItem('lm_ok','1')}catch(e){}});
+$('agree').addEventListener('click',()=>{gate.classList.add('off');try{sessionStorage.setItem('lm_ok','1')}catch(e){}openHash()});
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
