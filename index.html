@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LawMind Legal Services</title>
-<meta name="claude:search" content="Trilingual (English, Marathi, Hindi) website of an advocate's law office, LawMind Legal Services. Visitors accept a Bar Council disclaimer, then see the advocate's qualifications, areas of practice, office hours, an appointment request form that sends to WhatsApp, a daily legal-awareness blog with topic filters and shareable article links, law updates, FAQ, document checklists and office contact. Navy and gold law firm homepage with a scales-of-justice illustration.">
+<meta name="claude:search" content="Trilingual (English, Marathi, Hindi) website of an advocate's law office, LawMind Legal Services. Visitors accept a Bar Council disclaimer, then see the advocate's qualifications, areas of practice, office hours, an appointment request form that sends to WhatsApp, a private client feedback form that sends to WhatsApp, a daily legal-awareness blog with topic filters and shareable article links, law updates, FAQ, document checklists and office contact. Navy and gold law firm homepage with a scales-of-justice illustration.">
 <meta name="description" content="LawMind Legal Services – Adv. Vijaykant Upadhyay, advocate at Nallasopara West, Palghar. Civil, co-operative housing society, family, cheque bounce and bank recovery (DRT) matters. Office hours 7–11 PM; online consultation by appointment.">
 <link rel="canonical" href="https://lawmindadvocates.in/">
 <meta property="og:type" content="website">
@@ -324,6 +324,41 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
 </section>
 
 <style>
+#feedback .fbw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:24px;max-width:860px;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--gold);padding:24px}
+#feedback .w{grid-column:1/-1}
+#feedback label.f{display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:var(--ink)}
+#feedback input[type=text],#feedback textarea{width:100%;font:16px var(--sans);padding:11px 12px;min-height:46px;border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--ink)}
+#feedback textarea{min-height:110px;resize:vertical}
+#feedback input:focus-visible,#feedback textarea:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.stars{display:flex;gap:6px}
+.stars input{position:absolute;opacity:0;width:1px;height:1px}
+.stars label{font-size:34px;line-height:1;color:var(--line);cursor:pointer;padding:4px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center}
+.stars label.on{color:var(--gold)}
+.stars input:focus-visible+label{outline:3px solid var(--gold);border-radius:4px}
+#fbmsg{font-size:15px;margin:8px 0 0;min-height:1em;color:#b3261e}
+.fbnote{font-size:14px;color:var(--mut);margin:10px 0 0}
+@media(max-width:560px){#feedback .fbw{grid-template-columns:minmax(0,1fr);padding:18px}}
+</style>
+<section id="feedback">
+  <div class="wrap">
+    <h2 data-t="fb_h"></h2>
+    <p class="lead" data-t="fb_lead"></p>
+    <form class="fbw" id="fbf" novalidate>
+      <div class="w"><label class="f" id="fbrl" data-t="fb_rate"></label>
+        <div class="stars" role="radiogroup" aria-labelledby="fbrl" id="stars"></div></div>
+      <div><label class="f" for="fbn" data-t="fb_name"></label><input type="text" id="fbn" name="fbn" autocomplete="name"></div>
+      <div><label class="f" for="fbm" data-t="fb_matter"></label><input type="text" id="fbm" name="fbm"></div>
+      <div class="w"><label class="f" for="fbc" data-t="fb_comment"></label><textarea id="fbc" name="fbc"></textarea></div>
+      <div class="w"><a class="send" id="fbsend" href="https://wa.me/919967823430" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+        <span data-t="fb_send"></span></a>
+        <p id="fbmsg" role="alert"></p>
+        <p class="fbnote" data-t="fb_note"></p></div>
+    </form>
+  </div>
+</section>
+
+<style>
 #contact{background:var(--navy);color:#fff}
 #contact h2{color:#fff}
 .cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
@@ -371,7 +406,7 @@ p_h:"Areas of practice",p_courts:"Courts &amp; forums",
 ap_h:"Request an appointment",ap_lead:"Fill in the details and tap the button. Your request opens in WhatsApp, addressed to the office, for you to send.",l_nm:"Full name",l_ph:"Mobile number",l_mt:"Nature of matter",l_dt:"Preferred date",l_md:"Consultation mode",m1:"Office visit",m2:"Online – video",m3:"Online – phone",l_br:"Brief description (optional)",br_ph:"Court, case number if any, and a short note on the issue",send:"Send request on WhatsApp",hw_h:"How it works",
 steps:[["Send your request","Your details reach the office on WhatsApp at +91 99678 23430."],["Confirmation","The office replies with an available slot and the consultation terms."],["Share papers","For online consultations, send your case papers (PDF) at least 48 hours before the slot."],["Consultation","Meet at the office between 7 and 11 PM, or join the video or phone call at the confirmed time."]],
 ap_note:"Please do not send confidential documents until your appointment is confirmed. Sending a request does not create an advocate–client relationship.",e_pre:"Please enter ",e_nm:"your name",e_ph:"a 10-digit mobile number",e_and:" and ",
-n_faq:"FAQ",fq_h:"Frequently asked questions",ck_h:"Document checklists",ck_lead:"Documents commonly needed in some frequent matters. Requirements can differ from case to case.",ck_note:"General list only; the court or authority may ask for more.",b_all:"All",b_copy:"Copy link",b_copied:"Link copied",b_h:"Blog – know the law",b_lead:"Short legal-awareness notes, added regularly. They give general information only and are not legal advice for any particular case.",b_read:"Read the article",b_law:"Law",b_more:"Show older articles",b_none:"Articles could not be loaded. Please refresh the page.",
+n_faq:"FAQ",fq_h:"Frequently asked questions",ck_h:"Document checklists",ck_lead:"Documents commonly needed in some frequent matters. Requirements can differ from case to case.",ck_note:"General list only; the court or authority may ask for more.",b_all:"All",b_copy:"Copy link",b_copied:"Link copied",fb_h:"Client feedback",fb_lead:"Clients can share how their experience was. Feedback is sent privately to the office on WhatsApp.",fb_rate:"Your rating",fb_name:"Name (optional)",fb_matter:"Type of matter (optional)",fb_comment:"Your feedback",fb_send:"Send feedback on WhatsApp",fb_note:"Feedback is private: it goes only to the office and is never published on this website.",fb_err:"Please choose a rating from 1 to 5.",fb_stars:"star",b_h:"Blog – know the law",b_lead:"Short legal-awareness notes, added regularly. They give general information only and are not legal advice for any particular case.",b_read:"Read the article",b_law:"Law",b_more:"Show older articles",b_none:"Articles could not be loaded. Please refresh the page.",
 u_h:"Law updates",u_lead:"Changes in the law that affect matters handled at this office.",
 c_h:"Office &amp; contact",c_addr:"Office address",c_addrv:"Shop No. 229, Satyam Shivam Shopping Complex, Near Nallasopara Station, Platform No. 1, Nallasopara West, Dist. Palghar – 401203, Maharashtra",c_map:"Open in Google Maps",c_mob:"Mobile",c_mail:"Email",
 f_db:"Disclaimer:",f_d:"As per the rules of the Bar Council of India, advocates are not permitted to solicit work or advertise. The information on this website is true and genuine, is for general information only, and does not constitute legal advice or create an advocate–client relationship.",f_pb:"Privacy:",f_p:"This website does not store the details you type in the appointment form. They go only into the WhatsApp message you choose to send, and are used only to respond to your request."},
@@ -383,7 +418,7 @@ p_h:"कार्यक्षेत्र",p_courts:"न्यायालये
 ap_h:"भेटीची वेळ मागा",ap_lead:"माहिती भरा आणि बटण दाबा. तुमची विनंती कार्यालयाच्या WhatsApp वर पाठवण्यासाठी तयार होऊन उघडेल.",l_nm:"पूर्ण नाव",l_ph:"मोबाइल क्रमांक",l_mt:"प्रकरणाचा प्रकार",l_dt:"सोयीची तारीख",l_md:"सल्ल्याची पद्धत",m1:"कार्यालयात भेट",m2:"ऑनलाइन – व्हिडिओ",m3:"ऑनलाइन – फोन",l_br:"थोडक्यात माहिती (ऐच्छिक)",br_ph:"न्यायालय, प्रकरण क्रमांक असल्यास, आणि समस्येबद्दल थोडक्यात",send:"WhatsApp वर विनंती पाठवा",hw_h:"प्रक्रिया",
 steps:[["विनंती पाठवा","तुमची माहिती +91 99678 23430 या WhatsApp क्रमांकावर कार्यालयाला मिळते."],["निश्चिती","कार्यालय उपलब्ध वेळ आणि सल्ल्याच्या अटी कळवते."],["कागदपत्रे पाठवा","ऑनलाइन सल्ल्यासाठी, ठरलेल्या वेळेच्या किमान 48 तास आधी प्रकरणाची कागदपत्रे (PDF) पाठवा."],["सल्ला","सायं. 7 ते रात्री 11 दरम्यान कार्यालयात भेटा, किंवा ठरलेल्या वेळी व्हिडिओ/फोन कॉलवर जोडा."]],
 ap_note:"भेट निश्चित होईपर्यंत गोपनीय कागदपत्रे पाठवू नका. विनंती पाठवल्याने वकील–पक्षकार संबंध निर्माण होत नाही.",e_pre:"कृपया ",e_nm:"तुमचे नाव",e_ph:"10 अंकी मोबाइल क्रमांक",e_and:" आणि ",e_post:" भरा.",
-n_faq:"प्रश्नोत्तरे",fq_h:"नेहमी विचारले जाणारे प्रश्न",ck_h:"कागदपत्रांची यादी",ck_lead:"काही नेहमीच्या प्रकरणांत सामान्यतः लागणारी कागदपत्रे. प्रत्येक प्रकरणानुसार आवश्यकता वेगळी असू शकते.",ck_note:"ही केवळ सर्वसाधारण यादी आहे; न्यायालय किंवा प्राधिकारी अधिक कागदपत्रे मागू शकतात.",b_all:"सर्व",b_copy:"लिंक कॉपी करा",b_copied:"लिंक कॉपी झाली",b_h:"ब्लॉग – कायदा जाणून घ्या",b_lead:"नियमितपणे प्रसिद्ध होणाऱ्या कायदेविषयक जागृतीपर छोट्या नोंदी. या केवळ सर्वसाधारण माहितीसाठी आहेत; कोणत्याही विशिष्ट प्रकरणासाठी कायदेशीर सल्ला नाहीत.",b_read:"संपूर्ण लेख वाचा",b_law:"कायदा",b_more:"जुने लेख पाहा",b_none:"लेख लोड होऊ शकले नाहीत. कृपया पान रिफ्रेश करा.",
+n_faq:"प्रश्नोत्तरे",fq_h:"नेहमी विचारले जाणारे प्रश्न",ck_h:"कागदपत्रांची यादी",ck_lead:"काही नेहमीच्या प्रकरणांत सामान्यतः लागणारी कागदपत्रे. प्रत्येक प्रकरणानुसार आवश्यकता वेगळी असू शकते.",ck_note:"ही केवळ सर्वसाधारण यादी आहे; न्यायालय किंवा प्राधिकारी अधिक कागदपत्रे मागू शकतात.",b_all:"सर्व",b_copy:"लिंक कॉपी करा",b_copied:"लिंक कॉपी झाली",fb_h:"पक्षकारांचा अभिप्राय",fb_lead:"पक्षकार आपला अनुभव कळवू शकतात. अभिप्राय WhatsApp वर फक्त कार्यालयाला खासगीरित्या पाठवला जातो.",fb_rate:"तुमचे मूल्यांकन",fb_name:"नाव (ऐच्छिक)",fb_matter:"प्रकरणाचा प्रकार (ऐच्छिक)",fb_comment:"तुमचा अभिप्राय",fb_send:"WhatsApp वर अभिप्राय पाठवा",fb_note:"अभिप्राय खासगी आहे: तो फक्त कार्यालयाला जातो आणि या संकेतस्थळावर कधीही प्रसिद्ध केला जात नाही.",fb_err:"कृपया 1 ते 5 पैकी मूल्यांकन निवडा.",fb_stars:"तारे",b_h:"ब्लॉग – कायदा जाणून घ्या",b_lead:"नियमितपणे प्रसिद्ध होणाऱ्या कायदेविषयक जागृतीपर छोट्या नोंदी. या केवळ सर्वसाधारण माहितीसाठी आहेत; कोणत्याही विशिष्ट प्रकरणासाठी कायदेशीर सल्ला नाहीत.",b_read:"संपूर्ण लेख वाचा",b_law:"कायदा",b_more:"जुने लेख पाहा",b_none:"लेख लोड होऊ शकले नाहीत. कृपया पान रिफ्रेश करा.",
 u_h:"कायद्यातील बदल",u_lead:"या कार्यालयात हाताळल्या जाणाऱ्या प्रकरणांवर परिणाम करणारे कायद्यातील बदल.",
 c_h:"कार्यालय व संपर्क",c_addr:"कार्यालयाचा पत्ता",c_addrv:"दुकान क्र. 229, सत्यम शिवम शॉपिंग कॉम्प्लेक्स, नालासोपारा स्टेशनजवळ, प्लॅटफॉर्म क्र. 1, नालासोपारा (पश्चिम), जि. पालघर – 401203, महाराष्ट्र",c_map:"Google Maps मध्ये उघडा",c_mob:"मोबाइल",c_mail:"ईमेल",
 f_db:"अस्वीकरण:",f_d:"भारतीय विधिज्ञ परिषदेच्या नियमांनुसार वकिलांना काम मागण्याची किंवा जाहिरात करण्याची परवानगी नाही. या संकेतस्थळावरील माहिती खरी व अचूक असून केवळ सर्वसाधारण माहितीसाठी आहे; ती कायदेशीर सल्ला नाही आणि त्यातून वकील–पक्षकार संबंध निर्माण होत नाही.",f_pb:"गोपनीयता:",f_p:"भेटीच्या अर्जात तुम्ही भरलेली माहिती हे संकेतस्थळ साठवत नाही. ती फक्त तुम्ही पाठवायचे ठरवलेल्या WhatsApp संदेशात जाते आणि केवळ तुमच्या विनंतीला उत्तर देण्यासाठी वापरली जाते."},
@@ -395,7 +430,7 @@ p_h:"कार्यक्षेत्र",p_courts:"न्यायालय �
 ap_h:"अपॉइंटमेंट का अनुरोध करें",ap_lead:"विवरण भरें और बटन दबाएँ। आपका अनुरोध कार्यालय के WhatsApp पर भेजने के लिए तैयार होकर खुलेगा।",l_nm:"पूरा नाम",l_ph:"मोबाइल नंबर",l_mt:"मामले का प्रकार",l_dt:"सुविधाजनक तारीख़",l_md:"परामर्श का तरीक़ा",m1:"कार्यालय में मुलाक़ात",m2:"ऑनलाइन – वीडियो",m3:"ऑनलाइन – फ़ोन",l_br:"संक्षिप्त विवरण (वैकल्पिक)",br_ph:"न्यायालय, केस नंबर यदि हो, और समस्या के बारे में संक्षेप में",send:"WhatsApp पर अनुरोध भेजें",hw_h:"प्रक्रिया",
 steps:[["अनुरोध भेजें","आपका विवरण +91 99678 23430 पर WhatsApp के ज़रिए कार्यालय तक पहुँचता है।"],["पुष्टि","कार्यालय उपलब्ध समय और परामर्श की शर्तें बताता है।"],["दस्तावेज़ भेजें","ऑनलाइन परामर्श के लिए, तय समय से कम से कम 48 घंटे पहले केस के दस्तावेज़ (PDF) भेजें।"],["परामर्श","शाम 7 से रात 11 बजे के बीच कार्यालय में मिलें, या तय समय पर वीडियो/फ़ोन कॉल से जुड़ें।"]],
 ap_note:"अपॉइंटमेंट की पुष्टि होने तक गोपनीय दस्तावेज़ न भेजें। अनुरोध भेजने से अधिवक्ता–मुवक्किल संबंध नहीं बनता।",e_pre:"कृपया ",e_nm:"अपना नाम",e_ph:"10 अंकों का मोबाइल नंबर",e_and:" और ",e_post:" भरें।",
-n_faq:"सवाल-जवाब",fq_h:"अक्सर पूछे जाने वाले प्रश्न",ck_h:"दस्तावेज़ों की सूची",ck_lead:"कुछ आम मामलों में आमतौर पर ज़रूरी दस्तावेज़। हर मामले में आवश्यकता अलग हो सकती है।",ck_note:"यह केवल सामान्य सूची है; न्यायालय या प्राधिकारी और दस्तावेज़ माँग सकते हैं।",b_all:"सभी",b_copy:"लिंक कॉपी करें",b_copied:"लिंक कॉपी हो गया",b_h:"ब्लॉग – क़ानून जानें",b_lead:"नियमित रूप से जोड़े जाने वाले क़ानूनी जागरूकता के छोटे लेख। ये केवल सामान्य जानकारी के लिए हैं; किसी विशेष मामले के लिए क़ानूनी सलाह नहीं हैं।",b_read:"पूरा लेख पढ़ें",b_law:"क़ानून",b_more:"पुराने लेख देखें",b_none:"लेख लोड नहीं हो सके। कृपया पेज रीफ़्रेश करें।",
+n_faq:"सवाल-जवाब",fq_h:"अक्सर पूछे जाने वाले प्रश्न",ck_h:"दस्तावेज़ों की सूची",ck_lead:"कुछ आम मामलों में आमतौर पर ज़रूरी दस्तावेज़। हर मामले में आवश्यकता अलग हो सकती है।",ck_note:"यह केवल सामान्य सूची है; न्यायालय या प्राधिकारी और दस्तावेज़ माँग सकते हैं।",b_all:"सभी",b_copy:"लिंक कॉपी करें",b_copied:"लिंक कॉपी हो गया",fb_h:"मुवक्किलों की प्रतिक्रिया",fb_lead:"मुवक्किल अपना अनुभव बता सकते हैं। प्रतिक्रिया WhatsApp पर केवल कार्यालय को निजी रूप से भेजी जाती है।",fb_rate:"आपकी रेटिंग",fb_name:"नाम (वैकल्पिक)",fb_matter:"मामले का प्रकार (वैकल्पिक)",fb_comment:"आपकी प्रतिक्रिया",fb_send:"WhatsApp पर प्रतिक्रिया भेजें",fb_note:"प्रतिक्रिया निजी है: यह केवल कार्यालय तक जाती है और इस वेबसाइट पर कभी प्रकाशित नहीं की जाती।",fb_err:"कृपया 1 से 5 के बीच रेटिंग चुनें।",fb_stars:"स्टार",b_h:"ब्लॉग – क़ानून जानें",b_lead:"नियमित रूप से जोड़े जाने वाले क़ानूनी जागरूकता के छोटे लेख। ये केवल सामान्य जानकारी के लिए हैं; किसी विशेष मामले के लिए क़ानूनी सलाह नहीं हैं।",b_read:"पूरा लेख पढ़ें",b_law:"क़ानून",b_more:"पुराने लेख देखें",b_none:"लेख लोड नहीं हो सके। कृपया पेज रीफ़्रेश करें।",
 u_h:"क़ानूनी अपडेट",u_lead:"इस कार्यालय में संभाले जाने वाले मामलों को प्रभावित करने वाले क़ानूनी बदलाव।",
 c_h:"कार्यालय और संपर्क",c_addr:"कार्यालय का पता",c_addrv:"दुकान नं. 229, सत्यम शिवम शॉपिंग कॉम्प्लेक्स, नालासोपारा स्टेशन के पास, प्लेटफ़ॉर्म नं. 1, नालासोपारा (पश्चिम), ज़िला पालघर – 401203, महाराष्ट्र",c_map:"Google Maps में खोलें",c_mob:"मोबाइल",c_mail:"ईमेल",
 f_db:"अस्वीकरण:",f_d:"बार काउंसिल ऑफ इंडिया के नियमों के अनुसार अधिवक्ताओं को काम माँगने या विज्ञापन करने की अनुमति नहीं है। इस वेबसाइट की जानकारी सत्य और वास्तविक है, केवल सामान्य जानकारी के लिए है, और यह न तो क़ानूनी सलाह है न इससे अधिवक्ता–मुवक्किल संबंध बनता है।",f_pb:"गोपनीयता:",f_p:"अपॉइंटमेंट फ़ॉर्म में भरी गई जानकारी यह वेबसाइट संग्रहीत नहीं करती। वह केवल उस WhatsApp संदेश में जाती है जिसे आप भेजना चुनते हैं, और केवल आपके अनुरोध का उत्तर देने के लिए उपयोग होती है।"}
@@ -422,7 +457,7 @@ const FAQ={"en": [["What should I bring to the first meeting?", "All papers conn
 const CK={"en": [["Deemed conveyance (MOFA s.11)", ["Application in the prescribed form, signed by the person authorised by the society's resolution", "Society registration certificate and list of members", "Copies of members' registered agreements for sale, with Index II", "7/12 extract or property card of the land", "Approved plans, Commencement Certificate and Occupancy Certificate (if issued)", "Copy of the notice to the promoter demanding conveyance, with proof of delivery", "Title documents and search report, if available"]], ["Cheque bounce complaint (NI Act s.138)", ["Original dishonoured cheque", "Bank's return memo showing the reason", "Copy of the demand notice, with postal receipts and proof of delivery", "Documents showing the debt or liability – agreement, invoices, ledger or messages", "If the payee is a company or firm: resolution or authority for the person filing", "Identity proof of the complainant"]], ["Mutual consent divorce (HMA s.13B)", ["Proof of marriage – marriage certificate, invitation card or photographs", "Identity and address proof of both spouses", "Details showing which court has jurisdiction (place of marriage or of residence)", "Details of separate residence for one year or more", "Written terms agreed between the spouses – alimony, stridhan and articles, custody and visitation of children", "Details of children, if any"]]], "mr": [["मानीव अभिहस्तांतरण (MOFA कलम 11)", ["विहित नमुन्यातील अर्ज, संस्थेच्या ठरावाद्वारे प्राधिकृत व्यक्तीच्या सहीने", "संस्था नोंदणी प्रमाणपत्र आणि सभासदांची यादी", "सभासदांच्या नोंदणीकृत विक्री करारनाम्यांच्या प्रती, सूची II सह", "जमिनीचा 7/12 उतारा किंवा मालमत्ता पत्रक", "मंजूर नकाशे, बांधकाम प्रारंभ प्रमाणपत्र आणि भोगवटा प्रमाणपत्र (दिले असल्यास)", "अभिहस्तांतरणाची मागणी करणाऱ्या प्रवर्तकाला दिलेल्या नोटिसीची प्रत, पोहोचीच्या पुराव्यासह", "मालकी हक्काची कागदपत्रे व शोध अहवाल, उपलब्ध असल्यास"]], ["चेक बाऊन्स तक्रार (परक्राम्य संलेख अधिनियम कलम 138)", ["न वटलेला मूळ चेक", "कारण नमूद असलेला बँकेचा रिटर्न मेमो", "मागणी नोटिसीची प्रत, टपाल पावत्या व पोहोचीच्या पुराव्यासह", "कर्ज किंवा देयता दाखवणारी कागदपत्रे – करार, बिले, खातेवही किंवा संदेश", "चेक घेणारी कंपनी किंवा फर्म असल्यास: तक्रार दाखल करणाऱ्या व्यक्तीचा ठराव किंवा अधिकारपत्र", "तक्रारदाराचा ओळखीचा पुरावा"]], ["परस्पर संमतीने घटस्फोट (हिंदू विवाह कायदा कलम 13B)", ["विवाहाचा पुरावा – विवाह प्रमाणपत्र, लग्नपत्रिका किंवा छायाचित्रे", "दोघांचे ओळख व पत्त्याचे पुरावे", "कोणत्या न्यायालयाला अधिकारक्षेत्र आहे हे दाखवणारा तपशील (विवाहाचे किंवा राहण्याचे ठिकाण)", "एक वर्ष किंवा अधिक काळ वेगळे राहत असल्याचा तपशील", "पती-पत्नीमध्ये ठरलेल्या लेखी अटी – पोटगी, स्त्रीधन व वस्तू, मुलांचा ताबा व भेटीचा हक्क", "मुले असल्यास त्यांचा तपशील"]]], "hi": [["डीम्ड कन्वेयन्स (MOFA धारा 11)", ["निर्धारित प्रारूप में आवेदन, सोसाइटी के प्रस्ताव द्वारा अधिकृत व्यक्ति के हस्ताक्षर से", "सोसाइटी पंजीकरण प्रमाणपत्र और सदस्यों की सूची", "सदस्यों के पंजीकृत बिक्री अनुबंधों की प्रतियाँ, इंडेक्स II सहित", "ज़मीन का 7/12 उतारा या प्रॉपर्टी कार्ड", "स्वीकृत नक़्शे, कमेंसमेंट सर्टिफ़िकेट और ऑक्युपेंसी सर्टिफ़िकेट (यदि जारी हुआ हो)", "कन्वेयन्स की माँग करते हुए प्रमोटर को दिए नोटिस की प्रति, प्राप्ति के प्रमाण सहित", "स्वामित्व दस्तावेज़ और सर्च रिपोर्ट, यदि उपलब्ध हों"]], ["चेक बाउंस शिकायत (परक्राम्य लिखत अधिनियम धारा 138)", ["अनादरित मूल चेक", "कारण सहित बैंक का रिटर्न मेमो", "माँग नोटिस की प्रति, डाक रसीदों और प्राप्ति के प्रमाण सहित", "कर्ज़ या देनदारी दिखाने वाले दस्तावेज़ – अनुबंध, बिल, खाता-बही या संदेश", "यदि चेक पाने वाला कंपनी या फ़र्म है: शिकायत दायर करने वाले व्यक्ति का प्रस्ताव या प्राधिकार पत्र", "शिकायतकर्ता का पहचान प्रमाण"]], ["आपसी सहमति से तलाक़ (हिंदू विवाह अधिनियम धारा 13B)", ["विवाह का प्रमाण – विवाह प्रमाणपत्र, निमंत्रण पत्र या तस्वीरें", "दोनों पक्षों के पहचान और पते के प्रमाण", "किस न्यायालय का क्षेत्राधिकार है यह दिखाने वाला विवरण (विवाह या निवास का स्थान)", "एक वर्ष या अधिक समय से अलग रहने का विवरण", "पति-पत्नी के बीच तय लिखित शर्तें – भरण-पोषण राशि, स्त्रीधन व सामान, बच्चों की कस्टडी और मुलाक़ात", "बच्चे हों तो उनका विवरण"]]]};
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let lang='en',posts=null,showAll=false,cat='all';
+let lang='en',posts=null,showAll=false,cat='all',rating=0;
 try{const s=localStorage.getItem('lm_lang');if(T[s])lang=s}catch(e){}
 
 function renderPosts(){
@@ -463,7 +498,8 @@ function apply(l){
   $('err').textContent='';
   $('fq').innerHTML=FAQ[l].map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
   $('ck').innerHTML=CK[l].map(c=>`<div><h4>${c[0]}</h4><ul>${c[1].map(x=>`<li>${x}</li>`).join('')}</ul><small>${t.ck_note}</small></div>`).join('');
-  renderPosts();build();
+  $('stars').innerHTML=[1,2,3,4,5].map(n=>`<input type="radio" name="fbr" id="fbr${n}" value="${n}"${n===rating?' checked':''}><label for="fbr${n}" aria-label="${n} ${t.fb_stars}" class="${n<=rating?'on':''}">★</label>`).join('');
+  renderPosts();build();fbBuild();
   try{localStorage.setItem('lm_lang',l)}catch(e){}
 }
 document.querySelectorAll('[data-l]').forEach(b=>b.addEventListener('click',()=>apply(b.dataset.l)));
@@ -494,6 +530,18 @@ $('bg').addEventListener('click',e=>{const b=e.target.closest('.cl');if(!b)retur
   const done=()=>{b.textContent=T[lang].b_copied;setTimeout(()=>{b.textContent=T[lang].b_copy},2000)};
   try{navigator.clipboard.writeText(url).then(done,()=>{history.replaceState(null,'','#'+b.dataset.id);done()})}catch(err){history.replaceState(null,'','#'+b.dataset.id);done()}});
 addEventListener('hashchange',openHash);
+const fbs=$('fbsend');
+function fbBuild(){
+  const L=["*Client feedback – LawMind Legal Services*",`Rating: ${rating?'★'.repeat(rating)+'☆'.repeat(5-rating)+` (${rating}/5)`:'-'}`];
+  if($('fbn').value.trim())L.push(`Name: ${$('fbn').value.trim()}`);
+  if($('fbm').value.trim())L.push(`Matter: ${$('fbm').value.trim()}`);
+  if($('fbc').value.trim())L.push(`Feedback: ${$('fbc').value.trim()}`);
+  fbs.href='https://wa.me/919967823430?text='+encodeURIComponent(L.join('\n'));
+}
+$('fbf').addEventListener('change',e=>{if(e.target.name==='fbr'){rating=+e.target.value;document.querySelectorAll('#stars label').forEach((lb,i)=>lb.classList.toggle('on',i<rating));$('fbmsg').textContent=''}fbBuild()});
+$('fbf').addEventListener('input',fbBuild);
+$('fbf').addEventListener('submit',e=>e.preventDefault());
+fbs.addEventListener('click',e=>{fbBuild();if(!rating){e.preventDefault();$('fbmsg').textContent=T[lang].fb_err}});
 
 fetch('posts.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
   posts=(Array.isArray(j.posts)?j.posts:[]).filter(p=>p&&p.en).sort((a,b)=>String(b.date).localeCompare(String(a.date)));renderPosts();openHash();
