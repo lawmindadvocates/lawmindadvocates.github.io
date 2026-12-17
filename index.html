@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LawMind Legal Services</title>
+<meta name="claude:search" content="Trilingual (English, Marathi, Hindi) website of an advocate's law office, LawMind Legal Services. Visitors accept a Bar Council disclaimer, then see the advocate's qualifications, areas of practice, office hours, an appointment request form that sends to WhatsApp, a daily legal-awareness blog, law updates and office contact. Navy and gold law firm homepage with a scales-of-justice illustration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#0f1f3d;--gold:#c9a24a;--wa:#1f8f4e;--bg:light-dark(#ffffff,#0b1427);--ink:light-dark(#16213a,#e8ecf4);--soft:light-dark(#f2f4f8,#13203a);--line:light-dark(#dfe3ea,#24345a);--mut:light-dark(#4a5672,#aab4c8);--sans:"Source Sans 3","Noto Sans Devanagari",system-ui,sans-serif;--serif:"Cormorant Garamond","Noto Serif Devanagari",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;margin:0}
+h2{font-size:clamp(30px,4vw,42px)}
+h3{font-size:24px;margin-bottom:6px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.lead{color:var(--mut);max-width:680px;margin:10px 0 0}
+html{scroll-padding-top:120px;scroll-behavior:smooth}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+#gate{position:fixed;inset:0;z-index:50;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;padding:20px;overflow-y:auto}
+#gate.off{display:none}
+.gbox{max-width:660px;border:1px solid var(--gold);padding:28px 24px;background:#13284d}
+.gbox h2{color:var(--gold);font-size:32px;margin-bottom:14px}
+.gbox p{margin:0 0 12px;font-size:16px;color:#dfe5f1}
+.gbtn{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.gbtn button,.gbtn a{min-height:46px;padding:10px 22px;font:600 16px var(--sans);border-radius:3px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.gbtn button{background:var(--gold);color:var(--navy);border:0}
+.gbtn a{border:1px solid #8c9bbb;color:#fff}
+.gbtn :focus-visible,.lang button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.lang{display:flex;gap:4px}
+.lang button{min-height:40px;padding:6px 12px;border:1px solid #5a6e98;background:transparent;color:#dfe5f1;font:600 15px var(--sans);border-radius:3px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+</style>
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt">
+  <div class="gbox">
+    <div class="lang" role="group" aria-label="Language" style="margin-bottom:18px"><button type="button" data-l="en">English</button><button type="button" data-l="mr">मराठी</button><button type="button" data-l="hi">हिंदी</button></div>
+    <h2 id="gt" data-t="g_t">Disclaimer</h2>
+    <p data-t="g_p1"></p><p data-t="g_p2"></p><p data-t="g_p3"></p>
+    <div class="gbtn"><button id="agree" type="button" data-t="g_ok">I Agree</button><a href="https://www.google.com" data-t="g_exit">Exit</a></div>
+  </div>
+</div>
+
+<style>
+header{background:var(--navy);color:#fff;border-bottom:2px solid var(--gold);position:sticky;top:0;z-index:10}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;min-height:72px;flex-wrap:wrap;padding-block:6px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand b{font:700 24px/1 "Cormorant Garamond",serif;letter-spacing:.06em}
+.brand small{display:block;color:var(--gold);font-size:12px;letter-spacing:.08em;margin-top:3px}
+.hr{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap}
+nav{display:flex;gap:2px;white-space:nowrap}
+nav a{flex:none;text-decoration:none;color:#dfe5f1;padding:10px 9px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible{color:var(--gold)}
+nav a.bk{background:var(--gold);color:var(--navy);font-weight:700;border-radius:3px;margin-left:6px;padding:10px 14px}
+@media(max-width:1000px){.hr{width:100%;justify-content:space-between}nav{order:2;width:100%}}
+</style>
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#top" aria-label="LawMind home">
+      <svg width="46" height="46" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#0f1f3d" stroke="#c9a24a" stroke-width="3"/><circle cx="50" cy="50" r="41" fill="none" stroke="#c9a24a" stroke-width="1.5"/><text x="50" y="62" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-weight="700" font-size="36" fill="#fff">LM</text></svg>
+      <span><b>LAWMIND</b><small>ADVOCATES &amp; LEGAL COUNSEL</small></span>
+    </a>
+    <div class="hr">
+      <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="mr">मराठी</button><button type="button" data-l="hi">हिंदी</button></div>
+      <nav class="scroll" aria-label="Sections"><a href="#about" data-t="n_adv"></a><a href="#practice" data-t="n_prac"></a><a href="#blog" data-t="n_blog"></a><a href="#updates" data-t="n_upd"></a><a href="#contact" data-t="n_con"></a><a class="bk" href="#appointment" data-t="n_appt"></a></nav>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding:56px 0 64px}
+.hg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.hero h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(38px,5.5vw,58px);color:#fff;line-height:1.05}
+.hero .nm{color:var(--gold);font:600 20px var(--sans);margin:18px 0 6px}
+.hero p{color:#cfd7e6;max-width:560px;margin:0}
+.hrs{display:inline-flex;align-items:center;gap:10px;margin-top:18px;border:1px solid #3a5285;padding:8px 14px;border-radius:3px;color:#fff;font-weight:600}
+.hrs svg{flex:none}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.cta a{min-height:46px;padding:10px 22px;border-radius:3px;text-decoration:none;font-weight:600;display:inline-flex;align-items:center}
+.cta .p{background:var(--gold);color:var(--navy)}
+.cta .s{border:1px solid #6f80a6;color:#fff}
+.hero .art{width:100%;height:auto;max-height:420px}
+@media(max-width:780px){.hg{grid-template-columns:minmax(0,1fr)}.hero .art{max-height:230px;order:-1}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap hg">
+    <div>
+      <h1>LawMind Legal Services</h1>
+      <div class="nm" data-t="h_name"></div>
+      <p data-t="h_sub"></p>
+      <div class="hrs"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#c9a24a" stroke-width="2"/><path d="M12 6v6l4 2" fill="none" stroke="#c9a24a" stroke-width="2" stroke-linecap="round"/></svg><span data-t="hours"></span></div>
+      <div class="cta"><a class="p" href="#appointment" data-t="h_cta1"></a><a class="s" href="#practice" data-t="h_cta2"></a></div>
+    </div>
+    <svg class="art" viewBox="0 0 400 360" role="img" aria-label="Scales of justice">
+      <defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e4c77b"/><stop offset="1" stop-color="#b68a33"/></linearGradient></defs>
+      <circle cx="200" cy="170" r="160" fill="#13284d"/>
+      <circle cx="200" cy="170" r="160" fill="none" stroke="#c9a24a" stroke-opacity=".35" stroke-width="2"/>
+      <rect x="194" y="60" width="12" height="240" rx="3" fill="url(#g)"/>
+      <circle cx="200" cy="54" r="14" fill="url(#g)"/>
+      <rect x="80" y="92" width="240" height="9" rx="4" fill="url(#g)"/>
+      <path d="M96 101 L66 196 M96 101 L126 196 M304 101 L274 196 M304 101 L334 196" stroke="#c9a24a" stroke-width="2"/>
+      <path d="M56 196 h80 a40 22 0 0 1 -80 0z" fill="url(#g)"/>
+      <path d="M264 196 h80 a40 22 0 0 1 -80 0z" fill="url(#g)"/>
+      <rect x="150" y="296" width="100" height="14" rx="3" fill="url(#g)"/>
+      <rect x="128" y="310" width="144" height="16" rx="3" fill="url(#g)"/>
+    </svg>
+  </div>
+</section>
+
+<style>
+.ag{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:28px}
+.facts{margin:0;border-top:1px solid var(--line)}
+.facts div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--mut);font-size:15px}
+.facts dd{margin:0;font-weight:600}
+.q{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.q li{padding:14px 0;border-bottom:1px solid var(--line)}
+.q b{display:block}
+.q span{color:var(--mut);font-size:15px}
+.ah{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.ah img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid var(--gold);box-shadow:0 0 0 6px var(--navy)}
+.ah .nm2{font-weight:600;color:var(--mut);margin-top:6px}
+@media(max-width:780px){.ag{grid-template-columns:minmax(0,1fr)}.facts div{grid-template-columns:minmax(0,1fr);gap:2px}.ah img{width:120px;height:120px}}
+</style>
+<section id="about">
+  <div class="wrap">
+    <div class="ah">
+      <img src="data:image/jpeg;base64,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" alt="Adv. Vijaykant Upadhyay" width="150" height="150">
+      <div><h2 data-t="a_h"></h2><div class="nm2" data-t="h_name"></div></div>
+    </div>
+    <div class="ag">
+      <div>
+        <h3 data-t="a_enr"></h3>
+        <dl class="facts">
+          <div><dt data-t="f_name"></dt><dd data-t="f_namev"></dd></div>
+          <div><dt data-t="f_off"></dt><dd data-t="f_offv"></dd></div>
+          <div><dt data-t="f_hrs"></dt><dd data-t="hours"></dd></div>
+        </dl>
+      </div>
+      <div>
+        <h3 data-t="a_qual"></h3>
+        <ul class="q">
+          <li><b>LL.B. (<span data-t="q_fc" style="color:inherit;font-size:inherit"></span>)</b><span data-t="q1"></span></li>
+          <li><b>MBA (Marketing &amp; Finance)</b><span data-t="q2"></span></li>
+          <li><b>B.Sc. (Physics)</b><span data-t="q3"></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#practice{background:var(--soft)}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:2px;margin-top:28px;background:var(--line);border:1px solid var(--line)}
+.pg div{background:var(--bg);padding:22px 20px}
+.pg b{display:block;font:700 22px/1.2 var(--serif);margin-bottom:6px}
+.pg b::before{content:"";display:inline-block;width:9px;height:9px;background:var(--gold);transform:rotate(45deg);margin-right:10px;vertical-align:3px}
+.pg span{color:var(--mut);font-size:15px}
+.fl{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.fl li{border:1px solid var(--line);border-left:3px solid var(--gold);padding:10px 16px;font-weight:600;background:var(--bg);font-size:15px}
+</style>
+<section id="practice">
+  <div class="wrap">
+    <h2 data-t="p_h"></h2>
+    <div class="pg" id="pg"></div>
+    <h3 style="margin-top:40px" data-t="p_courts"></h3>
+    <ul class="fl" id="fl"></ul>
+  </div>
+</section>
+
+<style>
+#appointment{background:var(--navy);color:#fff}
+#appointment h2{color:#fff}
+#appointment .lead{color:#cfd7e6}
+.ap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;margin-top:28px;align-items:start}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;background:#13284d;border:1px solid #2b4170;padding:24px}
+form .w{grid-column:1/-1}
+label{display:block;font-size:14px;font-weight:600;color:#dfe5f1;margin-bottom:6px}
+input,select,textarea{width:100%;font:16px var(--sans);padding:11px 12px;min-height:46px;border:1px solid #3a5285;border-radius:3px;background:#0b1830;color:#fff}
+textarea{min-height:110px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.modes{display:flex;gap:8px;flex-wrap:wrap}
+.modes label{display:flex;align-items:center;gap:8px;border:1px solid #3a5285;border-radius:3px;padding:10px 14px;min-height:46px;margin:0;cursor:pointer;font-weight:600}
+.modes input{width:auto;min-height:0;accent-color:var(--gold)}
+.send{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 24px;background:var(--wa);color:#fff;font-weight:700;text-decoration:none;border-radius:3px;font-size:17px}
+.send:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#err{color:#ffb4a8;font-size:15px;margin:8px 0 0;min-height:1em}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;padding:0 0 22px 52px;position:relative;color:#dfe5f1}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;height:36px;border:1px solid var(--gold);color:var(--gold);border-radius:50%;display:grid;place-items:center;font-weight:700}
+.steps b{display:block;color:#fff}
+.note{font-size:14px;color:#aab4c8;border-top:1px solid #2b4170;padding-top:14px}
+@media(max-width:860px){.ap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr);padding:18px}}
+</style>
+<section id="appointment">
+  <div class="wrap">
+    <h2 data-t="ap_h"></h2>
+    <p class="lead" data-t="ap_lead"></p>
+    <div class="ap">
+      <form id="af" novalidate>
+        <div><label for="nm" data-t="l_nm"></label><input id="nm" name="nm" autocomplete="name" required></div>
+        <div><label for="ph" data-t="l_ph"></label><input id="ph" name="ph" type="tel" inputmode="tel" autocomplete="tel" required></div>
+        <div><label for="mt" data-t="l_mt"></label><select id="mt" name="mt"></select></div>
+        <div><label for="dt" data-t="l_dt"></label><input id="dt" name="dt" type="date"></div>
+        <div class="w"><label id="ml" data-t="l_md"></label>
+          <div class="modes" role="radiogroup" aria-labelledby="ml">
+            <label><input type="radio" name="md" id="md1" value="Office visit" checked> <span data-t="m1"></span></label>
+            <label><input type="radio" name="md" id="md2" value="Online (video call)"> <span data-t="m2"></span></label>
+            <label><input type="radio" name="md" id="md3" value="Online (phone call)"> <span data-t="m3"></span></label>
+          </div>
+        </div>
+        <div class="w"><label for="br" data-t="l_br"></label><textarea id="br" name="br"></textarea></div>
+        <div class="w"><a class="send" id="send" href="https://wa.me/919967823430" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+          <span data-t="send"></span></a>
+          <p id="err" role="alert"></p>
+        </div>
+      </form>
+      <div>
+        <h3 style="color:#fff;margin-bottom:18px" data-t="hw_h"></h3>
+        <ol class="steps" id="steps"></ol>
+        <p class="note" data-t="ap_note"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.bg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px;margin-top:28px}
+.post{border:1px solid var(--line);border-top:3px solid var(--gold);background:var(--bg);padding:22px 22px 8px}
+.post .tg{font-size:13px;font-weight:700;color:var(--mut)}
+.post h3{font-size:25px;margin:6px 0 8px}
+.post p{margin:0 0 12px}
+.post summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;list-style:none;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.post summary::-webkit-details-marker{display:none}
+.post details[open] summary{text-decoration:none;color:var(--mut)}
+.post ul{margin:0 0 12px;padding-left:20px}
+.post li{margin-bottom:6px}
+.post .src{font-size:14px;color:var(--mut)}
+.more{margin-top:24px;min-height:46px;padding:10px 22px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:600 16px var(--sans);border-radius:3px;cursor:pointer}
+</style>
+<section id="blog" style="background:var(--soft)">
+  <div class="wrap">
+    <h2 data-t="b_h"></h2>
+    <p class="lead" data-t="b_lead"></p>
+    <div class="bg" id="bg"></div>
+    <button class="more" id="more" type="button" hidden data-t="b_more"></button>
+  </div>
+</section>
+
+<style>
+.ul{list-style:none;margin:28px 0 0;padding:0;border-left:2px solid var(--gold)}
+.ul li{position:relative;padding:0 0 26px 26px}
+.ul li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:var(--gold);border-radius:50%;box-shadow:0 0 0 4px var(--bg)}
+.ul time{font-weight:700;font-size:14px;color:var(--mut)}
+.ul b{display:block;font:700 22px/1.25 var(--serif);margin:2px 0 4px}
+.ul p{margin:0;max-width:760px}
+</style>
+<section id="updates">
+  <div class="wrap">
+    <h2 data-t="u_h"></h2>
+    <p class="lead" data-t="u_lead"></p>
+    <ol class="ul" id="ul"></ol>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--navy);color:#fff}
+#contact h2{color:#fff}
+.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.cg div{border-top:2px solid var(--gold);padding-top:16px}
+.cg small{display:block;color:var(--gold);font-weight:700;font-size:14px;margin-bottom:6px}
+.cg p{margin:0;color:#e6ebf4}
+.cg a{color:#fff;text-decoration-color:var(--gold);text-underline-offset:4px;overflow-wrap:anywhere}
+@media(max-width:900px){.cg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:560px){.cg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact">
+  <div class="wrap">
+    <h2 data-t="c_h"></h2>
+    <div class="cg">
+      <div><small data-t="c_addr"></small><p data-t="c_addrv"></p><p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&query=Satyam+Shivam+Shopping+Complex+Nallasopara+West" data-t="c_map"></a></p></div>
+      <div><small data-t="f_hrs"></small><p data-t="hours"></p></div>
+      <div><small data-t="c_mob"></small><p><a href="tel:+919967823430">+91 99678 23430</a></p></div>
+      <div><small>WhatsApp</small><p><a href="https://wa.me/919967823430" target="_blank" rel="noopener">+91 99678 23430</a></p></div>
+      <div><small data-t="c_mail"></small><p><a href="mailto:Lawmind@myyahoo.com">Lawmind@myyahoo.com</a></p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:#0a1630;color:#aab4c8;font-size:14px;padding:28px 0;border-top:1px solid #24345a}
+footer p{margin:0 0 10px;max-width:920px}
+footer b{color:#fff}
+</style>
+<footer>
+  <div class="wrap">
+    <p><b data-t="f_db"></b> <span data-t="f_d"></span></p>
+    <p><b data-t="f_pb"></b> <span data-t="f_p"></span></p>
+    <p>© 2026 LawMind Legal Services, Nallasopara West.</p>
+  </div>
+</footer>
+
+<script type="application/json" id="postsdata">{"posts":[
+{"id":"s138-deadlines","date":"2026-12-17",
+"en":{"tag":"Cheque bounce","t":"Cheque bounced? The deadlines under Section 138","s":"A Section 138 case depends on strict time limits. Miss one and the complaint can fail.","b":["A cheque must be presented within its validity period – three months from the date on it.","After the bank returns it unpaid, the payee must send a written demand notice to the drawer within 30 days of receiving the bank's information.","The drawer then has 15 days from receiving the notice to pay.","If payment is not made, the complaint must be filed within one month after those 15 days end. A court can condone delay only for sufficient cause.","Since the 2015 amendment, for a cheque delivered for collection through an account, the complaint is filed where the payee's bank branch is situated."],"law":"Negotiable Instruments Act, 1881 – Sections 138, 142"},
+"mr":{"tag":"चेक बाऊन्स","t":"चेक बाऊन्स झाला? कलम 138 मधील मुदती","s":"कलम 138 चे प्रकरण कडक मुदतींवर अवलंबून असते. एक मुदत चुकली तरी तक्रार फेटाळली जाऊ शकते.","b":["चेक त्यावरील तारखेपासून तीन महिन्यांच्या वैधता कालावधीत बँकेत सादर करणे आवश्यक आहे.","बँकेने चेक न वटता परत केल्याची माहिती मिळाल्यापासून 30 दिवसांच्या आत चेक देणाऱ्याला लेखी मागणी नोटीस पाठवावी.","नोटीस मिळाल्यापासून चेक देणाऱ्याला रक्कम भरण्यासाठी 15 दिवस मिळतात.","रक्कम न भरल्यास, ते 15 दिवस संपल्यानंतर एक महिन्याच्या आत तक्रार दाखल करावी. पुरेसे कारण असल्यासच न्यायालय विलंब माफ करू शकते.","2015 च्या दुरुस्तीनंतर, खात्यामार्फत वसुलीसाठी दिलेल्या चेकबाबत, चेक घेणाऱ्याची बँक शाखा जिथे आहे तिथे तक्रार दाखल होते."],"law":"परक्राम्य संलेख अधिनियम, 1881 – कलम 138, 142"},
+"hi":{"tag":"चेक बाउंस","t":"चेक बाउंस हुआ? धारा 138 की समय-सीमाएँ","s":"धारा 138 का मामला सख़्त समय-सीमाओं पर टिका होता है। एक भी समय-सीमा चूकने पर शिकायत ख़ारिज हो सकती है।","b":["चेक उस पर लिखी तारीख़ से तीन महीने की वैधता अवधि में बैंक में प्रस्तुत करना ज़रूरी है।","बैंक से चेक अनादरित होने की सूचना मिलने के 30 दिनों के भीतर चेक देने वाले को लिखित माँग नोटिस भेजें।","नोटिस मिलने के बाद चेक देने वाले को भुगतान के लिए 15 दिन मिलते हैं।","भुगतान न होने पर, उन 15 दिनों के ख़त्म होने के बाद एक महीने के भीतर शिकायत दायर करें। पर्याप्त कारण होने पर ही अदालत देरी माफ़ कर सकती है।","2015 के संशोधन के बाद, खाते के ज़रिए वसूली के लिए दिए गए चेक के मामले में शिकायत वहाँ दायर होती है जहाँ चेक पाने वाले की बैंक शाखा है।"],"law":"परक्राम्य लिखत अधिनियम, 1881 – धारा 138, 142"}},
+{"id":"13b-mutual-consent","date":"2026-12-17",
+"en":{"tag":"Family law","t":"Mutual consent divorce: how Section 13B works","s":"When both spouses agree to separate, the Hindu Marriage Act provides a simpler route.","b":["Both spouses file a joint petition stating they have lived separately for one year or more and agree the marriage should end.","The second motion is ordinarily made after six months, but not later than eighteen months, from the first petition.","The Supreme Court in Amardeep Singh v. Harveen Kaur (2017) held the six-month period is not mandatory; the Family Court can waive it in suitable cases.","Either spouse may withdraw consent before the decree is passed."],"law":"Hindu Marriage Act, 1955 – Section 13B"},
+"mr":{"tag":"कौटुंबिक कायदा","t":"परस्पर संमतीने घटस्फोट: कलम 13B कसे काम करते","s":"पती-पत्नी दोघेही वेगळे होण्यास तयार असतील, तर हिंदू विवाह कायदा सोपा मार्ग देतो.","b":["दोघे मिळून संयुक्त याचिका दाखल करतात की ते एक वर्ष किंवा अधिक काळ वेगळे राहत आहेत आणि विवाह संपुष्टात आणण्यास सहमत आहेत.","दुसरा प्रस्ताव साधारणपणे पहिल्या याचिकेनंतर सहा महिन्यांनी, पण अठरा महिन्यांच्या आत केला जातो.","अमरदीप सिंग वि. हरवीन कौर (2017) प्रकरणात सर्वोच्च न्यायालयाने सांगितले की सहा महिन्यांचा कालावधी बंधनकारक नाही; योग्य प्रकरणात कुटुंब न्यायालय तो माफ करू शकते.","हुकूमनामा होण्यापूर्वी कोणताही जोडीदार आपली संमती मागे घेऊ शकतो."],"law":"हिंदू विवाह कायदा, 1955 – कलम 13B"},
+"hi":{"tag":"पारिवारिक क़ानून","t":"आपसी सहमति से तलाक़: धारा 13B कैसे काम करती है","s":"जब पति-पत्नी दोनों अलग होने पर सहमत हों, तो हिंदू विवाह अधिनियम आसान रास्ता देता है।","b":["दोनों मिलकर संयुक्त याचिका दायर करते हैं कि वे एक वर्ष या उससे अधिक समय से अलग रह रहे हैं और विवाह समाप्त करने पर सहमत हैं।","दूसरा प्रस्ताव सामान्यतः पहली याचिका के छह महीने बाद, लेकिन अठारह महीने के भीतर किया जाता है।","अमरदीप सिंह बनाम हरवीन कौर (2017) में सर्वोच्च न्यायालय ने कहा कि छह महीने की अवधि अनिवार्य नहीं है; उपयुक्त मामलों में पारिवारिक न्यायालय इसे माफ़ कर सकता है।","डिक्री पारित होने से पहले कोई भी पक्ष अपनी सहमति वापस ले सकता है।"],"law":"हिंदू विवाह अधिनियम, 1955 – धारा 13B"}},
+{"id":"sarfaesi-s17","date":"2026-12-17",
+"en":{"tag":"Bank loans","t":"Bank took possession under SARFAESI? Your remedy before the DRT","s":"A borrower or any affected person can challenge measures taken by a bank under Section 13(4).","b":["The remedy is a Securitisation Application under Section 17 before the Debts Recovery Tribunal.","It must be filed within 45 days from the date the measure (such as taking possession) is taken.","The Tribunal can examine whether the bank followed the Act and the Security Interest (Enforcement) Rules, including the notices required before sale.","An appeal from the DRT's order lies to the Debts Recovery Appellate Tribunal."],"law":"SARFAESI Act, 2002 – Sections 13, 17, 18"},
+"mr":{"tag":"बँक कर्ज","t":"SARFAESI अंतर्गत बँकेने ताबा घेतला? DRT समोर तुमचा उपाय","s":"कलम 13(4) अंतर्गत बँकेने केलेल्या कारवाईला कर्जदार किंवा बाधित कोणतीही व्यक्ती आव्हान देऊ शकते.","b":["हा उपाय म्हणजे कलम 17 अंतर्गत कर्ज वसुली न्यायाधिकरणासमोर (DRT) सिक्युरिटायझेशन अर्ज दाखल करणे.","कारवाई (उदा. ताबा घेणे) झाल्याच्या तारखेपासून 45 दिवसांच्या आत अर्ज दाखल करावा लागतो.","बँकेने कायदा आणि सिक्युरिटी इंटरेस्ट (एन्फोर्समेंट) नियमांचे, विक्रीपूर्वीच्या आवश्यक नोटिसांसह, पालन केले का हे न्यायाधिकरण तपासू शकते.","DRT च्या आदेशाविरुद्ध कर्ज वसुली अपील न्यायाधिकरणाकडे (DRAT) अपील करता येते."],"law":"SARFAESI कायदा, 2002 – कलम 13, 17, 18"},
+"hi":{"tag":"बैंक ऋण","t":"SARFAESI के तहत बैंक ने क़ब्ज़ा लिया? DRT के सामने आपका उपाय","s":"धारा 13(4) के तहत बैंक की कार्रवाई को कर्ज़दार या कोई भी प्रभावित व्यक्ति चुनौती दे सकता है।","b":["उपाय है धारा 17 के तहत ऋण वसूली अधिकरण (DRT) के सामने सिक्योरिटाइज़ेशन आवेदन दायर करना।","यह आवेदन कार्रवाई (जैसे क़ब्ज़ा लेना) की तारीख़ से 45 दिनों के भीतर दायर करना होता है।","अधिकरण जाँच सकता है कि बैंक ने अधिनियम और सिक्योरिटी इंटरेस्ट (एनफ़ोर्समेंट) नियमों का, बिक्री से पहले की ज़रूरी नोटिसों सहित, पालन किया या नहीं।","DRT के आदेश के विरुद्ध ऋण वसूली अपील अधिकरण (DRAT) में अपील होती है।"],"law":"SARFAESI अधिनियम, 2002 – धारा 13, 17, 18"}},
+{"id":"rti-timelines","date":"2026-12-17",
+"en":{"tag":"RTI","t":"RTI: the timelines every applicant should know","s":"The Right to Information Act fixes time limits at each stage.","b":["The Public Information Officer must reply within 30 days of receiving the application (48 hours where life or liberty is involved).","If there is no reply or you are not satisfied, a first appeal lies to the First Appellate Authority within 30 days.","A second appeal lies to the State or Central Information Commission within 90 days of the first appeal decision, or of the date it should have been decided."],"law":"Right to Information Act, 2005 – Sections 7, 19"},
+"mr":{"tag":"माहिती अधिकार","t":"माहिती अधिकार: प्रत्येक अर्जदाराला माहीत असाव्यात अशा मुदती","s":"माहिती अधिकार कायदा प्रत्येक टप्प्यावर कालमर्यादा ठरवतो.","b":["जन माहिती अधिकाऱ्याने अर्ज मिळाल्यापासून 30 दिवसांत उत्तर द्यावे (जीवित किंवा स्वातंत्र्याशी संबंधित माहिती असल्यास 48 तासांत).","उत्तर न मिळाल्यास किंवा समाधान न झाल्यास, 30 दिवसांत प्रथम अपिलीय अधिकाऱ्याकडे प्रथम अपील करता येते.","प्रथम अपिलाच्या निर्णयापासून, किंवा निर्णय व्हायला हवा होता त्या तारखेपासून, 90 दिवसांत राज्य किंवा केंद्रीय माहिती आयोगाकडे द्वितीय अपील करता येते."],"law":"माहिती अधिकार कायदा, 2005 – कलम 7, 19"},
+"hi":{"tag":"सूचना का अधिकार","t":"सूचना का अधिकार: हर आवेदक को पता होनी चाहिए ये समय-सीमाएँ","s":"सूचना का अधिकार अधिनियम हर चरण के लिए समय-सीमा तय करता है।","b":["लोक सूचना अधिकारी को आवेदन मिलने के 30 दिनों में उत्तर देना होता है (जीवन या स्वतंत्रता से जुड़ी सूचना हो तो 48 घंटों में)।","उत्तर न मिलने या असंतुष्ट होने पर 30 दिनों के भीतर प्रथम अपीलीय अधिकारी के पास प्रथम अपील की जा सकती है।","प्रथम अपील के निर्णय की तारीख़ से, या जिस तारीख़ तक निर्णय होना चाहिए था उससे, 90 दिनों में राज्य या केंद्रीय सूचना आयोग में द्वितीय अपील की जा सकती है।"],"law":"सूचना का अधिकार अधिनियम, 2005 – धारा 7, 19"}},
+{"id":"deemed-conveyance","date":"2026-12-17",
+"en":{"tag":"Housing societies","t":"Builder not executing conveyance? Deemed conveyance explained","s":"Flat purchasers' societies in Maharashtra can seek conveyance even when the promoter does not cooperate.","b":["The promoter is bound to convey title of the land and building to the society.","If the promoter fails, the society can apply to the Competent Authority (District Deputy Registrar of Co-operative Societies) for a certificate of deemed conveyance under Section 11(3) of MOFA.","On the certificate being issued, the society can get the conveyance executed and registered through the authority.","Documents usually required include the society registration certificate, agreements of flat purchasers, approved plans, OC/CC and property records."],"law":"Maharashtra Ownership Flats Act, 1963 – Section 11"},
+"mr":{"tag":"गृहनिर्माण संस्था","t":"बिल्डर कन्व्हेयन्स करत नाही? मानीव अभिहस्तांतरण समजून घ्या","s":"महाराष्ट्रातील सदनिकाधारकांच्या संस्था प्रवर्तक सहकार्य करत नसतानाही अभिहस्तांतरण मिळवू शकतात.","b":["जमीन व इमारतीचा हक्क संस्थेच्या नावे हस्तांतरित करणे प्रवर्तकावर बंधनकारक आहे.","प्रवर्तकाने ते न केल्यास, संस्था MOFA च्या कलम 11(3) अंतर्गत सक्षम प्राधिकाऱ्याकडे (जिल्हा उपनिबंधक, सहकारी संस्था) मानीव अभिहस्तांतरण प्रमाणपत्रासाठी अर्ज करू शकते.","प्रमाणपत्र मिळाल्यावर, प्राधिकाऱ्यामार्फत अभिहस्तांतरण करून त्याची नोंदणी करून घेता येते.","सामान्यतः लागणारी कागदपत्रे: संस्था नोंदणी प्रमाणपत्र, सदनिकाधारकांचे करारनामे, मंजूर नकाशे, OC/CC आणि मालमत्ता अभिलेख."],"law":"महाराष्ट्र सदनिका मालकी हक्क कायदा (MOFA), 1963 – कलम 11"},
+"hi":{"tag":"हाउसिंग सोसाइटी","t":"बिल्डर कन्वेयन्स नहीं कर रहा? डीम्ड कन्वेयन्स को समझें","s":"महाराष्ट्र में फ़्लैट ख़रीदारों की सोसाइटी, प्रमोटर के सहयोग न करने पर भी कन्वेयन्स पा सकती है।","b":["ज़मीन और इमारत का स्वामित्व सोसाइटी को हस्तांतरित करना प्रमोटर का दायित्व है।","प्रमोटर के ऐसा न करने पर, सोसाइटी MOFA की धारा 11(3) के तहत सक्षम प्राधिकारी (ज़िला उप-निबंधक, सहकारी संस्थाएँ) के पास डीम्ड कन्वेयन्स प्रमाणपत्र के लिए आवेदन कर सकती है।","प्रमाणपत्र मिलने पर, प्राधिकारी के माध्यम से कन्वेयन्स निष्पादित और पंजीकृत कराया जा सकता है।","आमतौर पर ज़रूरी दस्तावेज़: सोसाइटी पंजीकरण प्रमाणपत्र, फ़्लैट ख़रीदारों के अनुबंध, स्वीकृत नक़्शे, OC/CC और संपत्ति अभिलेख।"],"law":"महाराष्ट्र ओनरशिप फ़्लैट्स अधिनियम (MOFA), 1963 – धारा 11"}}
+]}
+</script>
+<script>
+{
+const T={
+en:{g_t:"Disclaimer",g_p1:"As per the rules of the Bar Council of India, advocates are not permitted to solicit work or advertise in any manner.",g_p2:"By clicking \"I Agree\", you confirm that you are seeking information about LawMind Legal Services of your own accord, and that there has been no advertisement, solicitation, invitation or inducement of any sort from the advocate or anyone on his behalf.",g_p3:"The information on this website, including the articles, is for general information only and is not legal advice. Viewing this website or sending a message does not create an advocate–client relationship.",g_ok:"I Agree",g_exit:"Exit",
+n_adv:"Advocate",n_prac:"Practice",n_blog:"Blog",n_upd:"Updates",n_con:"Contact",n_appt:"Appointment",
+h_name:"Adv. Vijaykant Upadhyay, B.Sc., LL.B., MBA",h_sub:"Practising before the courts at Vasai and Palghar, forums in Mumbai, and the Bombay High Court. Office meetings and online consultations by appointment.",hours:"Office hours: 7:00 PM – 11:00 PM",h_cta1:"Request an appointment",h_cta2:"Areas of practice",
+a_h:"The advocate",a_enr:"Details",f_name:"Name",f_namev:"Adv. Vijaykant Upadhyay",f_no:"Enrolment no.",f_bc:"State Bar Council",f_bcv:"Bar Council of Maharashtra &amp; Goa",f_off:"Office",f_offv:"LawMind Legal Services, Nallasopara West",f_hrs:"Office hours",a_qual:"Qualifications",q_fc:"First Class",q1:"Viva College of Law, University of Mumbai, 2023",q2:"Nagpur University",q3:"University of Mumbai",
+p_h:"Areas of practice",p_courts:"Courts &amp; forums",
+ap_h:"Request an appointment",ap_lead:"Fill in the details and tap the button. Your request opens in WhatsApp, addressed to the office, for you to send.",l_nm:"Full name",l_ph:"Mobile number",l_mt:"Nature of matter",l_dt:"Preferred date",l_md:"Consultation mode",m1:"Office visit",m2:"Online – video",m3:"Online – phone",l_br:"Brief description (optional)",br_ph:"Court, case number if any, and a short note on the issue",send:"Send request on WhatsApp",hw_h:"How it works",
+steps:[["Send your request","Your details reach the office on WhatsApp at +91 99678 23430."],["Confirmation","The office replies with an available slot and the consultation terms."],["Share papers","For online consultations, send your case papers (PDF) at least 48 hours before the slot."],["Consultation","Meet at the office between 7 and 11 PM, or join the video or phone call at the confirmed time."]],
+ap_note:"Please do not send confidential documents until your appointment is confirmed. Sending a request does not create an advocate–client relationship.",e_pre:"Please enter ",e_nm:"your name",e_ph:"a 10-digit mobile number",e_and:" and ",
+b_h:"Blog – know the law",b_lead:"Short legal-awareness notes, added regularly. They give general information only and are not legal advice for any particular case.",b_read:"Read the article",b_law:"Law",b_more:"Show older articles",b_none:"Articles could not be loaded. Please refresh the page.",
+u_h:"Law updates",u_lead:"Changes in the law that affect matters handled at this office.",
+c_h:"Office &amp; contact",c_addr:"Office address",c_addrv:"Shop No. 229, Satyam Shivam Shopping Complex, Near Nallasopara Station, Platform No. 1, Nallasopara West, Dist. Palghar – 401203, Maharashtra",c_map:"Open in Google Maps",c_mob:"Mobile",c_mail:"Email",
+f_db:"Disclaimer:",f_d:"As per the rules of the Bar Council of India, advocates are not permitted to solicit work or advertise. The information on this website is true and genuine, is for general information only, and does not constitute legal advice or create an advocate–client relationship.",f_pb:"Privacy:",f_p:"This website does not store the details you type in the appointment form. They go only into the WhatsApp message you choose to send, and are used only to respond to your request."},
+mr:{g_t:"अस्वीकरण",g_p1:"भारतीय विधिज्ञ परिषदेच्या (बार कौन्सिल ऑफ इंडिया) नियमांनुसार वकिलांना कोणत्याही प्रकारे काम मागण्याची किंवा जाहिरात करण्याची परवानगी नाही.",g_p2:"\"मी सहमत आहे\" वर क्लिक करून, तुम्ही खात्री देता की लॉमाइंड लीगल सर्व्हिसेसबद्दलची माहिती तुम्ही स्वतःहून घेत आहात, आणि वकिलांकडून किंवा त्यांच्या वतीने कोणाकडूनही कोणतीही जाहिरात, विनंती, आमंत्रण किंवा प्रलोभन दिलेले नाही.",g_p3:"या संकेतस्थळावरील माहिती, लेखांसह, केवळ सर्वसाधारण माहितीसाठी आहे; तो कायदेशीर सल्ला नाही. हे संकेतस्थळ पाहिल्याने किंवा संदेश पाठवल्याने वकील–पक्षकार संबंध निर्माण होत नाही.",g_ok:"मी सहमत आहे",g_exit:"बाहेर पडा",
+n_adv:"वकील",n_prac:"कार्यक्षेत्र",n_blog:"ब्लॉग",n_upd:"अद्ययावत माहिती",n_con:"संपर्क",n_appt:"भेटीची वेळ",
+h_name:"ॲड. विजयकांत उपाध्याय, B.Sc., LL.B., MBA",h_sub:"वसई व पालघर येथील न्यायालये, मुंबईतील न्यायाधिकरणे आणि मुंबई उच्च न्यायालयात वकिली. कार्यालयीन भेट व ऑनलाइन सल्ला पूर्वनियोजित वेळेनुसार.",hours:"कार्यालयीन वेळ: सायं. 7:00 ते रात्री 11:00",h_cta1:"भेटीची वेळ मागा",h_cta2:"कार्यक्षेत्र",
+a_h:"वकिलांविषयी",a_enr:"तपशील",f_name:"नाव",f_namev:"ॲड. विजयकांत उपाध्याय",f_no:"नोंदणी क्रमांक",f_bc:"राज्य विधिज्ञ परिषद",f_bcv:"महाराष्ट्र व गोवा विधिज्ञ परिषद",f_off:"कार्यालय",f_offv:"लॉमाइंड लीगल सर्व्हिसेस, नालासोपारा पश्चिम",f_hrs:"कार्यालयीन वेळ",a_qual:"शैक्षणिक पात्रता",q_fc:"प्रथम श्रेणी",q1:"व्हिवा कॉलेज ऑफ लॉ, मुंबई विद्यापीठ, 2023",q2:"नागपूर विद्यापीठ",q3:"मुंबई विद्यापीठ",
+p_h:"कार्यक्षेत्र",p_courts:"न्यायालये व न्यायाधिकरणे",
+ap_h:"भेटीची वेळ मागा",ap_lead:"माहिती भरा आणि बटण दाबा. तुमची विनंती कार्यालयाच्या WhatsApp वर पाठवण्यासाठी तयार होऊन उघडेल.",l_nm:"पूर्ण नाव",l_ph:"मोबाइल क्रमांक",l_mt:"प्रकरणाचा प्रकार",l_dt:"सोयीची तारीख",l_md:"सल्ल्याची पद्धत",m1:"कार्यालयात भेट",m2:"ऑनलाइन – व्हिडिओ",m3:"ऑनलाइन – फोन",l_br:"थोडक्यात माहिती (ऐच्छिक)",br_ph:"न्यायालय, प्रकरण क्रमांक असल्यास, आणि समस्येबद्दल थोडक्यात",send:"WhatsApp वर विनंती पाठवा",hw_h:"प्रक्रिया",
+steps:[["विनंती पाठवा","तुमची माहिती +91 99678 23430 या WhatsApp क्रमांकावर कार्यालयाला मिळते."],["निश्चिती","कार्यालय उपलब्ध वेळ आणि सल्ल्याच्या अटी कळवते."],["कागदपत्रे पाठवा","ऑनलाइन सल्ल्यासाठी, ठरलेल्या वेळेच्या किमान 48 तास आधी प्रकरणाची कागदपत्रे (PDF) पाठवा."],["सल्ला","सायं. 7 ते रात्री 11 दरम्यान कार्यालयात भेटा, किंवा ठरलेल्या वेळी व्हिडिओ/फोन कॉलवर जोडा."]],
+ap_note:"भेट निश्चित होईपर्यंत गोपनीय कागदपत्रे पाठवू नका. विनंती पाठवल्याने वकील–पक्षकार संबंध निर्माण होत नाही.",e_pre:"कृपया ",e_nm:"तुमचे नाव",e_ph:"10 अंकी मोबाइल क्रमांक",e_and:" आणि ",e_post:" भरा.",
+b_h:"ब्लॉग – कायदा जाणून घ्या",b_lead:"नियमितपणे प्रसिद्ध होणाऱ्या कायदेविषयक जागृतीपर छोट्या नोंदी. या केवळ सर्वसाधारण माहितीसाठी आहेत; कोणत्याही विशिष्ट प्रकरणासाठी कायदेशीर सल्ला नाहीत.",b_read:"संपूर्ण लेख वाचा",b_law:"कायदा",b_more:"जुने लेख पाहा",b_none:"लेख लोड होऊ शकले नाहीत. कृपया पान रिफ्रेश करा.",
+u_h:"कायद्यातील बदल",u_lead:"या कार्यालयात हाताळल्या जाणाऱ्या प्रकरणांवर परिणाम करणारे कायद्यातील बदल.",
+c_h:"कार्यालय व संपर्क",c_addr:"कार्यालयाचा पत्ता",c_addrv:"दुकान क्र. 229, सत्यम शिवम शॉपिंग कॉम्प्लेक्स, नालासोपारा स्टेशनजवळ, प्लॅटफॉर्म क्र. 1, नालासोपारा (पश्चिम), जि. पालघर – 401203, महाराष्ट्र",c_map:"Google Maps मध्ये उघडा",c_mob:"मोबाइल",c_mail:"ईमेल",
+f_db:"अस्वीकरण:",f_d:"भारतीय विधिज्ञ परिषदेच्या नियमांनुसार वकिलांना काम मागण्याची किंवा जाहिरात करण्याची परवानगी नाही. या संकेतस्थळावरील माहिती खरी व अचूक असून केवळ सर्वसाधारण माहितीसाठी आहे; ती कायदेशीर सल्ला नाही आणि त्यातून वकील–पक्षकार संबंध निर्माण होत नाही.",f_pb:"गोपनीयता:",f_p:"भेटीच्या अर्जात तुम्ही भरलेली माहिती हे संकेतस्थळ साठवत नाही. ती फक्त तुम्ही पाठवायचे ठरवलेल्या WhatsApp संदेशात जाते आणि केवळ तुमच्या विनंतीला उत्तर देण्यासाठी वापरली जाते."},
+hi:{g_t:"अस्वीकरण",g_p1:"बार काउंसिल ऑफ इंडिया के नियमों के अनुसार अधिवक्ताओं को किसी भी प्रकार से काम माँगने या विज्ञापन करने की अनुमति नहीं है।",g_p2:"\"मैं सहमत हूँ\" पर क्लिक करके आप पुष्टि करते हैं कि आप लॉमाइंड लीगल सर्विसेज़ के बारे में जानकारी स्वयं अपनी इच्छा से ले रहे हैं, और अधिवक्ता या उनकी ओर से किसी के द्वारा कोई विज्ञापन, आग्रह, निमंत्रण या प्रलोभन नहीं दिया गया है।",g_p3:"इस वेबसाइट की जानकारी, लेखों सहित, केवल सामान्य जानकारी के लिए है; यह क़ानूनी सलाह नहीं है। वेबसाइट देखने या संदेश भेजने से अधिवक्ता–मुवक्किल संबंध नहीं बनता।",g_ok:"मैं सहमत हूँ",g_exit:"बाहर निकलें",
+n_adv:"अधिवक्ता",n_prac:"कार्यक्षेत्र",n_blog:"ब्लॉग",n_upd:"अपडेट",n_con:"संपर्क",n_appt:"अपॉइंटमेंट",
+h_name:"एडवोकेट विजयकांत उपाध्याय, B.Sc., LL.B., MBA",h_sub:"वसई और पालघर के न्यायालयों, मुंबई के अधिकरणों और बॉम्बे उच्च न्यायालय में वकालत। कार्यालय में मुलाक़ात और ऑनलाइन परामर्श पूर्व-निर्धारित समय पर।",hours:"कार्यालय समय: शाम 7:00 से रात 11:00 बजे तक",h_cta1:"अपॉइंटमेंट का अनुरोध करें",h_cta2:"कार्यक्षेत्र",
+a_h:"अधिवक्ता के बारे में",a_enr:"विवरण",f_name:"नाम",f_namev:"एडवोकेट विजयकांत उपाध्याय",f_no:"पंजीकरण संख्या",f_bc:"राज्य बार काउंसिल",f_bcv:"बार काउंसिल ऑफ महाराष्ट्र एंड गोवा",f_off:"कार्यालय",f_offv:"लॉमाइंड लीगल सर्विसेज़, नालासोपारा पश्चिम",f_hrs:"कार्यालय समय",a_qual:"शैक्षणिक योग्यता",q_fc:"प्रथम श्रेणी",q1:"विवा कॉलेज ऑफ लॉ, मुंबई विश्वविद्यालय, 2023",q2:"नागपुर विश्वविद्यालय",q3:"मुंबई विश्वविद्यालय",
+p_h:"कार्यक्षेत्र",p_courts:"न्यायालय और अधिकरण",
+ap_h:"अपॉइंटमेंट का अनुरोध करें",ap_lead:"विवरण भरें और बटन दबाएँ। आपका अनुरोध कार्यालय के WhatsApp पर भेजने के लिए तैयार होकर खुलेगा।",l_nm:"पूरा नाम",l_ph:"मोबाइल नंबर",l_mt:"मामले का प्रकार",l_dt:"सुविधाजनक तारीख़",l_md:"परामर्श का तरीक़ा",m1:"कार्यालय में मुलाक़ात",m2:"ऑनलाइन – वीडियो",m3:"ऑनलाइन – फ़ोन",l_br:"संक्षिप्त विवरण (वैकल्पिक)",br_ph:"न्यायालय, केस नंबर यदि हो, और समस्या के बारे में संक्षेप में",send:"WhatsApp पर अनुरोध भेजें",hw_h:"प्रक्रिया",
+steps:[["अनुरोध भेजें","आपका विवरण +91 99678 23430 पर WhatsApp के ज़रिए कार्यालय तक पहुँचता है।"],["पुष्टि","कार्यालय उपलब्ध समय और परामर्श की शर्तें बताता है।"],["दस्तावेज़ भेजें","ऑनलाइन परामर्श के लिए, तय समय से कम से कम 48 घंटे पहले केस के दस्तावेज़ (PDF) भेजें।"],["परामर्श","शाम 7 से रात 11 बजे के बीच कार्यालय में मिलें, या तय समय पर वीडियो/फ़ोन कॉल से जुड़ें।"]],
+ap_note:"अपॉइंटमेंट की पुष्टि होने तक गोपनीय दस्तावेज़ न भेजें। अनुरोध भेजने से अधिवक्ता–मुवक्किल संबंध नहीं बनता।",e_pre:"कृपया ",e_nm:"अपना नाम",e_ph:"10 अंकों का मोबाइल नंबर",e_and:" और ",e_post:" भरें।",
+b_h:"ब्लॉग – क़ानून जानें",b_lead:"नियमित रूप से जोड़े जाने वाले क़ानूनी जागरूकता के छोटे लेख। ये केवल सामान्य जानकारी के लिए हैं; किसी विशेष मामले के लिए क़ानूनी सलाह नहीं हैं।",b_read:"पूरा लेख पढ़ें",b_law:"क़ानून",b_more:"पुराने लेख देखें",b_none:"लेख लोड नहीं हो सके। कृपया पेज रीफ़्रेश करें।",
+u_h:"क़ानूनी अपडेट",u_lead:"इस कार्यालय में संभाले जाने वाले मामलों को प्रभावित करने वाले क़ानूनी बदलाव।",
+c_h:"कार्यालय और संपर्क",c_addr:"कार्यालय का पता",c_addrv:"दुकान नं. 229, सत्यम शिवम शॉपिंग कॉम्प्लेक्स, नालासोपारा स्टेशन के पास, प्लेटफ़ॉर्म नं. 1, नालासोपारा (पश्चिम), ज़िला पालघर – 401203, महाराष्ट्र",c_map:"Google Maps में खोलें",c_mob:"मोबाइल",c_mail:"ईमेल",
+f_db:"अस्वीकरण:",f_d:"बार काउंसिल ऑफ इंडिया के नियमों के अनुसार अधिवक्ताओं को काम माँगने या विज्ञापन करने की अनुमति नहीं है। इस वेबसाइट की जानकारी सत्य और वास्तविक है, केवल सामान्य जानकारी के लिए है, और यह न तो क़ानूनी सलाह है न इससे अधिवक्ता–मुवक्किल संबंध बनता है।",f_pb:"गोपनीयता:",f_p:"अपॉइंटमेंट फ़ॉर्म में भरी गई जानकारी यह वेबसाइट संग्रहीत नहीं करती। वह केवल उस WhatsApp संदेश में जाती है जिसे आप भेजना चुनते हैं, और केवल आपके अनुरोध का उत्तर देने के लिए उपयोग होती है।"}
+};
+const AREAS={
+en:[["Civil suits","Recovery, injunction, declaration and Specific Relief Act matters"],["Criminal matters","Complaints, applications under BNSS and bail matters"],["Family court","Divorce, maintenance and other matrimonial matters"],["Co-operative societies","Disputes and applications under the MCS Act, 1960"],["Cheque bounce","Complaints under Section 138, Negotiable Instruments Act"],["DRT &amp; SARFAESI","Original applications, securitisation applications and bank recovery suits"],["RERA &amp; consumer","MahaRERA complaints and consumer commission matters"],["Writ petitions","Matters before the Bombay High Court"],["Property documents","Drafting and registration of sale agreements, legal notices"],["RTI","Applications and appeals under the Right to Information Act"]],
+mr:[["दिवाणी दावे","वसुली, मनाई हुकूम, घोषणा आणि विशिष्ट दिलासा कायद्यांतर्गत प्रकरणे"],["फौजदारी प्रकरणे","तक्रारी, BNSS अंतर्गत अर्ज आणि जामीन प्रकरणे"],["कुटुंब न्यायालय","घटस्फोट, पोटगी आणि इतर वैवाहिक प्रकरणे"],["सहकारी संस्था","महाराष्ट्र सहकारी संस्था अधिनियम, 1960 अंतर्गत वाद व अर्ज"],["चेक बाऊन्स","परक्राम्य संलेख अधिनियम कलम 138 अंतर्गत तक्रारी"],["DRT व SARFAESI","मूळ अर्ज, सिक्युरिटायझेशन अर्ज आणि बँक वसुली दावे"],["RERA व ग्राहक","महारेरा तक्रारी आणि ग्राहक आयोगातील प्रकरणे"],["रिट याचिका","मुंबई उच्च न्यायालयातील प्रकरणे"],["मालमत्ता दस्तऐवज","विक्री करारनामे तयार करणे व नोंदणी, कायदेशीर नोटिसा"],["माहिती अधिकार","माहिती अधिकार कायद्यांतर्गत अर्ज व अपिले"]],
+hi:[["दीवानी वाद","वसूली, निषेधाज्ञा, घोषणा और विनिर्दिष्ट अनुतोष अधिनियम के मामले"],["आपराधिक मामले","शिकायतें, BNSS के तहत आवेदन और ज़मानत मामले"],["पारिवारिक न्यायालय","तलाक़, भरण-पोषण और अन्य वैवाहिक मामले"],["सहकारी संस्थाएँ","महाराष्ट्र सहकारी संस्था अधिनियम, 1960 के तहत विवाद और आवेदन"],["चेक बाउंस","परक्राम्य लिखत अधिनियम की धारा 138 के तहत शिकायतें"],["DRT और SARFAESI","मूल आवेदन, सिक्योरिटाइज़ेशन आवेदन और बैंक वसूली वाद"],["RERA और उपभोक्ता","महारेरा शिकायतें और उपभोक्ता आयोग के मामले"],["रिट याचिकाएँ","बॉम्बे उच्च न्यायालय के मामले"],["संपत्ति दस्तावेज़","बिक्री अनुबंधों का मसौदा व पंजीकरण, क़ानूनी नोटिस"],["सूचना का अधिकार","सूचना का अधिकार अधिनियम के तहत आवेदन और अपील"]]};
+const FORUMS={
+en:["Civil &amp; Criminal Courts, Vasai","Family Court, Vasai","Courts at Palghar","Co-operative authorities, Vasai","Debts Recovery Tribunals, Mumbai","MahaRERA","Consumer Commission, Palghar","Bombay High Court"],
+mr:["दिवाणी व फौजदारी न्यायालये, वसई","कुटुंब न्यायालय, वसई","पालघर येथील न्यायालये","सहकार विभाग प्राधिकारी, वसई","कर्ज वसुली न्यायाधिकरणे, मुंबई","महारेरा","ग्राहक आयोग, पालघर","मुंबई उच्च न्यायालय"],
+hi:["दीवानी व आपराधिक न्यायालय, वसई","पारिवारिक न्यायालय, वसई","पालघर के न्यायालय","सहकारिता प्राधिकारी, वसई","ऋण वसूली अधिकरण, मुंबई","महारेरा","उपभोक्ता आयोग, पालघर","बॉम्बे उच्च न्यायालय"]};
+const MATTERS={
+en:["Civil suit / property","Criminal matter","Family / divorce","Co-operative society","Cheque bounce (Sec. 138)","DRT / SARFAESI / bank loan","RERA / consumer","High Court writ","Sale agreement / documents","RTI","Other"],
+mr:["दिवाणी दावा / मालमत्ता","फौजदारी प्रकरण","कौटुंबिक / घटस्फोट","सहकारी संस्था","चेक बाऊन्स (कलम 138)","DRT / SARFAESI / बँक कर्ज","RERA / ग्राहक","उच्च न्यायालय रिट","विक्री करार / दस्तऐवज","माहिती अधिकार","इतर"],
+hi:["दीवानी वाद / संपत्ति","आपराधिक मामला","पारिवारिक / तलाक़","सहकारी संस्था","चेक बाउंस (धारा 138)","DRT / SARFAESI / बैंक ऋण","RERA / उपभोक्ता","उच्च न्यायालय रिट","बिक्री अनुबंध / दस्तावेज़","सूचना का अधिकार","अन्य"]};
+const UPS={
+en:[["1 July 2024","New criminal laws in force","The Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam replaced the IPC, CrPC and Indian Evidence Act. For example, an application to the Magistrate for police investigation is now made under Section 175(3) BNSS (earlier Section 156(3) CrPC)."],["2019","Separate chapter for housing societies","Chapter XIII-B was added to the Maharashtra Co-operative Societies Act, 1960, with provisions specific to co-operative housing societies."],["2017","Real estate regulation in Maharashtra","MahaRERA began functioning under the Real Estate (Regulation and Development) Act, 2016, handling complaints by allottees against promoters of registered projects."],["2015","Where to file a cheque bounce case","The Negotiable Instruments Act was amended so that Section 138 complaints are filed where the payee's bank branch is located."]],
+mr:[["1 जुलै 2024","नवीन फौजदारी कायदे लागू","भारतीय न्याय संहिता, भारतीय नागरिक सुरक्षा संहिता आणि भारतीय साक्ष्य अधिनियम यांनी IPC, CrPC आणि भारतीय पुरावा कायद्याची जागा घेतली. उदा., दंडाधिकाऱ्यांमार्फत पोलीस तपासासाठीचा अर्ज आता BNSS कलम 175(3) अंतर्गत केला जातो (पूर्वी CrPC कलम 156(3))."],["2019","गृहनिर्माण संस्थांसाठी स्वतंत्र प्रकरण","महाराष्ट्र सहकारी संस्था अधिनियम, 1960 मध्ये सहकारी गृहनिर्माण संस्थांसाठी विशेष तरतुदी असलेले प्रकरण XIII-B समाविष्ट करण्यात आले."],["2017","महाराष्ट्रात स्थावर संपदा नियमन","स्थावर संपदा (विनियमन व विकास) अधिनियम, 2016 अंतर्गत महारेरा कार्यरत झाले; नोंदणीकृत प्रकल्पांच्या प्रवर्तकांविरुद्ध खरेदीदारांच्या तक्रारी ते हाताळते."],["2015","चेक बाऊन्स प्रकरण कुठे दाखल करावे","परक्राम्य संलेख अधिनियमात दुरुस्ती होऊन, कलम 138 च्या तक्रारी चेक घेणाऱ्याची बँक शाखा जिथे आहे तिथे दाखल करण्याची तरतूद झाली."]],
+hi:[["1 जुलाई 2024","नए आपराधिक क़ानून लागू","भारतीय न्याय संहिता, भारतीय नागरिक सुरक्षा संहिता और भारतीय साक्ष्य अधिनियम ने IPC, CrPC और भारतीय साक्ष्य अधिनियम का स्थान लिया। उदाहरण के लिए, मजिस्ट्रेट के माध्यम से पुलिस जाँच का आवेदन अब BNSS की धारा 175(3) के तहत होता है (पहले CrPC की धारा 156(3))।"],["2019","हाउसिंग सोसाइटियों के लिए अलग अध्याय","महाराष्ट्र सहकारी संस्था अधिनियम, 1960 में सहकारी आवास संस्थाओं के लिए विशेष प्रावधानों वाला अध्याय XIII-B जोड़ा गया।"],["2017","महाराष्ट्र में रियल एस्टेट नियमन","रियल एस्टेट (विनियमन और विकास) अधिनियम, 2016 के तहत महारेरा ने काम शुरू किया; यह पंजीकृत परियोजनाओं के प्रमोटरों के विरुद्ध आवंटियों की शिकायतें सुनता है।"],["2015","चेक बाउंस का मामला कहाँ दायर करें","परक्राम्य लिखत अधिनियम में संशोधन कर प्रावधान किया गया कि धारा 138 की शिकायतें वहाँ दायर हों जहाँ चेक पाने वाले की बैंक शाखा है।"]]};
+
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let lang='en',posts=null,showAll=false;
+try{const s=localStorage.getItem('lm_lang');if(T[s])lang=s}catch(e){}
+
+function renderPosts(){
+  const box=$('bg'),t=T[lang];
+  if(!posts){box.innerHTML='';return}
+  if(!posts.length){box.innerHTML=`<p>${t.b_none}</p>`;$('more').hidden=true;return}
+  const loc={en:'en-IN',mr:'mr-IN',hi:'hi-IN'}[lang];
+  const list=showAll?posts:posts.slice(0,6);
+  box.innerHTML=list.map(p=>{const c=p[lang]||p.en,[y,m,d]=String(p.date).split('-').map(Number);
+    const dt=y?new Date(y,m-1,d).toLocaleDateString(loc,{day:'numeric',month:'long',year:'numeric'}):'';
+    return `<article class="post"><div class="tg">${esc(c.tag)} · ${esc(dt)}</div><h3>${esc(c.t)}</h3><p>${esc(c.s)}</p><details><summary>${t.b_read}</summary><ul>${(c.b||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="src">${t.b_law}: ${esc(c.law)}</p></details></article>`}).join('');
+  $('more').hidden=showAll||posts.length<=6;
+}
+
+function apply(l){
+  lang=l;const t=T[l];
+  document.documentElement.lang=l;
+  document.querySelectorAll('[data-t]').forEach(e=>{const v=t[e.dataset.t];if(typeof v==='string')e.innerHTML=v});
+  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+  $('br').placeholder=t.br_ph;
+  $('pg').innerHTML=AREAS[l].map(a=>`<div><b>${a[0]}</b><span>${a[1]}</span></div>`).join('');
+  $('fl').innerHTML=FORUMS[l].map(f=>`<li>${f}</li>`).join('');
+  const si=$('mt').selectedIndex;
+  $('mt').innerHTML=MATTERS[l].map((o,i)=>`<option value="${i}">${o}</option>`).join('');
+  if(si>0)$('mt').selectedIndex=si;
+  $('steps').innerHTML=t.steps.map(s=>`<li><b>${s[0]}</b>${s[1]}</li>`).join('');
+  $('ul').innerHTML=UPS[l].map(u=>`<li><time>${u[0]}</time><b>${u[1]}</b><p>${u[2]}</p></li>`).join('');
+  $('err').textContent='';
+  renderPosts();build();
+  try{localStorage.setItem('lm_lang',l)}catch(e){}
+}
+document.querySelectorAll('[data-l]').forEach(b=>b.addEventListener('click',()=>apply(b.dataset.l)));
+
+const send=$('send');
+const fmt=d=>{if(!d)return'';const [y,m,dd]=d.split('-');return `${dd}/${m}/${y}`};
+function build(){
+  const md=document.querySelector('input[name=md]:checked')?.value||'';
+  const lines=["*Appointment request – LawMind Legal Services*",`Name: ${$('nm').value.trim()}`,`Mobile: ${$('ph').value.trim()}`,`Matter: ${MATTERS.en[+$('mt').value||0]}`,`Mode: ${md}`];
+  if($('dt').value)lines.push(`Preferred date: ${fmt($('dt').value)}`);
+  if($('br').value.trim())lines.push(`Details: ${$('br').value.trim()}`);
+  lines.push(`Language: ${({en:'English',mr:'Marathi',hi:'Hindi'})[lang]}`);
+  send.href='https://wa.me/919967823430?text='+encodeURIComponent(lines.join('\n'));
+}
+const td=new Date();$('dt').min=`${td.getFullYear()}-${String(td.getMonth()+1).padStart(2,'0')}-${String(td.getDate()).padStart(2,'0')}`;
+$('af').addEventListener('input',()=>{build();$('err').textContent=''});
+$('af').addEventListener('change',build);
+$('af').addEventListener('submit',e=>e.preventDefault());
+send.addEventListener('click',e=>{
+  build();const t=T[lang],miss=[];
+  if(!$('nm').value.trim())miss.push(t.e_nm);
+  if($('ph').value.replace(/\D/g,'').length<10)miss.push(t.e_ph);
+  if(miss.length){e.preventDefault();$('err').textContent=t.e_pre+miss.join(t.e_and)+(t.e_post||'.');}
+});
+$('more').addEventListener('click',()=>{showAll=true;renderPosts()});
+
+Promise.resolve(JSON.parse(document.getElementById('postsdata').textContent)).then(j=>{
+  posts=(Array.isArray(j.posts)?j.posts:[]).filter(p=>p&&p.en).sort((a,b)=>String(b.date).localeCompare(String(a.date)));renderPosts();
+}).catch(()=>{posts=[];renderPosts()});
+
+apply(lang);
+
+const gate=$('gate');let ok=false;
+try{ok=sessionStorage.getItem('lm_ok')==='1'}catch(e){}
+if(ok)gate.classList.add('off');else $('agree').focus();
+$('agree').addEventListener('click',()=>{gate.classList.add('off');try{sessionStorage.setItem('lm_ok','1')}catch(e){}});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
