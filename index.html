@@ -86,7 +86,7 @@ nav a.bk{background:var(--gold);color:var(--navy);font-weight:700;border-radius:
     </a>
     <div class="hr">
       <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="mr">मराठी</button><button type="button" data-l="hi">हिंदी</button></div>
-      <nav class="scroll" aria-label="Sections"><a href="#about" data-t="n_adv"></a><a href="#practice" data-t="n_prac"></a><a href="#blog" data-t="n_blog"></a><a href="#updates" data-t="n_upd"></a><a href="#courts" data-t="n_ct"></a><a href="#faq" data-t="n_faq"></a><a href="#contact" data-t="n_con"></a><a class="bk" href="#appointment" data-t="n_appt"></a></nav>
+      <nav class="scroll" aria-label="Sections"><a href="#about" data-t="n_adv"></a><a href="#practice" data-t="n_prac"></a><a href="#blog" data-t="n_blog"></a><a href="#sc" data-t="n_sc"></a><a href="#updates" data-t="n_upd"></a><a href="#courts" data-t="n_ct"></a><a href="#faq" data-t="n_faq"></a><a href="#contact" data-t="n_con"></a><a class="bk" href="#appointment" data-t="n_appt"></a></nav>
     </div>
   </div>
 </header>
@@ -298,6 +298,15 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
 .ul b{display:block;font:700 22px/1.25 var(--serif);margin:2px 0 4px}
 .ul p{margin:0;max-width:760px}
 </style>
+<section id="sc">
+  <div class="wrap">
+    <h2 data-t="sc_h"></h2>
+    <p class="lead" data-t="sc_lead"></p>
+    <div class="bg" id="scg"></div>
+    <button class="more" id="scmore" type="button" hidden data-t="b_more"></button>
+  </div>
+</section>
+
 <section id="updates">
   <div class="wrap">
     <h2 data-t="u_h"></h2>
@@ -435,7 +444,7 @@ footer b{color:#fff}
 {
 const T={
 en:{g_t:"Disclaimer",g_p1:"As per the rules of the Bar Council of India, advocates are not permitted to solicit work or advertise in any manner.",g_p2:"By clicking \"I Agree\", you confirm that you are seeking information about LawMind Legal Services of your own accord, and that there has been no advertisement, solicitation, invitation or inducement of any sort from the advocate or anyone on his behalf.",g_p3:"The information on this website, including the articles, is for general information only and is not legal advice. Viewing this website or sending a message does not create an advocate–client relationship.",g_ok:"I Agree",g_exit:"Exit",
-n_adv:"Advocate",n_prac:"Practice",n_blog:"Blog",n_upd:"Updates",n_con:"Contact",n_appt:"Appointment",
+n_adv:"Advocate",n_prac:"Practice",n_blog:"Blog",n_sc:"SC judgments",sc_h:"Supreme Court judgments – quashing of FIR",sc_lead:"Short notes on recent Supreme Court judgments on quashing of FIRs and criminal proceedings (Section 528 BNSS, earlier Section 482 CrPC, and Article 226). General information only; read the full judgment before relying on it.",sc_read:"Read the case note",sc_case:"Case",sc_bench:"Bench",sc_src:"Source",sc_dr:"Reported",sc_dd:"Decided",sc_none:"Judgment notes could not be loaded. Please refresh the page.",n_upd:"Updates",n_con:"Contact",n_appt:"Appointment",
 h_name:"Adv. Vijaykant Upadhyay, B.Sc., LL.B., MBA",h_sub:"Practising before the courts at Vasai and Palghar, forums in Mumbai, and the Bombay High Court. Office meetings and online consultations by appointment.",hours:"Office hours: 7:00 PM – 11:00 PM",hours_v:"7:00 PM – 11:00 PM",h_cta1:"Request an appointment",h_cta2:"Areas of practice",
 a_h:"The advocate",a_intro:"<p><b>Adv. Vijaykant Upadhyay</b> practises as an advocate under the name <b>LawMind Legal Services</b>, with his office at Nallasopara West, District Palghar. He holds an LL.B. (First Class), an MBA in Marketing and Finance, and a B.Sc. in Physics.</p><p>His practice covers civil suits under the Specific Relief Act, co-operative housing society matters including deemed conveyance, family court and matrimonial matters, cheque bounce cases under the Negotiable Instruments Act, and bank recovery matters before the Debts Recovery Tribunal.</p><p>He appears before the courts at Vasai and Palghar, co-operative and RERA authorities, the Debts Recovery Tribunals in Mumbai, and the Bombay High Court. Office meetings are held in the evenings, and online consultations are available by appointment.</p>",a_enr:"Details",f_name:"Name",f_namev:"Adv. Vijaykant Upadhyay",f_no:"Enrolment no.",f_bc:"State Bar Council",f_bcv:"Bar Council of Maharashtra &amp; Goa",f_off:"Office",f_offv:"LawMind Legal Services, Nallasopara West",f_hrs:"Office hours",a_qual:"Qualifications",q_fc:"First Class",q1:"University of Mumbai",q2:"Nagpur University",q3:"University of Mumbai",
 p_h:"Areas of practice",p_courts:"Courts &amp; forums",
@@ -447,7 +456,7 @@ u_h:"Law updates",u_lead:"Changes in the law that affect matters handled at this
 c_h:"Office &amp; contact",c_addr:"Office address",c_addrv:"Shop No. 229, Satyam Shivam Shopping Complex, Near Nallasopara Station, Platform No. 1, Nallasopara West, Dist. Palghar – 401203, Maharashtra",c_map:"Open in Google Maps",c_mob:"Mobile",c_mail:"Email",
 f_db:"Disclaimer:",f_d:"As per the rules of the Bar Council of India, advocates are not permitted to solicit work or advertise. The information on this website is true and genuine, is for general information only, and does not constitute legal advice or create an advocate–client relationship.",f_pb:"Privacy:",f_p:"This website does not store the details you type in the appointment form. They go only into the WhatsApp message you choose to send, and are used only to respond to your request."},
 mr:{g_t:"अस्वीकरण",g_p1:"भारतीय विधिज्ञ परिषदेच्या (बार कौन्सिल ऑफ इंडिया) नियमांनुसार वकिलांना कोणत्याही प्रकारे काम मागण्याची किंवा जाहिरात करण्याची परवानगी नाही.",g_p2:"\"मी सहमत आहे\" वर क्लिक करून, तुम्ही खात्री देता की लॉमाइंड लीगल सर्व्हिसेसबद्दलची माहिती तुम्ही स्वतःहून घेत आहात, आणि वकिलांकडून किंवा त्यांच्या वतीने कोणाकडूनही कोणतीही जाहिरात, विनंती, आमंत्रण किंवा प्रलोभन दिलेले नाही.",g_p3:"या संकेतस्थळावरील माहिती, लेखांसह, केवळ सर्वसाधारण माहितीसाठी आहे; तो कायदेशीर सल्ला नाही. हे संकेतस्थळ पाहिल्याने किंवा संदेश पाठवल्याने वकील–पक्षकार संबंध निर्माण होत नाही.",g_ok:"मी सहमत आहे",g_exit:"बाहेर पडा",
-n_adv:"वकील",n_prac:"कार्यक्षेत्र",n_blog:"ब्लॉग",n_upd:"अद्ययावत माहिती",n_con:"संपर्क",n_appt:"भेटीची वेळ",
+n_adv:"वकील",n_prac:"कार्यक्षेत्र",n_blog:"ब्लॉग",n_sc:"सर्वोच्च न्यायालय निकाल",sc_h:"सर्वोच्च न्यायालयाचे निकाल – FIR रद्द करणे",sc_lead:"FIR आणि फौजदारी कार्यवाही रद्द करण्याबाबत (कलम 528 BNSS, पूर्वीचे कलम 482 CrPC, आणि अनुच्छेद 226) सर्वोच्च न्यायालयाच्या अलीकडील निकालांवरील संक्षिप्त नोंदी. केवळ सर्वसाधारण माहिती; त्यावर अवलंबून राहण्यापूर्वी संपूर्ण निकाल वाचा.",sc_read:"निकालाची नोंद वाचा",sc_case:"प्रकरण",sc_bench:"खंडपीठ",sc_src:"स्रोत",sc_dr:"वृत्त प्रसिद्ध",sc_dd:"निकाल दिनांक",sc_none:"निकालांच्या नोंदी लोड होऊ शकल्या नाहीत. कृपया पान रिफ्रेश करा.",n_upd:"अद्ययावत माहिती",n_con:"संपर्क",n_appt:"भेटीची वेळ",
 h_name:"ॲड. विजयकांत उपाध्याय, B.Sc., LL.B., MBA",h_sub:"वसई व पालघर येथील न्यायालये, मुंबईतील न्यायाधिकरणे आणि मुंबई उच्च न्यायालयात वकिली. कार्यालयीन भेट व ऑनलाइन सल्ला पूर्वनियोजित वेळेनुसार.",hours:"कार्यालयीन वेळ: सायं. 7:00 ते रात्री 11:00",hours_v:"सायं. 7:00 ते रात्री 11:00",h_cta1:"भेटीची वेळ मागा",h_cta2:"कार्यक्षेत्र",
 a_h:"वकिलांविषयी",a_intro:"<p><b>ॲड. विजयकांत उपाध्याय</b> हे <b>लॉमाइंड लीगल सर्व्हिसेस</b> या नावाने वकिली करतात. त्यांचे कार्यालय नालासोपारा (पश्चिम), जिल्हा पालघर येथे आहे. त्यांनी एलएल.बी. (प्रथम श्रेणी), मार्केटिंग व फायनान्स विषयात एमबीए आणि भौतिकशास्त्रात बी.एस्सी. पदवी प्राप्त केली आहे.</p><p>त्यांच्या कार्यक्षेत्रात विशिष्ट दिलासा कायद्यांतर्गत दिवाणी दावे, मानीव अभिहस्तांतरणासह सहकारी गृहनिर्माण संस्थांची प्रकरणे, कुटुंब न्यायालय व वैवाहिक प्रकरणे, परक्राम्य संलेख अधिनियमांतर्गत चेक बाऊन्स प्रकरणे आणि कर्ज वसुली न्यायाधिकरणासमोरील बँक वसुली प्रकरणे यांचा समावेश आहे.</p><p>ते वसई व पालघर येथील न्यायालये, सहकार व रेरा प्राधिकरणे, मुंबईतील कर्ज वसुली न्यायाधिकरणे आणि मुंबई उच्च न्यायालयासमोर काम पाहतात. कार्यालयीन भेटी सायंकाळी होतात आणि ऑनलाइन सल्ला पूर्वनियोजित वेळेनुसार उपलब्ध आहे.</p>",a_enr:"तपशील",f_name:"नाव",f_namev:"ॲड. विजयकांत उपाध्याय",f_no:"नोंदणी क्रमांक",f_bc:"राज्य विधिज्ञ परिषद",f_bcv:"महाराष्ट्र व गोवा विधिज्ञ परिषद",f_off:"कार्यालय",f_offv:"लॉमाइंड लीगल सर्व्हिसेस, नालासोपारा पश्चिम",f_hrs:"कार्यालयीन वेळ",a_qual:"शैक्षणिक पात्रता",q_fc:"प्रथम श्रेणी",q1:"मुंबई विद्यापीठ",q2:"नागपूर विद्यापीठ",q3:"मुंबई विद्यापीठ",
 p_h:"कार्यक्षेत्र",p_courts:"न्यायालये व न्यायाधिकरणे",
@@ -459,7 +468,7 @@ u_h:"कायद्यातील बदल",u_lead:"या कार्या
 c_h:"कार्यालय व संपर्क",c_addr:"कार्यालयाचा पत्ता",c_addrv:"दुकान क्र. 229, सत्यम शिवम शॉपिंग कॉम्प्लेक्स, नालासोपारा स्टेशनजवळ, प्लॅटफॉर्म क्र. 1, नालासोपारा (पश्चिम), जि. पालघर – 401203, महाराष्ट्र",c_map:"Google Maps मध्ये उघडा",c_mob:"मोबाइल",c_mail:"ईमेल",
 f_db:"अस्वीकरण:",f_d:"भारतीय विधिज्ञ परिषदेच्या नियमांनुसार वकिलांना काम मागण्याची किंवा जाहिरात करण्याची परवानगी नाही. या संकेतस्थळावरील माहिती खरी व अचूक असून केवळ सर्वसाधारण माहितीसाठी आहे; ती कायदेशीर सल्ला नाही आणि त्यातून वकील–पक्षकार संबंध निर्माण होत नाही.",f_pb:"गोपनीयता:",f_p:"भेटीच्या अर्जात तुम्ही भरलेली माहिती हे संकेतस्थळ साठवत नाही. ती फक्त तुम्ही पाठवायचे ठरवलेल्या WhatsApp संदेशात जाते आणि केवळ तुमच्या विनंतीला उत्तर देण्यासाठी वापरली जाते."},
 hi:{g_t:"अस्वीकरण",g_p1:"बार काउंसिल ऑफ इंडिया के नियमों के अनुसार अधिवक्ताओं को किसी भी प्रकार से काम माँगने या विज्ञापन करने की अनुमति नहीं है।",g_p2:"\"मैं सहमत हूँ\" पर क्लिक करके आप पुष्टि करते हैं कि आप लॉमाइंड लीगल सर्विसेज़ के बारे में जानकारी स्वयं अपनी इच्छा से ले रहे हैं, और अधिवक्ता या उनकी ओर से किसी के द्वारा कोई विज्ञापन, आग्रह, निमंत्रण या प्रलोभन नहीं दिया गया है।",g_p3:"इस वेबसाइट की जानकारी, लेखों सहित, केवल सामान्य जानकारी के लिए है; यह क़ानूनी सलाह नहीं है। वेबसाइट देखने या संदेश भेजने से अधिवक्ता–मुवक्किल संबंध नहीं बनता।",g_ok:"मैं सहमत हूँ",g_exit:"बाहर निकलें",
-n_adv:"अधिवक्ता",n_prac:"कार्यक्षेत्र",n_blog:"ब्लॉग",n_upd:"अपडेट",n_con:"संपर्क",n_appt:"अपॉइंटमेंट",
+n_adv:"अधिवक्ता",n_prac:"कार्यक्षेत्र",n_blog:"ब्लॉग",n_sc:"सुप्रीम कोर्ट निर्णय",sc_h:"सुप्रीम कोर्ट के निर्णय – FIR रद्द करना",sc_lead:"FIR और आपराधिक कार्यवाही रद्द करने पर (धारा 528 BNSS, पहले धारा 482 CrPC, और अनुच्छेद 226) सुप्रीम कोर्ट के हाल के निर्णयों पर संक्षिप्त नोट। केवल सामान्य जानकारी; इस पर भरोसा करने से पहले पूरा निर्णय पढ़ें।",sc_read:"निर्णय का नोट पढ़ें",sc_case:"मामला",sc_bench:"पीठ",sc_src:"स्रोत",sc_dr:"रिपोर्ट",sc_dd:"निर्णय तिथि",sc_none:"निर्णय नोट लोड नहीं हो सके। कृपया पेज रीफ़्रेश करें।",n_upd:"अपडेट",n_con:"संपर्क",n_appt:"अपॉइंटमेंट",
 h_name:"एडवोकेट विजयकांत उपाध्याय, B.Sc., LL.B., MBA",h_sub:"वसई और पालघर के न्यायालयों, मुंबई के अधिकरणों और बॉम्बे उच्च न्यायालय में वकालत। कार्यालय में मुलाक़ात और ऑनलाइन परामर्श पूर्व-निर्धारित समय पर।",hours:"कार्यालय समय: शाम 7:00 से रात 11:00 बजे तक",hours_v:"शाम 7:00 से रात 11:00 बजे तक",h_cta1:"अपॉइंटमेंट का अनुरोध करें",h_cta2:"कार्यक्षेत्र",
 a_h:"अधिवक्ता के बारे में",a_intro:"<p><b>एडवोकेट विजयकांत उपाध्याय</b> <b>लॉमाइंड लीगल सर्विसेज़</b> के नाम से वकालत करते हैं। उनका कार्यालय नालासोपारा (पश्चिम), ज़िला पालघर में है। उन्होंने एलएल.बी. (प्रथम श्रेणी), मार्केटिंग और फ़ाइनेंस में एमबीए तथा भौतिकी में बी.एससी. की उपाधि प्राप्त की है।</p><p>उनके कार्यक्षेत्र में विनिर्दिष्ट अनुतोष अधिनियम के तहत दीवानी वाद, डीम्ड कन्वेयन्स सहित सहकारी आवास संस्थाओं के मामले, पारिवारिक न्यायालय व वैवाहिक मामले, परक्राम्य लिखत अधिनियम के तहत चेक बाउंस मामले और ऋण वसूली अधिकरण के समक्ष बैंक वसूली मामले शामिल हैं।</p><p>वे वसई और पालघर के न्यायालयों, सहकारिता व रेरा प्राधिकरणों, मुंबई के ऋण वसूली अधिकरणों तथा बॉम्बे उच्च न्यायालय के समक्ष पेश होते हैं। कार्यालय में मुलाक़ात शाम को होती है और ऑनलाइन परामर्श पूर्व-निर्धारित समय पर उपलब्ध है।</p>",a_enr:"विवरण",f_name:"नाम",f_namev:"एडवोकेट विजयकांत उपाध्याय",f_no:"पंजीकरण संख्या",f_bc:"राज्य बार काउंसिल",f_bcv:"बार काउंसिल ऑफ महाराष्ट्र एंड गोवा",f_off:"कार्यालय",f_offv:"लॉमाइंड लीगल सर्विसेज़, नालासोपारा पश्चिम",f_hrs:"कार्यालय समय",a_qual:"शैक्षणिक योग्यता",q_fc:"प्रथम श्रेणी",q1:"मुंबई विश्वविद्यालय",q2:"नागपुर विश्वविद्यालय",q3:"मुंबई विश्वविद्यालय",
 p_h:"कार्यक्षेत्र",p_courts:"न्यायालय और अधिकरण",
@@ -513,7 +522,23 @@ function renderPosts(){
     return `<article class="post" id="${id}" data-full="${p.full?1:''}" data-pid="${esc(p.id)}"><div class="tg">${esc(c.tag)} · ${esc(dt)}${mins?` · <span class="rt">${mins} ${t.b_min}</span>`:''}</div><h3>${esc(c.t)}</h3><p>${esc(c.s)}</p><details><summary>${t.b_read}</summary><ul>${(c.b||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="art"></div><p class="src">${t.b_law}: ${esc(c.law)}</p><div class="af"><p class="afq">${t.af_q}</p><div class="afr"><button type="button" class="afb" data-v="1" aria-pressed="false">${t.af_yes}</button><button type="button" class="afb" data-v="0" aria-pressed="false">${t.af_no}</button></div><textarea class="afc" rows="3" aria-label="${t.af_ph}" placeholder="${t.af_ph}"></textarea><a class="afs" href="https://wa.me/919967823430" target="_blank" rel="noopener">${t.af_send}</a><p class="afm" role="status"></p><p class="fbnote">${t.af_note}</p></div></details><button type="button" class="cl" data-id="${id}">${t.b_copy}</button></article>`}).join('');
   $('more').hidden=showAll||pool.length<=6;
 }
+let sc=null,scAll=false;
+function renderSC(){const t=T[lang],box=$('scg');if(!box)return;
+  if(!sc){box.innerHTML='';return}
+  if(!sc.length){box.innerHTML=`<p>${t.sc_none}</p>`;$('scmore').hidden=true;return}
+  const loc={en:'en-IN',mr:'mr-IN',hi:'hi-IN'}[lang];
+  const list=scAll?sc:sc.slice(0,4);
+  box.innerHTML=list.map(u=>{const c=u[lang]||u.en,[y,m,d]=String(u.date).split('-').map(Number);
+    const dt=y?new Date(y,m-1,d).toLocaleDateString(loc,{day:'numeric',month:'long',year:'numeric'}):'';
+    const id='sc-'+String(u.id||'').replace(/[^a-z0-9-]/gi,'');
+    const body=(c.body||[]).map(x=>x.h?`<h4>${esc(x.h)}</h4>`:x.ul?`<ul>${x.ul.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`:`<p>${esc(x.p)}</p>`).join('');
+    const src=(u.src||[]).filter(s=>/^https:\/\//.test(s[1])).map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(' · ');
+    return `<article class="post" id="${id}"><div class="tg">${u.dk==='d'?t.sc_dd:t.sc_dr}: ${esc(dt)}</div><h3>${esc(c.t)}</h3><p>${esc(c.s)}</p><details><summary>${t.sc_read}</summary><div class="art">${body}</div><p class="src"><b>${t.sc_case}:</b> ${esc(u.case)}${u.no?' – '+esc(u.no):''}<br><b>${t.sc_bench}:</b> ${esc(u.bench)}${src?`<br><b>${t.sc_src}:</b> ${src}`:''}</p></details><button type="button" class="cl" data-id="${id}">${t.b_copy}</button></article>`}).join('');
+  $('scmore').hidden=scAll||sc.length<=4;
+}
 function openHash(){
+  const s0=location.hash.match(/^#(sc-[a-z0-9-]+)$/i);
+  if(s0&&sc){if(!$(s0[1])){scAll=true;renderSC()}const el=$(s0[1]);if(el){el.querySelector('details').open=true;el.classList.add('hl');if($('gate').classList.contains('off'))el.scrollIntoView({block:'start'})}return}
   const m=location.hash.match(/^#(post-[a-z0-9-]+)$/i);if(!m||!posts)return;
   if(!$(m[1])){cat='all';showAll=true;renderPosts()}
   const el=$(m[1]);if(!el)return;
@@ -538,7 +563,7 @@ function apply(l){
   $('fq').innerHTML=FAQ[l].map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
   $('ck').innerHTML=CK[l].map(c=>`<div><h4>${c[0]}</h4><ul>${c[1].map(x=>`<li>${x}</li>`).join('')}</ul><small>${t.ck_note}</small></div>`).join('');
   $('stars').innerHTML=[1,2,3,4,5].map(n=>`<input type="radio" name="fbr" id="fbr${n}" value="${n}"${n===rating?' checked':''}><label for="fbr${n}" aria-label="${n} ${t.fb_stars}" class="${n<=rating?'on':''}">★</label>`).join('');
-  renderPosts();build();fbBuild();
+  renderPosts();renderSC();build();fbBuild();
   try{localStorage.setItem('lm_lang',l)}catch(e){}
 }
 document.querySelectorAll('[data-l]').forEach(b=>b.addEventListener('click',()=>apply(b.dataset.l)));
@@ -565,6 +590,11 @@ send.addEventListener('click',e=>{
 });
 $('more').addEventListener('click',()=>{showAll=true;renderPosts()});
 $('flt').addEventListener('click',e=>{const b=e.target.closest('button[data-c]');if(!b)return;cat=b.dataset.c;showAll=false;renderPosts()});
+$('scmore').addEventListener('click',()=>{scAll=true;renderSC()});
+$('scg').addEventListener('toggle',e=>{const det=e.target;if(det.tagName!=='DETAILS')return;const a=det.closest('.post');if(a)a.classList.toggle('wide',det.open)},true);
+$('scg').addEventListener('click',e=>{const b=e.target.closest('.cl');if(!b)return;const url=location.origin+location.pathname+'#'+b.dataset.id;
+  const done=()=>{b.textContent=T[lang].b_copied;setTimeout(()=>{b.textContent=T[lang].b_copy},2000)};
+  try{navigator.clipboard.writeText(url).then(done,()=>{history.replaceState(null,'','#'+b.dataset.id);done()})}catch(err){history.replaceState(null,'','#'+b.dataset.id);done()}});
 $('bg').addEventListener('click',e=>{const b=e.target.closest('.cl');if(!b)return;const url=location.origin+location.pathname+'#'+b.dataset.id;
   const done=()=>{b.textContent=T[lang].b_copied;setTimeout(()=>{b.textContent=T[lang].b_copy},2000)};
   try{navigator.clipboard.writeText(url).then(done,()=>{history.replaceState(null,'','#'+b.dataset.id);done()})}catch(err){history.replaceState(null,'','#'+b.dataset.id);done()}});
@@ -599,6 +629,9 @@ $('fbf').addEventListener('input',fbBuild);
 $('fbf').addEventListener('submit',e=>e.preventDefault());
 fbs.addEventListener('click',e=>{fbBuild();if(!rating){e.preventDefault();$('fbmsg').textContent=T[lang].fb_err}});
 
+fetch('sc.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+  sc=(Array.isArray(j.updates)?j.updates:[]).filter(u=>u&&u.en).sort((a,b)=>String(b.added||b.date).localeCompare(String(a.added||a.date))||String(b.date).localeCompare(String(a.date)));renderSC();openHash();
+}).catch(()=>{sc=[];renderSC()});
 fetch('posts.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
   posts=(Array.isArray(j.posts)?j.posts:[]).filter(p=>p&&p.en).sort((a,b)=>String(b.date).localeCompare(String(a.date)));renderPosts();openHash();
 }).catch(()=>{posts=[];renderPosts()});
