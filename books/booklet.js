@@ -6,8 +6,9 @@
 window.Booklet=(()=>{
 const TT={society:{mr:'सोसायटीचे नियम सोप्या भाषेत',hi:'सोसायटी के नियम सरल भाषा में',en:'Society Rules Made Simple'},
   committee:{mr:'व्यवस्थापकीय समिती मार्गदर्शिका',hi:'प्रबंध समिति मार्गदर्शिका',en:'Managing Committee Handbook'},
-  agreement:{mr:'विकास करार: समिती मार्गदर्शिका',hi:'विकास करार: समिति मार्गदर्शिका',en:'Development Agreement: Committee Guide'}};
-const FN={society:'LawMind_Society_Rules',committee:'LawMind_Committee_Handbook',agreement:'LawMind_Development_Agreement'},LN={mr:'Marathi',hi:'Hindi',en:'English'};
+  agreement:{mr:'विकास करार: समिती मार्गदर्शिका',hi:'विकास करार: समिति मार्गदर्शिका',en:'Development Agreement: Committee Guide'},
+  conveyance:{mr:'मानीव अभिहस्तांतरण: समिती मार्गदर्शिका',hi:'मानित अभिहस्तांतरण: समिति मार्गदर्शिका',en:'Deemed Conveyance: Committee Guide'}};
+const FN={society:'LawMind_Society_Rules',committee:'LawMind_Committee_Handbook',agreement:'LawMind_Development_Agreement',conveyance:'LawMind_Deemed_Conveyance'},LN={mr:'Marathi',hi:'Hindi',en:'English'};
 /* one entry for each book in each language; the Marathi ids have no suffix */
 const BOOKS={};for(const b in TT)for(const l in LN){const i=l==='mr'?b:b+'-'+l;BOOKS[i]={id:i,lang:l,key:`books/key-${i}.json`,bin:`books/${i}.bin`,file:`${FN[b]}_${LN[l]}.pdf`,title:TT[b][l],label:`${TT[b][l]} (${LN[l]})`}}
 Object.assign(BOOKS.society,{id:'me',key:'books/key.json',bin:'books/society-rules.bin'});
