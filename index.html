@@ -86,7 +86,7 @@ nav a.bk{background:var(--gold);color:var(--navy);font-weight:700;border-radius:
     </a>
     <div class="hr">
       <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="mr">मराठी</button><button type="button" data-l="hi">हिंदी</button></div>
-      <nav class="scroll" aria-label="Sections"><a href="#about" data-t="n_adv"></a><a href="#practice" data-t="n_prac"></a><a href="#blog" data-t="n_blog"></a><a href="#sc" data-t="n_sc"></a><a href="#updates" data-t="n_upd"></a><a href="#courts" data-t="n_ct"></a><a href="#faq" data-t="n_faq"></a><a href="#contact" data-t="n_con"></a><a class="bk" href="#appointment" data-t="n_appt"></a></nav>
+      <nav class="scroll" aria-label="Sections"><a href="#about" data-t="n_adv"></a><a href="#practice" data-t="n_prac"></a><a href="#blog" data-t="n_blog"></a><a href="#sc" data-t="n_sc"></a><a href="#updates" data-t="n_upd"></a><a href="#books" data-t="n_bk"></a><a href="#courts" data-t="n_ct"></a><a href="#faq" data-t="n_faq"></a><a href="#contact" data-t="n_con"></a><a class="bk" href="#appointment" data-t="n_appt"></a></nav>
     </div>
   </div>
 </header>
@@ -327,6 +327,49 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
 .ct a:hover,.ct a:focus-visible{color:var(--gold)}
 .ctn{font-size:13.5px;color:var(--mut);margin-top:16px}
 </style>
+<section id="books" style="background:var(--soft)">
+<style>
+.bkg{display:grid;grid-template-columns:minmax(0,270px) minmax(0,.8fr) minmax(0,1.1fr);gap:32px;margin-top:28px;align-items:start}
+.bkc img{display:block;width:100%;max-width:300px;height:auto;border:1px solid var(--line);box-shadow:0 10px 28px rgb(0 0 0/.22)}
+.bkth{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:300px;margin-top:12px}
+.bkth img{box-shadow:none}
+.bki h3{font-size:30px}.bki ul{margin:14px 0;padding-left:20px}.bki li{margin-bottom:5px}.bki .mt{color:var(--mut);font-weight:600;margin:0 0 10px}
+.bkb{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;background:var(--gold);color:#0f1f3d;font-weight:700;font-size:17px;border-radius:3px;text-decoration:none}
+.bkb:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.bkp{background:#13284d;color:#dfe5f1;border-top:3px solid var(--gold);padding:24px}.bkp h3{color:#fff;margin-bottom:8px}.bkp p{margin:0 0 14px;text-align:left}
+.bkp form{background:none;border:0;padding:0;gap:12px}.bkp #bkg{border-top:1px solid #3a5285;margin-top:12px;padding-top:18px}.bkp .send{width:100%;text-align:center}.bkp .bkb{border:0;width:100%;cursor:pointer;font-family:var(--sans)}
+.bkp .bkb:focus-visible{outline-color:#fff}.bkp .bkb:disabled{opacity:.6}.bkc1{display:flex;gap:10px;align-items:flex-start;margin:0}.bkc1 input{width:20px;height:20px;min-height:0;flex:none;margin-top:2px;accent-color:var(--gold)}
+.bkp .bke{color:#ffb4a8;font-size:15px;margin:8px 0 0;min-height:1em}.bkp .n{font-size:14px;color:#aab4c8;margin:8px 0 0}
+@media(max-width:1000px){.bkp{grid-column:1/-1}}
+.bkn{font-size:14px;color:var(--mut);margin:14px 0 0}
+@media(max-width:1000px){.bkg{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
+@media(max-width:640px){.bkg{grid-template-columns:minmax(0,1fr)}}
+</style>
+  <div class="wrap">
+    <h2 data-t="k_h"></h2><p class="lead" data-t="k_lead"></p>
+    <div class="bkg">
+      <div class="bkc"><img src="books/society-rules-cover.jpg" width="537" height="757" alt="सोसायटीचे नियम सोप्या भाषेत" loading="lazy">
+        <div class="bkth"><img src="books/society-rules-p08.jpg" alt="" loading="lazy"><img src="books/society-rules-p13.jpg" alt="" loading="lazy"><img src="books/society-rules-p23.jpg" alt="" loading="lazy"></div></div>
+      <div class="bki"><h3 lang="mr">सोसायटीचे नियम सोप्या भाषेत</h3><p class="mt" data-t="k_meta"></p><p data-t="k_d"></p>
+        <ul><li data-t="k_1"></li><li data-t="k_2"></li><li data-t="k_3"></li><li data-t="k_4"></li><li data-t="k_5"></li></ul>
+        <p class="bkn" data-t="k_note"></p></div>
+      <div class="bkp"><h3 data-t="k_rh"></h3><p data-t="k_rp"></p>
+        <form id="bkf" novalidate>
+          <div><label for="bk1" data-t="l_nm"></label><input id="bk1" autocomplete="name"></div>
+          <div><label for="bk2" data-t="k_mob"></label><input id="bk2" type="tel" inputmode="tel" autocomplete="tel"></div>
+          <div class="w"><label for="bk3" data-t="k_soc"></label><input id="bk3"></div>
+          <div><label for="bk4" data-t="k_post"></label><select id="bk4"></select></div>
+          <div><label for="bk5" data-t="k_reg"></label><input id="bk5"></div>
+          <label class="w bkc1"><input type="checkbox" id="bk6"> <span data-t="k_cf"></span></label>
+          <div class="w"><a class="send" id="bkreq" href="#books" target="_blank" rel="noopener" data-t="k_req"></a><p class="bke" id="bke1" role="alert"></p></div>
+        </form>
+        <form id="bkg" novalidate><div class="w"><h3 data-t="k_ch"></h3><label for="bk7" data-t="k_cl"></label><input id="bk7" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+          <div class="w"><button class="bkb" type="submit" id="bkdl" data-t="k_dl"></button><p class="bke" id="bke2" role="alert"></p></div></form>
+        <p class="n" data-t="k_priv"></p></div>
+    </div>
+  </div>
+</section>
+
 <section id="courts">
   <div class="wrap">
     <h2 data-t="ct_h"></h2>
@@ -440,6 +483,20 @@ footer b{color:#fff}
   </div>
 </footer>
 
+<style>
+#appr{position:fixed;inset:0;z-index:60;background:#0f1f3d;color:#dfe5f1;overflow-y:auto;padding:20px}
+#appr[hidden],#appr [hidden]{display:none!important}
+#appr .b{max-width:520px;margin:20px auto;background:#13284d;border:1px solid #c9a24a;padding:24px}
+#appr h2{color:#fff;font-size:30px;margin-bottom:12px}#appr dl{margin:0 0 16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px}#appr dt{color:#aab4c8}#appr dd{margin:0;font-weight:700;color:#fff;overflow-wrap:anywhere}
+#appr form{grid-template-columns:minmax(0,1fr);background:none;border:0;padding:0;gap:12px}#appr button{min-height:50px;font:700 17px var(--sans);border-radius:3px;cursor:pointer;width:100%}
+#apb{background:#c9a24a;color:#0f1f3d;border:0}#apx{background:transparent;color:#fff;border:1px solid #6f80a6;margin-top:12px}#appr .send{width:100%}#ape{color:#ffb4a8;margin:0;min-height:1em}#appr p{text-align:left}
+</style>
+<div id="appr" role="dialog" aria-modal="true" aria-labelledby="aph" hidden><div class="b"><h2 id="aph">Booklet request</h2><dl id="apl"></dl>
+<form id="apf"><div><label for="apw">Approval password</label><input id="apw" type="password" autocomplete="off"></div><label class="bkc1"><input type="checkbox" id="apr"> <span>Remember on this phone</span></label><button id="apb" type="submit">Approve</button><p id="ape" role="alert"></p></form>
+<div id="aps" hidden><p>Approved. The download link for this member is ready.</p><a class="send" id="apw_send" target="_blank" rel="noopener">Send on WhatsApp</a></div>
+<button id="apx" type="button">Close</button></div></div>
+
+<script src="books/booklet.js"></script>
 <script>
 {
 const T={
@@ -504,6 +561,43 @@ const CK={"en": [["Deemed conveyance (MOFA s.11)", ["Application in the prescrib
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let lang='en',posts=null,showAll=false,cat='all',rating=0;
+Object.assign(T.en,{n_bk:"Publications",k_h:"Publications",k_lead:"Legal awareness reading for managing committee members of housing societies. Receiving a book does not create an advocate–client relationship.",k_meta:"Pocket size (A6) · 44 pages · Marathi · PDF",k_d:"A plain-language Marathi guide to everyday housing society rules, with illustrations.",k_1:"General body, managing committee, AGM and quorum",k_2:"Maintenance bills, funds, interest and penalties",k_3:"Leakage, repairs and parking",k_4:"Transfer, nomination and complaints",k_5:"7 ready application formats",k_dl:"Download PDF",k_note:"For general legal awareness only, not legal advice or an advertisement. Not for sale.",k_rh:"For managing committee members only",k_rp:"Send a request on WhatsApp. If it is approved, you will receive a download link that works once, only in this browser on this phone or computer.",k_mob:"Mobile no.",k_soc:"Name of the society",k_post:"Post in the committee",k_reg:"Society registration no.",k_cf:"I am a member of the managing committee of this society.",k_req:"Send request on WhatsApp",k_ch:"Received the link?",k_cl:"Open the link here, or paste it in this box",k_priv:"This website does not store these details. They go only into the WhatsApp message you choose to send. Your name is printed on every page of the PDF. Please do not share it.",k_e1:"Please fill in all the boxes and tick the confirmation.",k_e2:"This link does not match your request. Open it in the same browser from which you sent the request.",k_e3:"The file could not be opened. Please check your internet connection and try again.",k_wait:"Opening the file…",k_ok:"Your download has started. PDF password: your 10-digit mobile number.",k_e4:"This browser cannot send a request. Please turn off private mode, or use Chrome or Safari.",k_e5:"Please enter a valid 10-digit mobile number.",k_e6:"This link is already used, or the request was sent from another browser. Please send a new request.",k_again:"Ready. Please press the button again.",k_posts:["Chairman", "Secretary", "Treasurer", "Committee member"]});
+Object.assign(T.mr,{n_bk:"पुस्तके",k_h:"पुस्तके",k_lead:"गृहनिर्माण संस्थांच्या व्यवस्थापकीय समिती सदस्यांसाठी कायदेविषयक माहिती. पुस्तक मिळाल्याने वकील-अशील संबंध निर्माण होत नाही.",k_meta:"खिशात मावणारा आकार (A6) · 44 पाने · मराठी · PDF",k_d:"सोसायटीच्या दैनंदिन नियमांची सोप्या मराठीतील सचित्र मार्गदर्शिका.",k_1:"सर्वसाधारण सभा, समिती, AGM आणि कोरम",k_2:"मेंटेनन्स बिल, फंड, व्याज आणि दंड",k_3:"गळती, दुरुस्ती आणि पार्किंग",k_4:"हस्तांतरण, नामनिर्देशन आणि तक्रारी",k_5:"7 तयार अर्जांचे नमुने",k_dl:"PDF डाउनलोड करा",k_note:"केवळ कायदेविषयक जनजागृतीसाठी; कायदेशीर सल्ला किंवा जाहिरात नाही. विक्रीसाठी नाही.",k_rh:"फक्त व्यवस्थापकीय समिती सदस्यांसाठी",k_rp:"WhatsApp वर विनंती पाठवा. मंजुरी मिळाल्यास डाउनलोड लिंक पाठवली जाईल. ती एकदाच आणि फक्त याच फोन/संगणकावरील याच ब्राउझरमध्ये चालेल.",k_mob:"मोबाईल क्र.",k_soc:"सोसायटीचे नाव",k_post:"समितीतील पद",k_reg:"सोसायटीचा नोंदणी क्र.",k_cf:"मी या सोसायटीच्या व्यवस्थापकीय समितीचा/ची सदस्य आहे.",k_req:"WhatsApp वर विनंती पाठवा",k_ch:"लिंक मिळाली?",k_cl:"लिंक येथे उघडा किंवा या चौकटीत पेस्ट करा",k_priv:"ही वेबसाइट हे तपशील साठवत नाही. ते फक्त तुम्ही पाठवलेल्या WhatsApp संदेशात जातात. PDF च्या प्रत्येक पानावर तुमचे नाव असेल. कृपया PDF इतरांना पाठवू नका.",k_e1:"कृपया सर्व रकाने भरा आणि खालील चौकटीत खूण करा.",k_e2:"ही लिंक तुमच्या विनंतीशी जुळत नाही. ज्या ब्राउझरमधून विनंती पाठवली, त्याच ब्राउझरमध्ये उघडा.",k_e3:"फाइल उघडता आली नाही. इंटरनेट तपासून पुन्हा प्रयत्न करा.",k_wait:"फाइल उघडत आहे…",k_ok:"डाउनलोड सुरू झाले आहे. PDF चा पासवर्ड: तुमचा 10 अंकी मोबाईल क्रमांक.",k_e4:"या ब्राउझरमधून विनंती पाठवता येत नाही. प्रायव्हेट मोड बंद करा किंवा Chrome/Safari वापरा.",k_e5:"कृपया योग्य 10 अंकी मोबाईल क्रमांक भरा.",k_e6:"ही लिंक आधीच वापरली आहे किंवा विनंती दुसऱ्या ब्राउझरमधून पाठवली होती. कृपया नवीन विनंती पाठवा.",k_again:"तयार आहे. कृपया बटण पुन्हा दाबा.",k_posts:["अध्यक्ष", "सचिव", "खजिनदार", "समिती सदस्य"]});
+Object.assign(T.hi,{n_bk:"पुस्तकें",k_h:"पुस्तकें",k_lead:"हाउसिंग सोसायटी की प्रबंध समिति के सदस्यों के लिए क़ानूनी जानकारी. पुस्तक मिलने से वकील-मुवक्किल संबंध नहीं बनता.",k_meta:"पॉकेट साइज़ (A6) · 44 पृष्ठ · मराठी · PDF",k_d:"सोसायटी के रोज़मर्रा के नियमों की सरल मराठी में सचित्र मार्गदर्शिका.",k_1:"आम सभा, प्रबंध समिति, AGM और कोरम",k_2:"मेंटेनेंस बिल, फंड, ब्याज और जुर्माना",k_3:"लीकेज, मरम्मत और पार्किंग",k_4:"ट्रांसफ़र, नामांकन और शिकायतें",k_5:"7 तैयार आवेदन के नमूने",k_dl:"PDF डाउनलोड करें",k_note:"केवल क़ानूनी जागरूकता के लिए; क़ानूनी सलाह या विज्ञापन नहीं. बिक्री के लिए नहीं.",k_rh:"केवल प्रबंध समिति के सदस्यों के लिए",k_rp:"WhatsApp पर अनुरोध भेजें. मंज़ूरी मिलने पर डाउनलोड लिंक भेजा जाएगा. वह एक ही बार और केवल इसी फ़ोन/कंप्यूटर के इसी ब्राउज़र में चलेगा.",k_mob:"मोबाइल नं.",k_soc:"सोसायटी का नाम",k_post:"समिति में पद",k_reg:"सोसायटी का पंजीकरण नं.",k_cf:"मैं इस सोसायटी की प्रबंध समिति का/की सदस्य हूँ.",k_req:"WhatsApp पर अनुरोध भेजें",k_ch:"लिंक मिल गया?",k_cl:"लिंक यहाँ खोलें या इस खाने में पेस्ट करें",k_priv:"यह वेबसाइट ये विवरण सेव नहीं करती. वे केवल आपके भेजे WhatsApp संदेश में जाते हैं. PDF के हर पृष्ठ पर आपका नाम होगा. कृपया PDF किसी और को न भेजें.",k_e1:"कृपया सभी खाने भरें और पुष्टि पर निशान लगाएँ.",k_e2:"यह लिंक आपके अनुरोध से मेल नहीं खाता. जिस ब्राउज़र से अनुरोध भेजा था, उसी में खोलें.",k_e3:"फ़ाइल नहीं खुल सकी. इंटरनेट जाँचकर दोबारा कोशिश करें.",k_wait:"फ़ाइल खुल रही है…",k_ok:"डाउनलोड शुरू हो गया है. PDF का पासवर्ड: आपका 10 अंकों का मोबाइल नंबर.",k_e4:"इस ब्राउज़र से अनुरोध नहीं भेजा जा सकता. प्राइवेट मोड बंद करें या Chrome/Safari इस्तेमाल करें.",k_e5:"कृपया सही 10 अंकों का मोबाइल नंबर भरें.",k_e6:"यह लिंक पहले ही इस्तेमाल हो चुका है, या अनुरोध दूसरे ब्राउज़र से भेजा गया था. कृपया नया अनुरोध भेजें.",k_again:"तैयार है. कृपया बटन फिर दबाएँ.",k_posts:["अध्यक्ष", "सचिव", "कोषाध्यक्ष", "समिति सदस्य"]});
+{/* Booklet requests: see books/booklet.js */
+const g=i=>document.getElementById(i),fill=()=>{const v=g('bk4').selectedIndex;g('bk4').innerHTML=T[lang].k_posts.map((x,i)=>`<option value="${T.en.k_posts[i]}">${x}</option>`).join('');g('bk4').selectedIndex=Math.max(v,0)};
+document.addEventListener('lm-lang',fill);
+let myPub='';const prep=()=>Booklet.pub().then(p=>myPub=p).catch(()=>{g('bke1').textContent=T[lang].k_e4});
+g('bkf').addEventListener('focusin',()=>{if(!myPub)prep()});
+g('bkreq').addEventListener('click',e=>{const v=['bk1','bk2','bk3','bk5'].map(i=>g(i).value.trim()),m=v[1].replace(/\D/g,'').slice(-10),say=k=>{e.preventDefault();g('bke1').textContent=T[lang][k]};
+ if(v.some(x=>!x)||!g('bk6').checked)return say('k_e1');
+ if(!/^[6-9]\d{9}$/.test(m))return say('k_e5');
+ if(!myPub){say('k_wait');prep().then(()=>{if(myPub)g('bke1').textContent=T[lang].k_again});return}
+ const o={p:myPub,n:v[0].slice(0,60),m,s:v[2].slice(0,80),o:g('bk4').value,r:v[3].slice(0,40)};
+ g('bke1').textContent='';g('bkreq').href='https://wa.me/919967823430?text='+encodeURIComponent(['Booklet request: Society Rules (Marathi)','Name: '+o.n,'Mobile: '+m,'Society: '+o.s,'Post: '+o.o,'Society registration no.: '+o.r,'I confirm that I am a managing committee member of this society.','','For the advocate only, to approve:',location.origin+'/#approve='+Booklet.pack(o)].join('\n'))});
+g('bkf').addEventListener('submit',e=>{e.preventDefault();g('bkreq').click()});
+g('bkg').addEventListener('submit',async e=>{e.preventDefault();const m=g('bke2'),b=g('bkdl'),c=g('bk7').value;
+ if(!c.trim()){m.textContent=T[lang].k_e2;return}
+ b.disabled=true;m.textContent=T[lang].k_wait;
+ try{const p=await Booklet.open(c),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([p],{type:'application/pdf'}));a.download='LawMind_Society_Rules_Marathi.pdf';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+  myPub='';g('bk7').value='';m.textContent=T[lang].k_ok}
+ catch(x){m.textContent=T[lang][{used:'k_e6',net:'k_e3'}[x.message]||'k_e2']}
+ b.disabled=false});
+/* approval panel, opened by the link in the WhatsApp request */
+let rq=null;const route=()=>{const x=location.hash;
+ if(x.startsWith('#book=')){g('bk7').value=x.slice(6);history.replaceState(null,'','#books');setTimeout(()=>g('bkg').scrollIntoView({block:'center'}),300)}
+ else if(x.startsWith('#approve=')){try{rq=Booklet.unpack(x.slice(9))}catch(e){return}
+  history.replaceState(null,'',location.pathname);g('apl').replaceChildren(...[['Name',rq.n],['Mobile',rq.m],['Society',rq.s],['Post',rq.o],['Registration no.',rq.r]].flatMap(([a,b])=>{const t=document.createElement('dt'),d=document.createElement('dd');t.textContent=a;d.textContent=String(b||'');return[t,d]}));
+  let s='';try{s=localStorage.getItem('lm_apw')||''}catch(e){}g('apw').value=s;g('apr').checked=!!s;g('ape').textContent='';g('aps').hidden=true;g('apf').hidden=false;g('appr').hidden=false}};
+window.addEventListener('hashchange',route);
+g('apx').addEventListener('click',()=>{g('appr').hidden=true;rq=null});
+g('apf').addEventListener('submit',async e=>{e.preventDefault();const b=g('apb'),w=g('apw').value;b.disabled=true;g('ape').textContent='Please wait…';
+ try{const c=await Booklet.approve(rq,w);try{g('apr').checked?localStorage.setItem('lm_apw',w):localStorage.removeItem('lm_apw')}catch(x){}
+  g('apw_send').href='https://wa.me/91'+rq.m+'?text='+encodeURIComponent('नमस्कार '+rq.n+',\nआपली पुस्तिकेची विनंती मंजूर आहे. ज्या फोनवरून व ब्राउझरमधून विनंती पाठवली, त्याच ब्राउझरमध्ये ही लिंक उघडा आणि "PDF डाउनलोड करा" दाबा:\n\n'+location.origin+'/#book='+c+'\n\nही लिंक फक्त एकदाच आणि फक्त आपल्यासाठी चालेल. PDF चा पासवर्ड: आपला 10 अंकी मोबाईल क्रमांक. कृपया PDF इतरांना पाठवू नका; प्रत्येक पानावर आपले नाव आहे.');
+  g('ape').textContent='';g('apf').hidden=true;g('aps').hidden=false}
+ catch(x){g('ape').textContent=x.message==='password'?'The approval password is not correct.':'Could not make the code. Check the internet connection, or ask the member to send a new request.'}
+ b.disabled=false});
+route()}
 try{const s=localStorage.getItem('lm_lang');if(T[s])lang=s}catch(e){}
 
 function renderPosts(){
@@ -564,7 +658,7 @@ function apply(l){
   $('ck').innerHTML=CK[l].map(c=>`<div><h4>${c[0]}</h4><ul>${c[1].map(x=>`<li>${x}</li>`).join('')}</ul><small>${t.ck_note}</small></div>`).join('');
   $('stars').innerHTML=[1,2,3,4,5].map(n=>`<input type="radio" name="fbr" id="fbr${n}" value="${n}"${n===rating?' checked':''}><label for="fbr${n}" aria-label="${n} ${t.fb_stars}" class="${n<=rating?'on':''}">★</label>`).join('');
   renderPosts();renderSC();build();fbBuild();
-  try{localStorage.setItem('lm_lang',l)}catch(e){}
+  document.dispatchEvent(new Event('lm-lang'));try{localStorage.setItem('lm_lang',l)}catch(e){}
 }
 document.querySelectorAll('[data-l]').forEach(b=>b.addEventListener('click',()=>apply(b.dataset.l)));
 
