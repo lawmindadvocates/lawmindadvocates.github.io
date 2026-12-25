@@ -4,6 +4,9 @@
    3. The code works once, only in the browser that asked. The PDF is stamped with the member's name and locked with the member's mobile number.
    The password, and the open PDF, must never be put in this public repository. */
 window.Booklet=(()=>{
+const BOOKS={society:{id:'me',key:'books/key.json',bin:'books/society-rules.bin',file:'LawMind_Society_Rules_Marathi.pdf',title:'सोसायटीचे नियम सोप्या भाषेत'},
+  committee:{id:'committee',key:'books/key-committee.json',bin:'books/committee.bin',file:'LawMind_Committee_Handbook_Marathi.pdf',title:'व्यवस्थापकीय समिती मार्गदर्शिका'}};
+const book=b=>BOOKS[Object.hasOwn(BOOKS,b)?b:'society'];
 const S=crypto.subtle,te=new TextEncoder(),td=new TextDecoder(),EC={name:'ECDH',namedCurve:'P-256'};
 const b64=u=>{let s='';new Uint8Array(u).forEach(x=>s+=String.fromCharCode(x));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
 const un=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
@@ -11,12 +14,12 @@ const un=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.cha
 const pack=o=>b64(te.encode(JSON.stringify(o)))+'Z',unpack=s=>JSON.parse(td.decode(un(s.slice(0,-1))));
 const db=(mode,f)=>new Promise((ok,no)=>{const r=indexedDB.open('lm-booklet',1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onerror=()=>no(r.error);
   r.onsuccess=()=>{const t=r.result.transaction('k',mode),q=f(t.objectStore('k'));t.oncomplete=()=>{r.result.close();ok(q.result)};t.onerror=t.onabort=()=>no(t.error)}});
-const getKey=()=>db('readonly',s=>s.get('me')),dropKey=()=>db('readwrite',s=>s.delete('me'));
-async function pub(){let k=await getKey();if(!k){const p=await S.generateKey(EC,false,['deriveBits']);k={priv:p.privateKey,pub:b64(await S.exportKey('raw',p.publicKey))};await db('readwrite',s=>s.put(k,'me'))}return k.pub}
+const getKey=b=>db('readonly',s=>s.get(book(b).id)),dropKey=b=>db('readwrite',s=>s.delete(book(b).id));
+async function pub(b){let k=await getKey(b);if(!k){const p=await S.generateKey(EC,false,['deriveBits']);k={priv:p.privateKey,pub:b64(await S.exportKey('raw',p.publicKey))};await db('readwrite',s=>s.put(k,book(b).id))}return k.pub}
 async function wrapKey(priv,pubRaw,use){const bits=await S.deriveBits({name:'ECDH',public:await S.importKey('raw',pubRaw,EC,false,[])},priv,256);
   const h=await S.importKey('raw',bits,'HKDF',false,['deriveKey']);return S.deriveKey({name:'HKDF',hash:'SHA-256',salt:new Uint8Array(32),info:te.encode('lawmind-booklet')},h,{name:'AES-GCM',length:256},false,[use])}
 async function approve(req,password){
-  const j=await(await fetch('books/key.json',{cache:'no-store'})).json(),n=password.toUpperCase().replace(/[^A-Z0-9]/g,'');
+  const j=await(await fetch(book(req.b).key,{cache:'no-store'})).json(),n=password.toUpperCase().replace(/[^A-Z0-9]/g,'');
   const k=await S.deriveKey({name:'PBKDF2',salt:un(j.s),iterations:1000000,hash:'SHA-256'},await S.importKey('raw',te.encode(n),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,['decrypt']);
   let ck;try{ck=await S.decrypt({name:'AES-GCM',iv:un(j.iv)},k,un(j.c))}catch(e){throw Error('password')}
   const e=await S.generateKey(EC,false,['deriveBits']),w=await wrapKey(e.privateKey,un(req.p),'encrypt');
@@ -28,9 +31,10 @@ function stamp(t,w,h,px,color,bg){const c=document.createElement('canvas');c.wid
 const lib=()=>window.PDFLib?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src='books/pdf-lib.min.js';s.onload=ok;s.onerror=()=>no(Error('net'));document.head.append(s)});
 async function open(code){
   code=code.trim();const at=code.indexOf('#book=');if(at>=0)code=code.slice(at+6);code=code.split(/\s/)[0];
-  const me=await getKey();if(!me)throw Error('used');
-  let a;try{const u=un(code.slice(0,-1));a=JSON.parse(td.decode(await S.decrypt({name:'AES-GCM',iv:new Uint8Array(12)},await wrapKey(me.priv,u.slice(0,65),'decrypt'),u.slice(65))))}catch(e){throw Error('code')}
-  let enc;try{const r=await fetch('books/society-rules.bin');if(!r.ok)throw 0;enc=await r.arrayBuffer();await lib()}catch(e){throw Error('net')}
+  const mine=[];for(const b in BOOKS){const k=await getKey(b);if(k)mine.push([b,k])}if(!mine.length)throw Error('used');
+  let a,which;for(const [b,me] of mine)try{const u=un(code.slice(0,-1));a=JSON.parse(td.decode(await S.decrypt({name:'AES-GCM',iv:new Uint8Array(12)},await wrapKey(me.priv,u.slice(0,65),'decrypt'),u.slice(65))));which=b;break}catch(e){}
+  if(!a)throw Error('code');const B=book(which);
+  let enc;try{const r=await fetch(B.bin);if(!r.ok)throw 0;enc=await r.arrayBuffer();await lib()}catch(e){throw Error('net')}
   const raw=await S.decrypt({name:'AES-GCM',iv:enc.slice(0,12)},await S.importKey('raw',un(a.k),'AES-GCM',false,['decrypt']),enc.slice(12));
   const {PDFDocument,PDFHeader,degrees}=PDFLib,d=await PDFDocument.load(raw),mask='XXXXXX'+a.m.slice(-4);
   const side=await d.embedPng(stamp(`फक्त ${a.n}, ${a.s} यांच्यासाठी  |  ${mask}  |  ${a.d}  |  शेअर करू नये`,1500,44,30,'#14284b','rgba(255,255,255,.85)'));
@@ -41,5 +45,5 @@ async function open(code){
   d.context.trailerInfo.Info=undefined;
   d.context.header=PDFHeader.forVersion(1,7);
   d.encrypt({userPassword:a.m,ownerPassword:b64(crypto.getRandomValues(new Uint8Array(24))),permissions:{printing:'highResolution',modifying:false,copying:false,annotating:false,fillingForms:false,documentAssembly:false}});
-  const out=await d.save({useObjectStreams:false});await dropKey();return out}
-return{pub,approve,open,pack,unpack}})();
+  const out=await d.save({useObjectStreams:false});await dropKey(which);return{data:out,name:B.file}}
+return{BOOKS,book,pub,approve,open,pack,unpack}})();
