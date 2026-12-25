@@ -4,8 +4,14 @@
    3. The code works once, only in the browser that asked. The PDF is stamped with the member's name and locked with the member's mobile number.
    The password, and the open PDF, must never be put in this public repository. */
 window.Booklet=(()=>{
-const BOOKS={society:{id:'me',key:'books/key.json',bin:'books/society-rules.bin',file:'LawMind_Society_Rules_Marathi.pdf',title:'सोसायटीचे नियम सोप्या भाषेत'},
-  committee:{id:'committee',key:'books/key-committee.json',bin:'books/committee.bin',file:'LawMind_Committee_Handbook_Marathi.pdf',title:'व्यवस्थापकीय समिती मार्गदर्शिका'}};
+const TT={society:{mr:'सोसायटीचे नियम सोप्या भाषेत',hi:'सोसायटी के नियम सरल भाषा में',en:'Society Rules Made Simple'},
+  committee:{mr:'व्यवस्थापकीय समिती मार्गदर्शिका',hi:'प्रबंध समिति मार्गदर्शिका',en:'Managing Committee Handbook'},
+  agreement:{mr:'विकास करार: समिती मार्गदर्शिका',hi:'विकास करार: समिति मार्गदर्शिका',en:'Development Agreement: Committee Guide'}};
+const FN={society:'LawMind_Society_Rules',committee:'LawMind_Committee_Handbook',agreement:'LawMind_Development_Agreement'},LN={mr:'Marathi',hi:'Hindi',en:'English'};
+/* one entry for each book in each language; the Marathi ids have no suffix */
+const BOOKS={};for(const b in TT)for(const l in LN){const i=l==='mr'?b:b+'-'+l;BOOKS[i]={id:i,lang:l,key:`books/key-${i}.json`,bin:`books/${i}.bin`,file:`${FN[b]}_${LN[l]}.pdf`,title:TT[b][l],label:`${TT[b][l]} (${LN[l]})`}}
+Object.assign(BOOKS.society,{id:'me',key:'books/key.json',bin:'books/society-rules.bin'});
+const ONLY={mr:a=>`फक्त ${a.n}, ${a.s} यांच्यासाठी  |  `,hi:a=>`केवल ${a.n}, ${a.s} के लिए  |  `,en:a=>`Only for ${a.n}, ${a.s}  |  `},NOSH={mr:'शेअर करू नये',hi:'शेयर न करें',en:'Do not share'};
 const book=b=>BOOKS[Object.hasOwn(BOOKS,b)?b:'society'];
 const S=crypto.subtle,te=new TextEncoder(),td=new TextDecoder(),EC={name:'ECDH',namedCurve:'P-256'};
 const b64=u=>{let s='';new Uint8Array(u).forEach(x=>s+=String.fromCharCode(x));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
@@ -37,7 +43,7 @@ async function open(code){
   let enc;try{const r=await fetch(B.bin);if(!r.ok)throw 0;enc=await r.arrayBuffer();await lib()}catch(e){throw Error('net')}
   const raw=await S.decrypt({name:'AES-GCM',iv:enc.slice(0,12)},await S.importKey('raw',un(a.k),'AES-GCM',false,['decrypt']),enc.slice(12));
   const {PDFDocument,PDFHeader,degrees}=PDFLib,d=await PDFDocument.load(raw),mask='XXXXXX'+a.m.slice(-4);
-  const side=await d.embedPng(stamp(`फक्त ${a.n}, ${a.s} यांच्यासाठी  |  ${mask}  |  ${a.d}  |  शेअर करू नये`,1500,44,30,'#14284b','rgba(255,255,255,.85)'));
+  const side=await d.embedPng(stamp(`${ONLY[B.lang](a)}${mask}  |  ${a.d}  |  ${NOSH[B.lang]}`,1500,44,30,'#14284b','rgba(255,255,255,.85)'));
   const mid=await d.embedPng(stamp(`${a.n}  ${mask}`,1100,110,78,'rgba(20,40,75,1)'));
   for(const p of d.getPages()){const {width:W,height:H}=p.getSize(),L=H*.86,t=L*44/1500,mw=W*1.05,mh=mw*.1,q=Math.PI/4;
     p.drawImage(mid,{x:W/2-(mw/2)*Math.cos(q)+(mh/2)*Math.sin(q),y:H/2-(mw/2)*Math.sin(q)-(mh/2)*Math.cos(q),width:mw,height:mh,rotate:degrees(45),opacity:.1});
@@ -46,4 +52,4 @@ async function open(code){
   d.context.header=PDFHeader.forVersion(1,7);
   d.encrypt({userPassword:a.m,ownerPassword:b64(crypto.getRandomValues(new Uint8Array(24))),permissions:{printing:'highResolution',modifying:false,copying:false,annotating:false,fillingForms:false,documentAssembly:false}});
   const out=await d.save({useObjectStreams:false});await dropKey(which);return{data:out,name:B.file}}
-return{BOOKS,book,pub,approve,open,pack,unpack}})();
+return{BOOKS,TT,book,pub,approve,open,pack,unpack}})();
