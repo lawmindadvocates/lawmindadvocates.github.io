@@ -7,11 +7,14 @@ window.Booklet=(()=>{
 const TT={society:{mr:'सोसायटीचे नियम सोप्या भाषेत',hi:'सोसायटी के नियम सरल भाषा में',en:'Society Rules Made Simple'},
   committee:{mr:'व्यवस्थापकीय समिती मार्गदर्शिका',hi:'प्रबंध समिति मार्गदर्शिका',en:'Managing Committee Handbook'},
   agreement:{mr:'विकास करार: समिती मार्गदर्शिका',hi:'विकास करार: समिति मार्गदर्शिका',en:'Development Agreement: Committee Guide'},
-  conveyance:{mr:'मानीव अभिहस्तांतरण: समिती मार्गदर्शिका',hi:'मानित अभिहस्तांतरण: समिति मार्गदर्शिका',en:'Deemed Conveyance: Committee Guide'}};
-const FN={society:'LawMind_Society_Rules',committee:'LawMind_Committee_Handbook',agreement:'LawMind_Development_Agreement',conveyance:'LawMind_Deemed_Conveyance'},LN={mr:'Marathi',hi:'Hindi',en:'English'};
+  conveyance:{mr:'मानीव अभिहस्तांतरण: समिती मार्गदर्शिका',hi:'मानित अभिहस्तांतरण: समिति मार्गदर्शिका',en:'Deemed Conveyance: Committee Guide'},
+  poshbook:{mr:'POSH: संपूर्ण कॉर्पोरेट हँडबुक',hi:'POSH: संपूर्ण कॉर्पोरेट हैंडबुक',en:'POSH: The Complete Corporate Handbook'}};
+const FN={society:'LawMind_Society_Rules',committee:'LawMind_Committee_Handbook',agreement:'LawMind_Development_Agreement',conveyance:'LawMind_Deemed_Conveyance',poshbook:'LawMind_POSH_Handbook'},LN={mr:'Marathi',hi:'Hindi',en:'English'};
 /* one entry for each book in each language; the Marathi ids have no suffix */
 const BOOKS={};for(const b in TT)for(const l in LN){const i=l==='mr'?b:b+'-'+l;BOOKS[i]={id:i,lang:l,key:`books/key-${i}.json`,bin:`books/${i}.bin`,file:`${FN[b]}_${LN[l]}.pdf`,title:TT[b][l],label:`${TT[b][l]} (${LN[l]})`}}
 Object.assign(BOOKS.society,{id:'me',key:'books/key.json',bin:'books/society-rules.bin'});
+/* the POSH handbook has one key file for its three languages */
+for(const i of ['poshbook','poshbook-hi','poshbook-en'])BOOKS[i].key='books/key-poshbook.json';
 const ONLY={mr:a=>`फक्त ${a.n}, ${a.s} यांच्यासाठी  |  `,hi:a=>`केवल ${a.n}, ${a.s} के लिए  |  `,en:a=>`Only for ${a.n}, ${a.s}  |  `},NOSH={mr:'शेअर करू नये',hi:'शेयर न करें',en:'Do not share'};
 const book=b=>BOOKS[Object.hasOwn(BOOKS,b)?b:'society'];
 const S=crypto.subtle,te=new TextEncoder(),td=new TextDecoder(),EC={name:'ECDH',namedCurve:'P-256'};
@@ -25,9 +28,16 @@ const getKey=b=>db('readonly',s=>s.get(book(b).id)),dropKey=b=>db('readwrite',s=
 async function pub(b){let k=await getKey(b);if(!k){const p=await S.generateKey(EC,false,['deriveBits']);k={priv:p.privateKey,pub:b64(await S.exportKey('raw',p.publicKey))};await db('readwrite',s=>s.put(k,book(b).id))}return k.pub}
 async function wrapKey(priv,pubRaw,use){const bits=await S.deriveBits({name:'ECDH',public:await S.importKey('raw',pubRaw,EC,false,[])},priv,256);
   const h=await S.importKey('raw',bits,'HKDF',false,['deriveKey']);return S.deriveKey({name:'HKDF',hash:'SHA-256',salt:new Uint8Array(32),info:te.encode('lawmind-booklet')},h,{name:'AES-GCM',length:256},false,[use])}
+const pwKey=async(password,salt,use)=>S.deriveKey({name:'PBKDF2',salt,iterations:1000000,hash:'SHA-256'},await S.importKey('raw',te.encode(password.toUpperCase().replace(/[^A-Z0-9]/g,'')),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,[use]);
+/* Adding a book: the advocate opens a private setup link and enters his usual approval password. It is checked against an existing book, then locks the new book's key. The result is safe to publish as the key file. */
+async function setup(raw,password){
+  const j=await(await fetch(BOOKS.society.key,{cache:'no-store'})).json();
+  try{await S.decrypt({name:'AES-GCM',iv:un(j.iv)},await pwKey(password,un(j.s),'decrypt'),un(j.c))}catch(e){throw Error('password')}
+  const s=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+  return JSON.stringify({s:b64(s),iv:b64(iv),c:b64(await S.encrypt({name:'AES-GCM',iv},await pwKey(password,s,'encrypt'),un(raw)))})}
 async function approve(req,password){
-  const j=await(await fetch(book(req.b).key,{cache:'no-store'})).json(),n=password.toUpperCase().replace(/[^A-Z0-9]/g,'');
-  const k=await S.deriveKey({name:'PBKDF2',salt:un(j.s),iterations:1000000,hash:'SHA-256'},await S.importKey('raw',te.encode(n),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,['decrypt']);
+  const r=await fetch(book(req.b).key,{cache:'no-store'});if(r.status===404)throw Error('setup');const j=await r.json();
+  const k=await pwKey(password,un(j.s),'decrypt');
   let ck;try{ck=await S.decrypt({name:'AES-GCM',iv:un(j.iv)},k,un(j.c))}catch(e){throw Error('password')}
   const e=await S.generateKey(EC,false,['deriveBits']),w=await wrapKey(e.privateKey,un(req.p),'encrypt');
   const d=new Date(),dt=[d.getDate(),d.getMonth()+1].map(x=>String(x).padStart(2,'0')).join('/')+'/'+d.getFullYear();
@@ -37,7 +47,7 @@ function stamp(t,w,h,px,color,bg){const c=document.createElement('canvas');c.wid
   x.fillStyle=color;x.textAlign='center';x.textBaseline='middle';const f=s=>x.font=`600 ${s}px "Noto Sans Devanagari","Source Sans 3",sans-serif`;let s=px;f(s);while(x.measureText(t).width>w*.96&&s>8)f(--s);x.fillText(t,w/2,h/2);return c.toDataURL('image/png')}
 const lib=()=>window.PDFLib?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src='books/pdf-lib.min.js';s.onload=ok;s.onerror=()=>no(Error('net'));document.head.append(s)});
 async function open(code){
-  code=code.trim();const at=code.indexOf('#book=');if(at>=0)code=code.slice(at+6);code=code.split(/\s/)[0];
+  code=code.trim();code=code.replace(/^[^]*#p?book=/,'');code=code.split(/\s/)[0];
   const mine=[];for(const b in BOOKS){const k=await getKey(b);if(k)mine.push([b,k])}if(!mine.length)throw Error('used');
   let a,which;for(const [b,me] of mine)try{const u=un(code.slice(0,-1));a=JSON.parse(td.decode(await S.decrypt({name:'AES-GCM',iv:new Uint8Array(12)},await wrapKey(me.priv,u.slice(0,65),'decrypt'),u.slice(65))));which=b;break}catch(e){}
   if(!a)throw Error('code');const B=book(which);
@@ -53,4 +63,4 @@ async function open(code){
   d.context.header=PDFHeader.forVersion(1,7);
   d.encrypt({userPassword:a.m,ownerPassword:b64(crypto.getRandomValues(new Uint8Array(24))),permissions:{printing:'highResolution',modifying:false,copying:false,annotating:false,fillingForms:false,documentAssembly:false}});
   const out=await d.save({useObjectStreams:false});await dropKey(which);return{data:out,name:B.file}}
-return{BOOKS,TT,book,pub,approve,open,pack,unpack}})();
+return{BOOKS,TT,book,pub,approve,setup,open,pack,unpack}})();
