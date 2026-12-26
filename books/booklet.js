@@ -8,13 +8,14 @@ const TT={society:{mr:'सोसायटीचे नियम सोप्य�
   committee:{mr:'व्यवस्थापकीय समिती मार्गदर्शिका',hi:'प्रबंध समिति मार्गदर्शिका',en:'Managing Committee Handbook'},
   agreement:{mr:'विकास करार: समिती मार्गदर्शिका',hi:'विकास करार: समिति मार्गदर्शिका',en:'Development Agreement: Committee Guide'},
   conveyance:{mr:'मानीव अभिहस्तांतरण: समिती मार्गदर्शिका',hi:'मानित अभिहस्तांतरण: समिति मार्गदर्शिका',en:'Deemed Conveyance: Committee Guide'},
+  poshpocket:{mr:'कामाच्या ठिकाणी POSH: पॉकेट मार्गदर्शिका',hi:'कार्यस्थल पर POSH: पॉकेट मार्गदर्शिका',en:'POSH at Work: Pocket Guide'},
   poshbook:{mr:'POSH: संपूर्ण कॉर्पोरेट हँडबुक',hi:'POSH: संपूर्ण कॉर्पोरेट हैंडबुक',en:'POSH: The Complete Corporate Handbook'}};
-const FN={society:'LawMind_Society_Rules',committee:'LawMind_Committee_Handbook',agreement:'LawMind_Development_Agreement',conveyance:'LawMind_Deemed_Conveyance',poshbook:'LawMind_POSH_Handbook'},LN={mr:'Marathi',hi:'Hindi',en:'English'};
+const FN={society:'LawMind_Society_Rules',committee:'LawMind_Committee_Handbook',agreement:'LawMind_Development_Agreement',conveyance:'LawMind_Deemed_Conveyance',poshpocket:'LawMind_POSH_Pocket_Guide',poshbook:'LawMind_POSH_Handbook'},LN={mr:'Marathi',hi:'Hindi',en:'English'};
 /* one entry for each book in each language; the Marathi ids have no suffix */
 const BOOKS={};for(const b in TT)for(const l in LN){const i=l==='mr'?b:b+'-'+l;BOOKS[i]={id:i,lang:l,key:`books/key-${i}.json`,bin:`books/${i}.bin`,file:`${FN[b]}_${LN[l]}.pdf`,title:TT[b][l],label:`${TT[b][l]} (${LN[l]})`}}
 Object.assign(BOOKS.society,{id:'me',key:'books/key.json',bin:'books/society-rules.bin'});
-/* the POSH handbook has one key file for its three languages */
-for(const i of ['poshbook','poshbook-hi','poshbook-en'])BOOKS[i].key='books/key-poshbook.json';
+/* each POSH book has one key file for its three languages */
+for(const i in BOOKS)if(i.startsWith('posh'))BOOKS[i].key=`books/key-${i.split('-')[0]}.json`;
 const ONLY={mr:a=>`फक्त ${a.n}, ${a.s} यांच्यासाठी  |  `,hi:a=>`केवल ${a.n}, ${a.s} के लिए  |  `,en:a=>`Only for ${a.n}, ${a.s}  |  `},NOSH={mr:'शेअर करू नये',hi:'शेयर न करें',en:'Do not share'};
 const book=b=>BOOKS[Object.hasOwn(BOOKS,b)?b:'society'];
 const S=crypto.subtle,te=new TextEncoder(),td=new TextDecoder(),EC={name:'ECDH',namedCurve:'P-256'};
@@ -33,8 +34,9 @@ const pwKey=async(password,salt,use)=>S.deriveKey({name:'PBKDF2',salt,iterations
 async function setup(raw,password){
   const j=await(await fetch(BOOKS.society.key,{cache:'no-store'})).json();
   try{await S.decrypt({name:'AES-GCM',iv:un(j.iv)},await pwKey(password,un(j.s),'decrypt'),un(j.c))}catch(e){throw Error('password')}
-  const s=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
-  return JSON.stringify({s:b64(s),iv:b64(iv),c:b64(await S.encrypt({name:'AES-GCM',iv},await pwKey(password,s,'encrypt'),un(raw)))})}
+  const out={};for(const part of raw.split('~')){const [id,k]=part.split('.'),s=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+    out[id]={s:b64(s),iv:b64(iv),c:b64(await S.encrypt({name:'AES-GCM',iv},await pwKey(password,s,'encrypt'),un(k)))}}
+  return JSON.stringify(out)}
 async function approve(req,password){
   const r=await fetch(book(req.b).key,{cache:'no-store'});if(r.status===404)throw Error('setup');const j=await r.json();
   const k=await pwKey(password,un(j.s),'decrypt');
@@ -47,7 +49,7 @@ function stamp(t,w,h,px,color,bg){const c=document.createElement('canvas');c.wid
   x.fillStyle=color;x.textAlign='center';x.textBaseline='middle';const f=s=>x.font=`600 ${s}px "Noto Sans Devanagari","Source Sans 3",sans-serif`;let s=px;f(s);while(x.measureText(t).width>w*.96&&s>8)f(--s);x.fillText(t,w/2,h/2);return c.toDataURL('image/png')}
 const lib=()=>window.PDFLib?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src='books/pdf-lib.min.js';s.onload=ok;s.onerror=()=>no(Error('net'));document.head.append(s)});
 async function open(code){
-  code=code.trim();code=code.replace(/^[^]*#p?book=/,'');code=code.split(/\s/)[0];
+  code=code.trim();code=code.replace(/^[^]*#book=/,'');code=code.split(/\s/)[0];
   const mine=[];for(const b in BOOKS){const k=await getKey(b);if(k)mine.push([b,k])}if(!mine.length)throw Error('used');
   let a,which;for(const [b,me] of mine)try{const u=un(code.slice(0,-1));a=JSON.parse(td.decode(await S.decrypt({name:'AES-GCM',iv:new Uint8Array(12)},await wrapKey(me.priv,u.slice(0,65),'decrypt'),u.slice(65))));which=b;break}catch(e){}
   if(!a)throw Error('code');const B=book(which);
