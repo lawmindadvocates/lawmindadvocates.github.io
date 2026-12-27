@@ -5,8 +5,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LawMind Legal Services</title>
-<meta name="claude:search" content="Trilingual (English, Marathi, Hindi) website of an advocate's law office, LawMind Legal Services. Visitors accept a Bar Council disclaimer, then see the advocate's qualifications, areas of practice, office hours, an appointment request form that sends to WhatsApp, a private client feedback form that sends to WhatsApp, a daily legal-awareness blog with topic filters and shareable article links, law updates, court tools with links to official calendars, cause lists and case status, FAQ, document checklists and office contact. Navy and gold law firm homepage with a scales-of-justice illustration.">
-<meta name="description" content="LawMind Legal Services – Adv. Vijaykant Upadhyay, advocate at Nallasopara West, Palghar. Civil, co-operative housing society, family, cheque bounce and bank recovery (DRT) matters. Office hours 7–11 PM; online consultation by appointment.">
+<meta name="claude:search" content="Trilingual (English, Marathi, Hindi) website of an advocate's law office, LawMind Legal Services. Visitors accept a Bar Council disclaimer, then see the advocate's qualifications, areas of practice, office hours, an appointment request form that sends to WhatsApp, a private client feedback form that sends to WhatsApp, a daily legal-awareness blog with topic filters and shareable article links, law updates, court tools with links to official calendars, cause lists and case status, FAQ, document checklists and office contact. White, navy and gold law office homepage with the firm's round seal and the advocate's portrait.">
+<meta name="description" content="LawMind Legal Services – Adv. Vijaykant Upadhyay, advocate at Nallasopara West, Palghar. Civil, co-operative housing society, family, cheque bounce and bank recovery (DRT) matters. Office hours 6–10 PM, Monday to Saturday; online consultation by appointment.">
 <link rel="canonical" href="https://lawmindadvocates.in/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LawMind Legal Services">
@@ -23,43 +23,48 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--navy:#0f1f3d;--gold:#c9a24a;--wa:#1f8f4e;--bg:light-dark(#ffffff,#0b1427);--ink:light-dark(#16213a,#e8ecf4);--soft:light-dark(#f2f4f8,#13203a);--line:light-dark(#dfe3ea,#24345a);--mut:light-dark(#4a5672,#aab4c8);--sans:"Source Sans 3","Noto Sans Devanagari",system-ui,sans-serif;--serif:"Cormorant Garamond","Noto Serif Devanagari",Georgia,serif}
+:root{color-scheme:light dark;--navy:#0f1e3d;--deep:#0b1730;--gold:#c9a24d;--wa:#1c8248;--gdk:light-dark(#80601f,#d9b968);--bg:light-dark(#ffffff,#101a30);--ink:light-dark(#14203a,#e8ecf4);--soft:light-dark(#f1f3f7,#16223d);--line:light-dark(#d3d9e3,#2f3f63);--fld:light-dark(#98a3b8,#5f719a);--mut:light-dark(#46526c,#b4bfd4);--btn:light-dark(#0f1e3d,#e8ecf4);--btnt:light-dark(#ffffff,#0f1e3d);--sans:"Source Sans 3","Noto Sans Devanagari",system-ui,sans-serif;--serif:"Cormorant Garamond","Noto Serif Devanagari",Georgia,serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
-h1,h2,h3{font-family:var(--serif);line-height:1.15;margin:0}
-h2{font-size:clamp(30px,4vw,42px)}
-h3{font-size:24px;margin-bottom:6px}
+h1,h2,h3,h4,.pg b,.ul b{font-variant-numeric:lining-nums}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0}
+h2{font-size:clamp(36px,4.6vw,54px);letter-spacing:-.01em;text-wrap:balance}
+h3{font-size:27px}
+:lang(mr) :is(h1,h2,h3,h4),:lang(hi) :is(h1,h2,h3,h4){line-height:1.3;letter-spacing:0}
+:lang(mr) h2,:lang(hi) h2{font-size:clamp(30px,3.7vw,44px)}
 a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-section{padding:64px 0}
-.lead{color:var(--mut);max-width:680px;margin:10px 0 0}
-html{scroll-padding-top:120px;scroll-behavior:smooth}
-.scroll{overflow-x:auto}
-p,.lead,.post li,.steps li,.note,.pg span,.q span{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+section{padding:92px 0}
+.lead{color:var(--mut);max-width:720px;margin:14px 0 0;font-size:18px}
+html{scroll-padding-top:100px;scroll-behavior:smooth}
+p,.lead,.post li{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:640px){section{padding:60px 0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-
 <style>
-#gate{position:fixed;inset:0;z-index:50;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;padding:20px;overflow-y:auto}
+#gate{position:fixed;inset:0;z-index:50;background:var(--navy);color:#fff;display:flex;padding:20px;overflow-y:auto}
 #gate.off{display:none}
-.gbox{max-width:660px;border:1px solid var(--gold);padding:28px 24px;background:#13284d}
-.gbox h2{color:var(--gold);font-size:32px;margin-bottom:14px}
-.gbox p{margin:0 0 12px;font-size:16px;color:#dfe5f1}
-.gbtn{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
-.gbtn button,.gbtn a{min-height:46px;padding:10px 22px;font:600 16px var(--sans);border-radius:3px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
-.gbtn button{background:var(--gold);color:var(--navy);border:0}
-.gbtn a{border:1px solid #8c9bbb;color:#fff}
-.gbtn :focus-visible,.lang button:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.lang{display:flex;gap:4px}
-.lang button{min-height:40px;padding:6px 12px;border:1px solid #5a6e98;background:transparent;color:#dfe5f1;font:600 15px var(--sans);border-radius:3px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.gbox{max-width:640px;margin:auto;background:#fff;color:#16213a;padding:36px 40px 32px;border-top:4px solid var(--gold)}
+.gtop{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.gbox h2{color:#0f1e3d;font-size:36px;margin-bottom:12px}
+.gbox p{margin:0 0 12px;font-size:16px;color:#33405c}
+.gbtn{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.gbtn button,.gbtn a{min-height:48px;padding:10px 28px;font:600 16px var(--sans);border-radius:2px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.gbtn button{background:#0f1e3d;color:#fff;border:0}
+.gbtn a{border:1px solid #9aa5bb;color:#16213a}
+.lang{display:flex;gap:2px}
+.lang button{min-height:44px;padding:6px 11px;border:0;border-bottom:2px solid transparent;background:none;color:inherit;font:600 15px var(--sans);cursor:pointer}
+.lang button[aria-pressed=true]{border-color:var(--gold)}
+@media(max-width:560px){.gbox{padding:24px 22px}}
 </style>
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt">
   <div class="gbox">
-    <div class="lang" role="group" aria-label="Language" style="margin-bottom:18px"><button type="button" data-l="en">English</button><button type="button" data-l="mr">मराठी</button><button type="button" data-l="hi">हिंदी</button></div>
+    <div class="gtop"><img src="crest.svg" alt="LawMind" width="64" height="64">
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">English</button><button type="button" data-l="mr">मराठी</button><button type="button" data-l="hi">हिंदी</button></div></div>
     <h2 id="gt" data-t="g_t">Disclaimer</h2>
     <p data-t="g_p1"></p><p data-t="g_p2"></p><p data-t="g_p3"></p>
     <div class="gbtn"><button id="agree" type="button" data-t="g_ok">I Agree</button><a href="https://www.google.com" data-t="g_exit">Exit</a></div>
@@ -67,166 +72,369 @@ p,.lead,.post li,.steps li,.note,.pg span,.q span{text-align:justify;hyphens:aut
 </div>
 
 <style>
-header{background:var(--navy);color:#fff;border-bottom:2px solid var(--gold);position:sticky;top:0;z-index:10}
-.hd{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;min-height:72px;flex-wrap:wrap;padding-block:6px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand b{font:700 24px/1 "Cormorant Garamond",serif;letter-spacing:.06em}
-.brand small{display:block;color:var(--gold);font-size:12px;letter-spacing:.08em;margin-top:3px}
-.hr{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap}
-nav{display:flex;gap:2px;white-space:nowrap}
-nav a{flex:none;text-decoration:none;color:#dfe5f1;padding:10px 9px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
-nav a:hover,nav a:focus-visible{color:var(--gold)}
-nav a.bk{background:var(--gold);color:var(--navy);font-weight:700;border-radius:3px;margin-left:6px;padding:10px 14px}
-@media(max-width:1000px){.hr{width:100%;justify-content:space-between}nav{order:2;width:100%}}
+.top{background:var(--deep);color:#d5dcea;font-size:15px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:4px 24px;min-height:44px}
+.top a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.top a:hover{color:#fff;text-decoration:underline}
+.ti{display:flex;gap:28px}
+header{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;min-height:84px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;flex:none}
+.brand img{display:block}
+.brand b{display:block;font:700 28px/1 "Cormorant Garamond",serif;letter-spacing:.09em}
+.brand small{display:block;color:var(--gdk);font-size:11.5px;font-weight:600;letter-spacing:.09em;margin-top:4px}
+nav{display:flex;align-items:center;gap:2px}
+nav a{text-decoration:none;padding:10px 9px;font-size:16px;font-weight:600;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+nav a:hover{color:var(--gdk)}
+nav a.bk{background:var(--btn);color:var(--btnt);border-radius:2px;margin-left:10px;padding:10px 18px}
+#mn{display:none;flex:none;width:48px;height:48px;border:1px solid var(--line);border-radius:2px;background:none;color:inherit;cursor:pointer;padding:0;place-items:center}
+@media(max-width:1180px){
+.hd{min-height:72px;flex-wrap:wrap}#mn{display:grid}
+nav{display:none;width:100%;padding:4px 0 18px;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;max-height:calc(100dvh - 90px);overflow-y:auto}
+header.open nav{display:grid}
+nav a{border-bottom:1px solid var(--line);min-height:50px;padding:10px 2px;white-space:normal}
+nav a.bk{grid-column:1/-1;margin:16px 0 0;justify-content:center;border:0}}
+@media(max-width:640px){.ti span,.ti .em{display:none}.brand img{width:52px;height:52px}.brand b{font-size:24px}.brand small{font-size:10px;letter-spacing:.06em}}
 </style>
-<header>
+<div class="top"><div class="wrap">
+  <div class="ti"><a href="tel:+919967823430">+91 99678 23430</a><a class="em" href="mailto:Lawmind@myyahoo.com">Lawmind@myyahoo.com</a></div>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="mr">मराठी</button><button type="button" data-l="hi">हिंदी</button></div>
+</div></div>
+<header id="hdr">
   <div class="wrap hd">
-    <a class="brand" href="#top" aria-label="LawMind home">
-      <svg width="46" height="46" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#0f1f3d" stroke="#c9a24a" stroke-width="3"/><circle cx="50" cy="50" r="41" fill="none" stroke="#c9a24a" stroke-width="1.5"/><text x="50" y="62" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-weight="700" font-size="36" fill="#fff">LM</text></svg>
-      <span><b>LAWMIND</b><small>ADVOCATES &amp; LEGAL COUNSEL</small></span>
-    </a>
-    <div class="hr">
-      <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="mr">मराठी</button><button type="button" data-l="hi">हिंदी</button></div>
-      <nav class="scroll" aria-label="Sections"><a href="#about" data-t="n_adv"></a><a href="#practice" data-t="n_prac"></a><a href="#blog" data-t="n_blog"></a><a href="#sc" data-t="n_sc"></a><a href="#updates" data-t="n_upd"></a><a href="#books" data-t="n_bk"></a><a href="#courts" data-t="n_ct"></a><a href="#faq" data-t="n_faq"></a><a href="#contact" data-t="n_con"></a><a class="bk" href="#appointment" data-t="n_appt"></a></nav>
-    </div>
+    <a class="brand" href="#top" aria-label="LawMind home"><img src="crest.svg" alt="" width="62" height="62"><span><b>LAWMIND</b><small>ADVOCATES &amp; LEGAL COUNSEL</small></span></a>
+    <button id="mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button>
+    <nav id="nav" aria-label="Sections"><a href="#practice" data-t="n_prac"></a><a href="#about" data-t="n_adv"></a><a href="#blog" data-t="n_blog"></a><a href="#sc" data-t="n_sc"></a><a href="#books" data-t="n_bk"></a><a href="#courts" data-t="n_ct"></a><a href="#faq" data-t="n_faq"></a><a href="#contact" data-t="n_con"></a><a class="bk" href="#appointment" data-t="n_appt"></a></nav>
   </div>
 </header>
 
 <style>
-.hero{background:var(--navy);color:#fff;padding:56px 0 64px}
-.hg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
-.hero h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(38px,5.5vw,58px);color:#fff;line-height:1.05}
-.hero .nm{color:var(--gold);font:600 20px var(--sans);margin:18px 0 6px}
-.hero p{color:#cfd7e6;max-width:560px;margin:0}
-.hrs{display:inline-flex;align-items:center;gap:10px;margin-top:18px;border:1px solid #3a5285;padding:8px 14px;border-radius:3px;color:#fff;font-weight:600}
-.hrs svg{flex:none}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.cta a{min-height:46px;padding:10px 22px;border-radius:3px;text-decoration:none;font-weight:600;display:inline-flex;align-items:center}
-.cta .p{background:var(--gold);color:var(--navy)}
-.cta .s{border:1px solid #6f80a6;color:#fff}
-.hero .art{width:100%;height:auto;max-height:420px}
-@media(max-width:780px){.hg{grid-template-columns:minmax(0,1fr)}.hero .art{max-height:230px;order:-1}}
+.hero{background:var(--navy);color:#fff;padding:0;overflow:hidden}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:64px;align-items:stretch}
+.ht{padding:84px 0;align-self:center}
+.hero h1{font-size:clamp(46px,6.2vw,82px);font-weight:600;line-height:.98;letter-spacing:-.015em;text-wrap:balance}
+.hero .nm{font:600 21px/1.35 var(--sans);color:#ecd9a6;margin:26px 0 8px}
+.hero p{color:#d3dbea;max-width:560px;margin:0;font-size:18px;text-align:left}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.cta a{min-height:52px;padding:12px 26px;border-radius:2px;text-decoration:none;font-weight:600;display:inline-flex;align-items:center}
+.cta .p{background:var(--gold);color:#0f1e3d}.cta .p:hover{background:#dab766}
+.cta .s{border:1px solid #7c8db3;color:#fff}.cta .s:hover{background:#1b3159}
+.pt{position:relative;background:#4b648f;min-height:520px;overflow:hidden}
+.pt svg{position:absolute;inset:0;width:100%;height:100%}
+.pt img{position:absolute;left:50%;bottom:0;width:100%;height:auto;transform:translateX(-50%)}
+.strip{border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr) auto;gap:20px 48px;align-items:center;padding-block:24px}
+.strip small{display:block;color:var(--mut);font-size:15px}.strip b{font-weight:600}
+.strip a{font-weight:600;text-decoration-color:var(--gold);text-underline-offset:5px;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:900px){.hg{grid-template-columns:minmax(0,1fr);gap:0}.ht{padding:44px 0 36px}.pt{min-height:0;aspect-ratio:1/.98;max-width:440px;width:100%;margin:0 auto}.strip .wrap{grid-template-columns:minmax(0,1fr);gap:14px}.cta a{flex:1 1 auto;justify-content:center}}
 </style>
 <section class="hero" id="top">
   <div class="wrap hg">
-    <div>
+    <div class="ht">
       <h1>LawMind Legal Services</h1>
       <div class="nm" data-t="h_name"></div>
       <p data-t="h_sub"></p>
-      <div class="hrs"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#c9a24a" stroke-width="2"/><path d="M12 6v6l4 2" fill="none" stroke="#c9a24a" stroke-width="2" stroke-linecap="round"/></svg><span data-t="hours"></span></div>
       <div class="cta"><a class="p" href="#appointment" data-t="h_cta1"></a><a class="s" href="#practice" data-t="h_cta2"></a></div>
     </div>
-    <svg class="art" viewBox="0 0 400 360" role="img" aria-label="Scales of justice">
-      <defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e4c77b"/><stop offset="1" stop-color="#b68a33"/></linearGradient></defs>
-      <circle cx="200" cy="170" r="160" fill="#13284d"/>
-      <circle cx="200" cy="170" r="160" fill="none" stroke="#c9a24a" stroke-opacity=".35" stroke-width="2"/>
-      <rect x="194" y="60" width="12" height="240" rx="3" fill="url(#g)"/>
-      <circle cx="200" cy="54" r="14" fill="url(#g)"/>
-      <rect x="80" y="92" width="240" height="9" rx="4" fill="url(#g)"/>
-      <path d="M96 101 L66 196 M96 101 L126 196 M304 101 L274 196 M304 101 L334 196" stroke="#c9a24a" stroke-width="2"/>
-      <path d="M56 196 h80 a40 22 0 0 1 -80 0z" fill="url(#g)"/>
-      <path d="M264 196 h80 a40 22 0 0 1 -80 0z" fill="url(#g)"/>
-      <rect x="150" y="296" width="100" height="14" rx="3" fill="url(#g)"/>
-      <rect x="128" y="310" width="144" height="16" rx="3" fill="url(#g)"/>
-    </svg>
+    <div class="pt"><svg viewBox="0 0 440 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#e6cc8c" stroke-opacity=".5"><circle cx="220" cy="270" r="196"/><circle cx="220" cy="270" r="206"/><circle cx="220" cy="270" r="246"/><circle cx="220" cy="270" r="290"/></g></svg><img src="portrait.webp" alt="Adv. Vijaykant Upadhyay" width="800" height="800"></div>
   </div>
 </section>
+<div class="strip"><div class="wrap">
+  <div><small data-t="f_hrs"></small><b data-t="hours_v"></b></div>
+  <div><small data-t="c_addr"></small><b data-t="c_addrv"></b></div>
+  <a href="https://www.google.com/maps/search/?api=1&query=Satyam+Shivam+Shopping+Complex+Nallasopara+West" target="_blank" rel="noopener" data-t="c_map"></a>
+</div></div>
 
 <style>
-.ag{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:28px}
-.facts{margin:0;border-top:1px solid var(--line)}
-.facts div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
-.facts dt{color:var(--mut);font-size:15px}
-.facts dd{margin:0;font-weight:600}
-.q{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.q li{padding:14px 0;border-bottom:1px solid var(--line)}
-.q b{display:block}
-.q span{color:var(--mut);font-size:15px}
-.ah{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
-.ah img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid var(--gold);box-shadow:0 0 0 6px var(--navy)}
-.ah .nm2{font-weight:600;color:var(--mut);margin-top:6px}
-.intro{max-width:920px;margin-top:24px;font-size:17.5px}
-.intro p{margin:0 0 14px}
-@media(max-width:780px){.ag{grid-template-columns:minmax(0,1fr)}.facts div{grid-template-columns:minmax(0,1fr);gap:2px}.ah img{width:120px;height:120px}}
-</style>
-<section id="about">
-  <div class="wrap">
-    <div class="ah">
-      <img src="photo.jpg" alt="Adv. Vijaykant Upadhyay" width="150" height="150">
-      <div><h2 data-t="a_h"></h2><div class="nm2" data-t="h_name"></div></div>
-    </div>
-    <div class="intro" data-t="a_intro"></div>
-    <div class="ag">
-      <div>
-        <h3 data-t="a_enr"></h3>
-        <dl class="facts">
-          <div><dt data-t="f_name"></dt><dd data-t="f_namev"></dd></div>
-          <div><dt data-t="f_off"></dt><dd data-t="f_offv"></dd></div>
-          <div><dt data-t="f_hrs"></dt><dd data-t="hours_v"></dd></div>
-        </dl>
-      </div>
-      <div>
-        <h3 data-t="a_qual"></h3>
-        <ul class="q">
-          <li><b>LL.B. (<span data-t="q_fc" style="color:inherit;font-size:inherit"></span>)</b><span data-t="q1"></span></li>
-          <li><b>MBA (Marketing &amp; Finance)</b><span data-t="q2"></span></li>
-          <li><b>B.Sc. (Physics)</b><span data-t="q3"></span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<style>
-#practice{background:var(--soft)}
-.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:2px;margin-top:28px;background:var(--line);border:1px solid var(--line)}
-.pg div{background:var(--bg);padding:22px 20px}
-.pg b{display:block;font:700 22px/1.2 var(--serif);margin-bottom:6px}
-.pg b::before{content:"";display:inline-block;width:9px;height:9px;background:var(--gold);transform:rotate(45deg);margin-right:10px;vertical-align:3px}
-.pg span{color:var(--mut);font-size:15px}
-.fl{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
-.fl li{border:1px solid var(--line);border-left:3px solid var(--gold);padding:10px 16px;font-weight:600;background:var(--bg);font-size:15px}
+.pg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 32px;margin-top:40px}
+.pg div{grid-column:span 3;border-top:1px solid var(--line);padding:20px 0 30px}
+.pg div:nth-child(-n+3){grid-column:span 4;border-top:3px solid var(--gold);padding:24px 0 48px}
+.pg b{display:block;font:600 24px/1.2 var(--serif);margin-bottom:6px}
+.pg div:nth-child(-n+3) b{font-size:34px;line-height:1.08;margin-bottom:10px}
+.pg span{color:var(--mut);font-size:16px;text-align:left}
+.pg div:nth-child(-n+3) span{font-size:17.5px}
+.crt{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:12px 32px;margin-top:20px;border-top:1px solid var(--line);padding-top:26px}
+.fl{columns:3;column-gap:32px;margin:0;padding:0;list-style:none}
+.fl li{break-inside:avoid;padding:5px 0;font-weight:600}
+@media(max-width:900px){.pg div{grid-column:span 6}.pg div:nth-child(-n+3){grid-column:1/-1;padding:18px 0 26px}.crt{grid-template-columns:minmax(0,1fr)}.fl{columns:2}}
+@media(max-width:560px){.pg{margin-top:28px}.pg div{grid-column:1/-1;padding:14px 0 16px}.pg div:nth-child(-n+3) b{font-size:29px}}
 </style>
 <section id="practice">
   <div class="wrap">
     <h2 data-t="p_h"></h2>
     <div class="pg" id="pg"></div>
-    <h3 style="margin-top:40px" data-t="p_courts"></h3>
-    <ul class="fl" id="fl"></ul>
+    <div class="crt"><h3 data-t="p_courts"></h3><ul class="fl" id="fl"></ul></div>
+  </div>
+</section>
+
+<style>
+#about{background:var(--soft)}
+.ag{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:40px 88px;align-items:start}
+.intro{margin-top:22px;font-size:18px}
+.intro p{margin:0 0 16px}
+.q{list-style:none;margin:14px 0 0;padding:0}
+.q li{padding:16px 0;border-top:1px solid var(--line)}
+.q b{display:block;font-size:18px}
+.q span{color:var(--mut)}
+@media(max-width:900px){.ag{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about">
+  <div class="wrap ag">
+    <div><h2 data-t="a_h"></h2><div class="intro" data-t="a_intro"></div></div>
+    <div><h3 data-t="a_qual"></h3>
+      <ul class="q">
+        <li><b>LL.B. (<span data-t="q_fc" style="color:inherit"></span>)</b><span data-t="q1"></span></li>
+        <li><b>MBA (Marketing &amp; Finance)</b><span data-t="q2"></span></li>
+        <li><b>B.Sc. (Physics)</b><span data-t="q3"></span></li>
+      </ul></div>
+  </div>
+</section>
+
+<style>
+.bg{margin-top:28px;border-bottom:1px solid var(--line)}
+.post{border-top:1px solid var(--line);padding:26px 0 14px;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:0 32px;scroll-margin-top:12px}
+.post>*{grid-column:2}
+.post .tg{grid-column:1;grid-row:1/span 3;font-size:15px;color:var(--mut);line-height:1.5}
+.post .tg b{display:block;color:var(--ink);font-weight:600}
+.post .tg span{display:block}
+.post h3{font-size:28px;font-weight:600;line-height:1.16;margin:0 0 8px;text-wrap:pretty;max-width:820px}
+.post p{margin:0 0 8px;max-width:820px}
+.post>p{color:var(--mut)}
+.post details{max-width:820px}
+.post summary{cursor:pointer;font-weight:600;min-height:44px;display:inline-flex;align-items:center;list-style:none;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:6px}
+.post summary::-webkit-details-marker{display:none}
+.post details[open] summary{color:var(--mut)}
+.post ul{margin:8px 0 14px;padding-left:20px}
+.post li{margin-bottom:6px}
+.post .src{font-size:15px;color:var(--mut);text-align:left}
+.post .art h4{font:600 25px/1.25 var(--serif);margin:28px 0 8px}
+.post .art p{margin:0 0 14px;font-size:18px;line-height:1.7}
+.post.hl{box-shadow:-20px 0 0 var(--bg),-24px 0 0 var(--gold)}
+.post .cl{justify-self:start;background:none;border:0;padding:4px 0;min-height:40px;font:600 15px var(--sans);color:var(--mut);cursor:pointer}
+.post:not(.wide) .cl{margin-top:-42px;justify-self:end}
+.post .cl:hover{text-decoration:underline}
+.flt{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:26px}
+.flt button{min-height:44px;padding:6px 0;border:0;border-bottom:3px solid transparent;background:none;color:var(--mut);font:600 16px var(--sans);cursor:pointer;flex:none}
+.flt button:hover{color:var(--ink)}
+.flt button[aria-pressed=true]{border-color:var(--gold);color:var(--ink)}
+.flt+.bg{margin-top:0}
+.more{margin-top:28px;min-height:50px;padding:10px 26px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:600 16px var(--sans);border-radius:2px;cursor:pointer}
+.more:hover{background:var(--btn);color:var(--btnt)}
+.af{margin:22px 0 8px;padding:20px 0 0;border-top:1px solid var(--line)}
+.afq{font-weight:600}
+.afr{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.afb{min-height:44px;padding:8px 18px;border:1px solid var(--fld);border-radius:2px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.afb[aria-pressed="true"]{border-color:var(--btn);background:var(--btn);color:var(--btnt);font-weight:600}
+.afc{margin-bottom:12px}
+.afs{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border-radius:2px;background:var(--wa);color:#fff;font-weight:600;text-decoration:none}
+.afm{margin:8px 0 0;min-height:1em}
+@media(max-width:900px){.post{grid-template-columns:minmax(0,1fr);padding:20px 0 8px}.post>*,.post .tg{grid-column:1;grid-row:auto}.post .tg{margin-bottom:6px}.post .tg b,.post .tg span{display:inline;margin-right:12px}.post h3{font-size:25px}
+.flt{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}}
+</style>
+<section id="blog">
+  <div class="wrap">
+    <h2 data-t="b_h"></h2>
+    <p class="lead" data-t="b_lead"></p>
+    <div class="flt" id="flt" role="group" aria-label="Topics"></div>
+    <div class="bg" id="bg"></div>
+    <button class="more" id="more" type="button" hidden data-t="b_more"></button>
+  </div>
+</section>
+
+<section id="sc" style="background:var(--soft)">
+  <div class="wrap">
+    <h2 data-t="sc_h"></h2>
+    <p class="lead" data-t="sc_lead"></p>
+    <div class="bg" id="scg"></div>
+    <button class="more" id="scmore" type="button" hidden data-t="b_more"></button>
+  </div>
+</section>
+
+<style>
+.ul{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.ul li{border-top:1px solid var(--line);padding:22px 0 30px}
+.ul time{color:var(--mut)}
+.ul b{display:block;font:600 25px/1.2 var(--serif);margin:2px 0 6px}
+.ul p{margin:0;color:var(--mut)}
+@media(max-width:780px){.ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="updates">
+  <div class="wrap">
+    <h2 data-t="u_h"></h2>
+    <p class="lead" data-t="u_lead"></p>
+    <ol class="ul" id="ul"></ol>
+  </div>
+</section>
+
+<section id="books">
+<style>
+#books{background:var(--soft)}
+.bkls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 32px;margin-top:40px}
+.bkit{display:flex;flex-direction:column}
+.bkc{display:contents}
+.bkc>img{order:0;display:block;width:100%;height:auto;cursor:pointer;box-shadow:0 1px 0 var(--line),0 14px 26px -12px rgb(11 23 48/.45)}
+.bkth{display:none}
+.bki{order:1;flex:1;margin-top:20px}
+.bki h3{font-size:25px;font-weight:600;line-height:1.12;margin-bottom:8px}
+.bki p{margin:0 0 10px;text-align:left}.bki .mt{color:var(--mut);font-size:15px}
+.bki details{margin-bottom:10px}
+.bki summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;list-style:none;gap:12px}
+.bki summary::after{content:"";width:8px;height:8px;border:solid var(--gdk);border-width:0 2px 2px 0;transform:rotate(45deg);margin-top:-4px}.bki details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.bki ul{margin:4px 0 8px;padding-left:18px;font-size:16px}.bki li{margin-bottom:5px}
+.bkv{order:2;width:100%;min-height:46px;margin-top:8px;padding:9px 10px;background:transparent;color:var(--ink);border:1px solid var(--fld);border-radius:2px;font:600 16px var(--sans);cursor:pointer}
+.bkv:hover{border-color:var(--ink)}
+.bkv.bkq{background:var(--btn);border-color:var(--btn);color:var(--btnt)}
+.psh{grid-column:1/span 2;align-self:center;scroll-margin-top:12px}.psh h3{font-size:clamp(30px,3.4vw,42px);font-weight:600}.psh p{margin:10px 0 0;color:var(--mut);max-width:480px;text-align:left}
+.bkn{grid-column:1/-1;font-size:15px;color:var(--mut);margin:0}
+.bkp{background:var(--navy);color:#dfe5f1;padding:44px 48px;margin-top:48px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px 56px;grid-template-rows:auto auto 1fr auto;align-items:start}
+.bkp>h3{color:#fff;font-size:34px;font-weight:600;grid-column:1}
+.bkp>p{margin:0;grid-column:1;text-align:left}.bkp h3{color:#fff}
+#bkf{grid-column:2;grid-row:1/span 3;scroll-margin-top:24px}
+#bkg h3{margin-bottom:12px}#bkg{grid-column:1;border-top:1px solid #3a5285;padding-top:20px;margin-top:12px;align-self:start}
+.bkp .n{grid-column:1/-1;font-size:15px;color:#b4bfd4;margin-top:12px}
+.bkp .send{width:100%}
+.bkb{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;background:var(--gold);color:#0f1e3d;font:600 17px var(--sans);border:0;border-radius:2px;cursor:pointer}
+.bkp .bkb{width:100%}.bkp .bkb:disabled{opacity:.6}
+.bkc1{display:flex;gap:10px;align-items:flex-start;margin:0}.bkc1 input{width:20px;height:20px;min-height:0;flex:none;margin-top:2px;accent-color:var(--gold)}
+.bkp [hidden]{display:none!important}.bkp .bke{color:#ffb4a8;margin:8px 0 0;min-height:1em}
+#look{width:min(960px,100vw);max-width:none;height:100dvh;max-height:none;margin:auto;padding:0;border:0;background:#0f1e3d;color:#fff}#look::backdrop{background:rgb(0 0 0/.75)}
+#look .lh{position:sticky;top:0;z-index:1;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 16px;background:#0b1730;border-bottom:1px solid #3a5285}#look .lh h3{margin:0;color:#fff;font-size:22px}
+#look .lh button{flex:none;min-height:44px;padding:8px 18px;background:transparent;color:#fff;border:1px solid #8b9ac0;border-radius:2px;font:600 16px var(--sans);cursor:pointer}
+#lkp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:16px}#lkp img{display:block;width:100%;height:auto;background:#fff}@media(max-width:640px){#lkp{grid-template-columns:minmax(0,1fr)}}
+#look .lf{padding:0 16px 28px;text-align:center}#look .lf p{color:#dfe5f1;text-align:center;margin:4px 0 14px}
+@media(max-width:1000px){.bkls{grid-template-columns:repeat(2,minmax(0,1fr))}.psh{grid-column:1/-1}.bkp{grid-template-columns:minmax(0,1fr);padding:32px 28px;grid-template-rows:none}#bkf,#bkg,.bkp>h3,.bkp>p{grid-column:1;grid-row:auto}}
+@media(max-width:560px){.bkls{grid-template-columns:minmax(0,1fr);gap:0;margin-top:28px}
+.bkit{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 18px;padding:22px 0;border-top:1px solid var(--line);align-content:start}
+.bkc>img{grid-column:1;grid-row:1}.bki{grid-column:2;grid-row:1;margin:0}.bki h3{font-size:23px}.bkv{grid-column:1/-1}
+.psh{padding:36px 0 22px}.bkn{padding-top:18px}.bkp{margin-inline:-20px;padding:32px 20px}}
+</style>
+  <div class="wrap">
+    <h2 data-t="k_h"></h2><p class="lead" data-t="k_lead"></p>
+    <div class="bkls"><article class="bkit" data-b="society"><div class="bkc"><img width="537" height="757" alt="" loading="lazy">
+          <div class="bkth"><img alt="" loading="lazy"><img alt="" loading="lazy"><img alt="" loading="lazy"></div><button type="button" class="bkv" data-t="k_pv"></button><button type="button" class="bkv bkq" data-t="k_pr"></button></div>
+          <div class="bki"><h3></h3><p class="mt" data-t="k_meta"></p><p data-t="k_d"></p>
+          <details><summary data-t="k_in"></summary><ul><li data-t="k_1"></li><li data-t="k_2"></li><li data-t="k_3"></li><li data-t="k_4"></li><li data-t="k_5"></li></ul></details></div></article>
+        <article class="bkit" data-b="committee"><div class="bkc"><img width="537" height="757" alt="" loading="lazy">
+          <div class="bkth"><img alt="" loading="lazy"><img alt="" loading="lazy"><img alt="" loading="lazy"></div><button type="button" class="bkv" data-t="k_pv"></button><button type="button" class="bkv bkq" data-t="k_pr"></button></div>
+          <div class="bki"><h3></h3><p class="mt" data-t="m_meta"></p><p data-t="m_d"></p>
+          <details><summary data-t="k_in"></summary><ul><li data-t="m_1"></li><li data-t="m_2"></li><li data-t="m_3"></li><li data-t="m_4"></li><li data-t="m_5"></li></ul></details></div></article>
+        <article class="bkit" data-b="agreement"><div class="bkc"><img width="537" height="757" alt="" loading="lazy">
+          <div class="bkth"><img alt="" loading="lazy"><img alt="" loading="lazy"><img alt="" loading="lazy"></div><button type="button" class="bkv" data-t="k_pv"></button><button type="button" class="bkv bkq" data-t="k_pr"></button></div>
+          <div class="bki"><h3></h3><p class="mt" data-t="a_meta"></p><p data-t="a_d"></p>
+          <details><summary data-t="k_in"></summary><ul><li data-t="a_1"></li><li data-t="a_2"></li><li data-t="a_3"></li><li data-t="a_4"></li><li data-t="a_5"></li></ul></details></div></article>
+        <article class="bkit" data-b="conveyance"><div class="bkc"><img width="537" height="757" alt="" loading="lazy">
+          <div class="bkth"><img alt="" loading="lazy"><img alt="" loading="lazy"><img alt="" loading="lazy"></div><button type="button" class="bkv" data-t="k_pv"></button><button type="button" class="bkv bkq" data-t="k_pr"></button></div>
+          <div class="bki"><h3></h3><p class="mt" data-t="d_meta"></p><p data-t="d_d"></p>
+          <details><summary data-t="k_in"></summary><ul><li data-t="d_1"></li><li data-t="d_2"></li><li data-t="d_3"></li><li data-t="d_4"></li><li data-t="d_5"></li></ul></details></div></article>
+        <div class="psh" id="posh"><h3 data-t="psp_h"></h3><p data-t="psp_lead"></p></div>
+        <article class="bkit pk" data-b="poshpocket"><div class="bkc"><img width="537" height="757" alt="" loading="lazy">
+          <div class="bkth"><img alt="" loading="lazy"><img alt="" loading="lazy"><img alt="" loading="lazy"></div><button type="button" class="bkv" data-t="k_pv"></button><button type="button" class="bkv bkq" data-t="k_pr"></button></div>
+          <div class="bki"><h3></h3><p class="mt" data-t="psp_meta"></p><p data-t="psp_d"></p><details><summary data-t="k_in"></summary><ul><li data-t="psp_1"></li><li data-t="psp_2"></li><li data-t="psp_3"></li><li data-t="psp_4"></li><li data-t="psp_5"></li></ul></details></div></article>
+        <article class="bkit pk" data-b="poshbook"><div class="bkc"><img width="537" height="757" alt="" loading="lazy">
+          <div class="bkth"><img alt="" loading="lazy"><img alt="" loading="lazy"><img alt="" loading="lazy"></div><button type="button" class="bkv" data-t="k_pv"></button><button type="button" class="bkv bkq" data-t="k_pr"></button></div>
+          <div class="bki"><h3></h3><p class="mt" data-t="psh_meta"></p><p data-t="psh_d"></p><details><summary data-t="k_in"></summary><ul><li data-t="psh_1"></li><li data-t="psh_2"></li><li data-t="psh_3"></li><li data-t="psh_4"></li><li data-t="psh_5"></li></ul></details>
+          </div></article>
+        <p class="bkn" data-t="k_note"></p></div>
+    <div class="bkp"><h3 data-t="k_rh"></h3><p data-t="k_rp"></p>
+        <form id="bkf" novalidate>
+          <div class="w"><label for="bk0" data-t="k_bk"></label><select id="bk0"><option value="society"></option><option value="committee"></option><option value="agreement"></option><option value="conveyance"></option><option value="poshpocket"></option><option value="poshbook"></option></select></div>
+          <div class="w"><label for="bk8" data-t="k_ln"></label><select id="bk8"><option value="mr">मराठी</option><option value="hi">हिन्दी</option><option value="en">English</option></select></div>
+          <div><label for="bk1" data-t="l_nm"></label><input id="bk1" autocomplete="name"></div>
+          <div><label for="bk2" data-t="k_mob"></label><input id="bk2" type="tel" inputmode="tel" autocomplete="tel"></div>
+          <div class="w"><label for="bk3" id="bl3" data-t="k_soc"></label><input id="bk3"></div>
+          <div id="bw4"><label for="bk4" data-t="k_post"></label><select id="bk4"></select></div>
+          <div id="bw9" hidden><label for="bk9" data-t="psh_de"></label><input id="bk9" autocomplete="organization-title"></div>
+          <div><label for="bk5" id="bl5" data-t="k_reg"></label><input id="bk5"></div>
+          <label class="w bkc1" id="bw6"><input type="checkbox" id="bk6"> <span data-t="k_cf"></span></label>
+          <div class="w"><a class="send" id="bkreq" href="#books" target="_blank" rel="noopener" data-t="k_req"></a><p class="bke" id="bke1" role="alert"></p></div>
+        </form>
+        <form id="bkg" novalidate><div class="w"><h3 data-t="k_ch"></h3><label for="bk7" data-t="k_cl"></label><input id="bk7" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+          <div class="w"><button class="bkb" type="submit" id="bkdl" data-t="k_dl"></button><p class="bke" id="bke2" role="alert"></p></div></form>
+        <p class="n" data-t="k_priv"></p></div>
+  </div>
+</section>
+
+<dialog id="look" aria-labelledby="lkt"><div class="lh"><h3 id="lkt"></h3><button type="button" id="lkx" data-t="k_px"></button></div><div id="lkp"></div>
+<div class="lf"><p id="lkn" data-t="k_pn"></p><button type="button" class="bkb" id="lkr" data-t="k_pr"></button></div></dialog>
+
+<style>
+.ct,.ck{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 48px;margin-top:36px}
+.ct>div{border-top:3px solid var(--gold);padding-top:20px}
+.ct h4{font:600 26px/1.2 var(--serif);margin:0 0 8px}
+.ct p{margin:0 0 14px;color:var(--mut);text-align:left}
+.ct ul{list-style:none;margin:0;padding:0}
+.ct li{border-top:1px solid var(--line)}
+.ct a{display:flex;align-items:center;padding:10px 0;min-height:48px;text-decoration:none;font-weight:600}
+.ct a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px}
+.ctn{font-size:15px;color:var(--mut);margin:28px 0 0}
+@media(max-width:900px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="courts">
+  <div class="wrap">
+    <h2 data-t="ct_h"></h2>
+    <p class="lead" data-t="ct_lead"></p>
+    <div class="ct" id="ct"></div>
+    <p class="ctn" data-t="ct_note"></p>
+  </div>
+</section>
+
+<style>
+#faq{background:var(--soft)}
+.fw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 72px;align-items:start}
+.fw h2{font-size:clamp(32px,3.6vw,44px)}
+.fq{margin-top:26px}.ck{display:block;margin-top:20px}
+.fq details,.ck details{border-top:1px solid var(--line)}
+.fq details:last-child,.ck details:last-child{border-bottom:1px solid var(--line)}
+.fq summary,.ck summary{cursor:pointer;font-weight:600;font-size:18px;padding:16px 0;min-height:52px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+.fq summary::after,.ck summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--gdk);border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 5px 0 0}
+.fq details[open] summary::after,.ck details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.fq p{margin:0 0 20px;color:var(--mut)}
+.ck ul{margin:0;padding-left:20px}.ck li{margin-bottom:6px;text-align:left}
+.ck small{display:block;margin:10px 0 18px;color:var(--mut);font-size:15px}
+@media(max-width:900px){.fw{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="faq">
+  <div class="wrap fw">
+    <div><h2 data-t="fq_h"></h2><div class="fq" id="fq"></div></div>
+    <div><h2 data-t="ck_h"></h2><p class="lead" data-t="ck_lead"></p><div class="ck" id="ck"></div></div>
   </div>
 </section>
 
 <style>
 #appointment{background:var(--navy);color:#fff}
-#appointment h2{color:#fff}
-#appointment .lead{color:#cfd7e6}
-.ap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;margin-top:28px;align-items:start}
-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;background:#13284d;border:1px solid #2b4170;padding:24px}
+#appointment .lead{color:#d3dbea}
+.ap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px 72px;align-items:start}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+#af{background:#fff;color:#16213a;padding:36px}
 form .w{grid-column:1/-1}
-label{display:block;font-size:14px;font-weight:600;color:#dfe5f1;margin-bottom:6px}
-input,select,textarea{width:100%;font:16px var(--sans);padding:11px 12px;min-height:46px;border:1px solid #3a5285;border-radius:3px;background:#0b1830;color:#fff}
-textarea{min-height:110px;resize:vertical}
-input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
-.modes{display:flex;gap:8px;flex-wrap:wrap}
-.modes label{display:flex;align-items:center;gap:8px;border:1px solid #3a5285;border-radius:3px;padding:10px 14px;min-height:46px;margin:0;cursor:pointer;font-weight:600}
-.modes input{width:auto;min-height:0;accent-color:var(--gold)}
-.send{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 24px;background:var(--wa);color:#fff;font-weight:700;text-decoration:none;border-radius:3px;font-size:17px}
-.send:focus-visible{outline:3px solid #fff;outline-offset:2px}
-#err{color:#ffb4a8;font-size:15px;margin:8px 0 0;min-height:1em}
-.steps{list-style:none;margin:0;padding:0;counter-reset:s}
-.steps li{counter-increment:s;padding:0 0 22px 52px;position:relative;color:#dfe5f1}
-.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;height:36px;border:1px solid var(--gold);color:var(--gold);border-radius:50%;display:grid;place-items:center;font-weight:700}
-.steps b{display:block;color:#fff}
-.note{font-size:14px;color:#aab4c8;border-top:1px solid #2b4170;padding-top:14px}
-@media(max-width:860px){.ap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){form{grid-template-columns:minmax(0,1fr);padding:18px}}
+label{display:block;font-size:15px;font-weight:600;margin-bottom:6px}
+input,select,textarea{width:100%;font:16px var(--sans);padding:11px 12px;min-height:50px;border:1px solid var(--fld);border-radius:2px;background:var(--bg);color:var(--ink)}
+#af input,#af select,#af textarea{background:#fff;color:#16213a;border-color:#98a3b8;color-scheme:light}
+textarea{min-height:104px;resize:vertical}
+.modes{display:flex;gap:8px 22px;flex-wrap:wrap}
+.modes label{display:flex;align-items:center;gap:8px;min-height:44px;margin:0;cursor:pointer;font-size:16px}
+.modes input{width:19px;height:19px;min-height:0;accent-color:#0f1e3d}
+.send{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;background:var(--wa);color:#fff;font-weight:600;text-decoration:none;border-radius:2px;font-size:17px}
+.send:hover{background:#176f3c}
+#err{color:#b3261e;margin:8px 0 0;min-height:1em}
+.steps{list-style:none;margin:32px 0 0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;padding:0 0 20px 44px;position:relative;color:#d3dbea;text-align:left}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-5px;color:var(--gold);font:600 34px/1 "Cormorant Garamond",serif}
+.steps b{display:block;color:#fff;font-size:18px}
+.note{font-size:15px;color:#b4bfd4;margin:4px 0 0}
+@media(max-width:900px){.ap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}#af{margin-inline:-20px;padding:26px 20px}}
 </style>
 <section id="appointment">
-  <div class="wrap">
-    <h2 data-t="ap_h"></h2>
-    <p class="lead" data-t="ap_lead"></p>
-    <div class="ap">
-      <form id="af" novalidate>
+  <div class="wrap ap">
+    <div>
+      <h2 data-t="ap_h"></h2>
+      <p class="lead" data-t="ap_lead"></p>
+      <ol class="steps" id="steps"></ol>
+      <p class="note" data-t="ap_note"></p>
+    </div>
+    <form id="af" novalidate>
         <div><label for="nm" data-t="l_nm"></label><input id="nm" name="nm" autocomplete="name" required></div>
         <div><label for="ph" data-t="l_ph"></label><input id="ph" name="ph" type="tel" inputmode="tel" autocomplete="tel" required></div>
         <div><label for="mt" data-t="l_mt"></label><select id="mt" name="mt"></select></div>
@@ -245,229 +453,23 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
           <p id="err" role="alert"></p>
         </div>
       </form>
-      <div>
-        <h3 style="color:#fff;margin-bottom:18px" data-t="hw_h"></h3>
-        <ol class="steps" id="steps"></ol>
-        <p class="note" data-t="ap_note"></p>
-      </div>
-    </div>
   </div>
 </section>
 
 <style>
-.bg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px;margin-top:28px}
-.post{border:1px solid var(--line);border-top:3px solid var(--gold);background:var(--bg);padding:22px 22px 8px}
-.post .tg{font-size:13px;font-weight:700;color:var(--mut)}
-.post h3{font-size:25px;margin:6px 0 8px}
-.post p{margin:0 0 12px}
-.post summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;list-style:none;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
-.post summary::-webkit-details-marker{display:none}
-.post details[open] summary{text-decoration:none;color:var(--mut)}
-.post ul{margin:0 0 12px;padding-left:20px}
-.post li{margin-bottom:6px}
-.post .src{font-size:14px;color:var(--mut)}
-.post.wide{grid-column:1/-1;max-width:none}
-.post .art{max-width:780px;padding:4px 0 8px}
-.post.wide details>ul{max-width:780px}
-.post .art h4{font:700 22px/1.3 var(--serif);margin:22px 0 8px}
-.post .art p{margin:0 0 14px;font-size:17px;line-height:1.7}
-.post .art ul{margin:0 0 14px}
-.post .rt{font-weight:600;color:var(--mut)}
-.post.hl{box-shadow:0 0 0 3px var(--gold)}
-.post .cl{background:none;border:0;padding:8px 0;min-height:40px;font:600 14px var(--sans);color:var(--mut);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-.flt{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.flt button{min-height:40px;padding:6px 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px var(--sans);border-radius:20px;cursor:pointer}
-.flt button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
-.flt button:focus-visible,.post .cl:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.more{margin-top:24px;min-height:46px;padding:10px 22px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:600 16px var(--sans);border-radius:3px;cursor:pointer}
-</style>
-<section id="blog" style="background:var(--soft)">
-  <div class="wrap">
-    <h2 data-t="b_h"></h2>
-    <p class="lead" data-t="b_lead"></p>
-    <div class="flt" id="flt" role="group" aria-label="Topics"></div>
-    <div class="bg" id="bg"></div>
-    <button class="more" id="more" type="button" hidden data-t="b_more"></button>
-  </div>
-</section>
-
-<style>
-.ul{list-style:none;margin:28px 0 0;padding:0;border-left:2px solid var(--gold)}
-.ul li{position:relative;padding:0 0 26px 26px}
-.ul li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:var(--gold);border-radius:50%;box-shadow:0 0 0 4px var(--bg)}
-.ul time{font-weight:700;font-size:14px;color:var(--mut)}
-.ul b{display:block;font:700 22px/1.25 var(--serif);margin:2px 0 4px}
-.ul p{margin:0;max-width:760px}
-</style>
-<section id="sc">
-  <div class="wrap">
-    <h2 data-t="sc_h"></h2>
-    <p class="lead" data-t="sc_lead"></p>
-    <div class="bg" id="scg"></div>
-    <button class="more" id="scmore" type="button" hidden data-t="b_more"></button>
-  </div>
-</section>
-
-<section id="updates">
-  <div class="wrap">
-    <h2 data-t="u_h"></h2>
-    <p class="lead" data-t="u_lead"></p>
-    <ol class="ul" id="ul"></ol>
-  </div>
-</section>
-
-<style>
-.ct{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px;margin-top:24px}
-.ct>div{border:1px solid var(--line);border-top:3px solid var(--navy);padding:20px;background:var(--bg)}
-.ct h4{font:700 21px/1.25 var(--serif);margin:0 0 8px}
-.ct p{margin:0 0 12px;color:var(--mut);font-size:15.5px}
-.ct ul{list-style:none;margin:0;padding:0}
-.ct li{border-top:1px solid var(--line)}
-.ct a{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 0;min-height:44px;text-decoration:none;font-weight:600}
-.ct a::after{content:"↗";color:var(--gold);flex:none}
-.ct a:hover,.ct a:focus-visible{color:var(--gold)}
-.ctn{font-size:13.5px;color:var(--mut);margin-top:16px}
-</style>
-<section id="books" style="background:var(--soft)">
-<style>
-.bkls{display:grid;gap:36px}.bkit{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:24px;align-items:start}
-@media(max-width:520px){.bkit{grid-template-columns:minmax(0,1fr)}}
-.bkg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px;margin-top:28px;align-items:start}
-.bkc img{display:block;width:100%;max-width:300px;height:auto;border:1px solid var(--line);box-shadow:0 10px 28px rgb(0 0 0/.22)}
-.bkth{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:300px;margin-top:12px}
-.bkth img{box-shadow:none}
-.bki h3{font-size:30px}.bki ul{margin:14px 0;padding-left:20px}.bki li{margin-bottom:5px}.bki .mt{color:var(--mut);font-weight:600;margin:0 0 10px}
-.bkb{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;background:var(--gold);color:#0f1f3d;font-weight:700;font-size:17px;border-radius:3px;text-decoration:none}
-.bkb:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.bkp{background:#13284d;color:#dfe5f1;border-top:3px solid var(--gold);padding:24px}.bkp h3{color:#fff;margin-bottom:8px}.bkp p{margin:0 0 14px;text-align:left}
-.bkp form{background:none;border:0;padding:0;gap:12px}.bkp #bkg{border-top:1px solid #3a5285;margin-top:12px;padding-top:18px}.bkp .send{width:100%;text-align:center}.bkp .bkb{border:0;width:100%;cursor:pointer;font-family:var(--sans)}
-.bkp .bkb:focus-visible{outline-color:#fff}.bkp .bkb:disabled{opacity:.6}.bkc1{display:flex;gap:10px;align-items:flex-start;margin:0}.bkc1 input{width:20px;height:20px;min-height:0;flex:none;margin-top:2px;accent-color:var(--gold)}
-.bkp [hidden]{display:none!important}.bkp .bke{color:#ffb4a8;font-size:15px;margin:8px 0 0;min-height:1em}.bkp .n{font-size:14px;color:#aab4c8;margin:8px 0 0}
-@media(max-width:1000px){.bkp{grid-column:1/-1}}
-.bkv{display:block;width:100%;max-width:300px;min-height:44px;margin-top:12px;padding:10px 12px;background:transparent;color:var(--ink);border:2px solid var(--gold);border-radius:3px;font:700 16px var(--sans);cursor:pointer}.bkv:hover{background:var(--gold);color:#0f1f3d}.bkv:focus-visible,#look button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.bkv.bkq{background:var(--gold);color:#0f1f3d}.bkit>.bkc>img{cursor:pointer}#bkf{scroll-margin-top:190px}
-#look{width:min(960px,100vw);max-width:none;height:100dvh;max-height:none;margin:auto;padding:0;border:0;background:#0f1f3d;color:#fff}#look::backdrop{background:rgb(0 0 0/.75)}
-#look .lh{position:sticky;top:0;z-index:1;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 16px;background:#13284d;border-bottom:3px solid var(--gold)}#look .lh h3{margin:0;color:#fff;font-size:20px}
-#look .lh button{flex:none;min-height:44px;padding:8px 16px;background:transparent;color:#fff;border:1px solid #8b9ac0;border-radius:3px;font:700 16px var(--sans);cursor:pointer}#look .lh button:focus-visible,#look .bkb:focus-visible{outline-color:#fff}
-#lkp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:16px}#lkp img{display:block;width:100%;height:auto;background:#fff}@media(max-width:640px){#lkp{grid-template-columns:minmax(0,1fr)}}
-#look .lf{padding:0 16px 28px;text-align:center}#look .lf p{color:#dfe5f1;text-align:center;margin:4px 0 14px}#look .lf .bkb{border:0;cursor:pointer;font-family:var(--sans)}
-.psh{margin-top:12px;padding-top:28px;border-top:1px solid var(--line);scroll-margin-top:190px}.psh>h3{font-size:34px}.psh p{margin:8px 0 0;color:var(--mut)}
-.bkn{font-size:14px;color:var(--mut);margin:14px 0 0}
-@media(max-width:1000px){.bkg{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){.bkg{grid-template-columns:minmax(0,1fr)}}
-</style>
-  <div class="wrap">
-    <h2 data-t="k_h"></h2><p class="lead" data-t="k_lead"></p>
-    <div class="bkg">
-      <div class="bkls"><article class="bkit" data-b="society"><div class="bkc"><img width="537" height="757" alt="" loading="lazy">
-          <div class="bkth"><img alt="" loading="lazy"><img alt="" loading="lazy"><img alt="" loading="lazy"></div><button type="button" class="bkv" data-t="k_pv"></button><button type="button" class="bkv bkq" data-t="k_pr"></button></div>
-          <div class="bki"><h3></h3><p class="mt" data-t="k_meta"></p><p data-t="k_d"></p>
-          <ul><li data-t="k_1"></li><li data-t="k_2"></li><li data-t="k_3"></li><li data-t="k_4"></li><li data-t="k_5"></li></ul></div></article>
-        <article class="bkit" data-b="committee"><div class="bkc"><img width="537" height="757" alt="" loading="lazy">
-          <div class="bkth"><img alt="" loading="lazy"><img alt="" loading="lazy"><img alt="" loading="lazy"></div><button type="button" class="bkv" data-t="k_pv"></button><button type="button" class="bkv bkq" data-t="k_pr"></button></div>
-          <div class="bki"><h3></h3><p class="mt" data-t="m_meta"></p><p data-t="m_d"></p>
-          <ul><li data-t="m_1"></li><li data-t="m_2"></li><li data-t="m_3"></li><li data-t="m_4"></li><li data-t="m_5"></li></ul></div></article>
-        <article class="bkit" data-b="agreement"><div class="bkc"><img width="537" height="757" alt="" loading="lazy">
-          <div class="bkth"><img alt="" loading="lazy"><img alt="" loading="lazy"><img alt="" loading="lazy"></div><button type="button" class="bkv" data-t="k_pv"></button><button type="button" class="bkv bkq" data-t="k_pr"></button></div>
-          <div class="bki"><h3></h3><p class="mt" data-t="a_meta"></p><p data-t="a_d"></p>
-          <ul><li data-t="a_1"></li><li data-t="a_2"></li><li data-t="a_3"></li><li data-t="a_4"></li><li data-t="a_5"></li></ul></div></article>
-        <article class="bkit" data-b="conveyance"><div class="bkc"><img width="537" height="757" alt="" loading="lazy">
-          <div class="bkth"><img alt="" loading="lazy"><img alt="" loading="lazy"><img alt="" loading="lazy"></div><button type="button" class="bkv" data-t="k_pv"></button><button type="button" class="bkv bkq" data-t="k_pr"></button></div>
-          <div class="bki"><h3></h3><p class="mt" data-t="d_meta"></p><p data-t="d_d"></p>
-          <ul><li data-t="d_1"></li><li data-t="d_2"></li><li data-t="d_3"></li><li data-t="d_4"></li><li data-t="d_5"></li></ul></div></article>
-        <div class="psh" id="posh"><h3 data-t="psp_h"></h3><p data-t="psp_lead"></p></div>
-        <article class="bkit pk" data-b="poshpocket"><div class="bkc"><img width="537" height="757" alt="" loading="lazy">
-          <div class="bkth"><img alt="" loading="lazy"><img alt="" loading="lazy"><img alt="" loading="lazy"></div><button type="button" class="bkv" data-t="k_pv"></button><button type="button" class="bkv bkq" data-t="k_pr"></button></div>
-          <div class="bki"><h3></h3><p class="mt" data-t="psp_meta"></p><p data-t="psp_d"></p><ul><li data-t="psp_1"></li><li data-t="psp_2"></li><li data-t="psp_3"></li><li data-t="psp_4"></li><li data-t="psp_5"></li></ul></div></article>
-        <article class="bkit pk" data-b="poshbook"><div class="bkc"><img width="537" height="757" alt="" loading="lazy">
-          <div class="bkth"><img alt="" loading="lazy"><img alt="" loading="lazy"><img alt="" loading="lazy"></div><button type="button" class="bkv" data-t="k_pv"></button><button type="button" class="bkv bkq" data-t="k_pr"></button></div>
-          <div class="bki"><h3></h3><p class="mt" data-t="psh_meta"></p><p data-t="psh_d"></p><ul><li data-t="psh_1"></li><li data-t="psh_2"></li><li data-t="psh_3"></li><li data-t="psh_4"></li><li data-t="psh_5"></li></ul>
-          </div></article>
-        <p class="bkn" data-t="k_note"></p></div>
-      <div class="bkp"><h3 data-t="k_rh"></h3><p data-t="k_rp"></p>
-        <form id="bkf" novalidate>
-          <div class="w"><label for="bk0" data-t="k_bk"></label><select id="bk0"><option value="society"></option><option value="committee"></option><option value="agreement"></option><option value="conveyance"></option><option value="poshpocket"></option><option value="poshbook"></option></select></div>
-          <div class="w"><label for="bk8" data-t="k_ln"></label><select id="bk8"><option value="mr">मराठी</option><option value="hi">हिन्दी</option><option value="en">English</option></select></div>
-          <div><label for="bk1" data-t="l_nm"></label><input id="bk1" autocomplete="name"></div>
-          <div><label for="bk2" data-t="k_mob"></label><input id="bk2" type="tel" inputmode="tel" autocomplete="tel"></div>
-          <div class="w"><label for="bk3" id="bl3" data-t="k_soc"></label><input id="bk3"></div>
-          <div id="bw4"><label for="bk4" data-t="k_post"></label><select id="bk4"></select></div>
-          <div id="bw9" hidden><label for="bk9" data-t="psh_de"></label><input id="bk9" autocomplete="organization-title"></div>
-          <div><label for="bk5" id="bl5" data-t="k_reg"></label><input id="bk5"></div>
-          <label class="w bkc1" id="bw6"><input type="checkbox" id="bk6"> <span data-t="k_cf"></span></label>
-          <div class="w"><a class="send" id="bkreq" href="#books" target="_blank" rel="noopener" data-t="k_req"></a><p class="bke" id="bke1" role="alert"></p></div>
-        </form>
-        <form id="bkg" novalidate><div class="w"><h3 data-t="k_ch"></h3><label for="bk7" data-t="k_cl"></label><input id="bk7" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
-          <div class="w"><button class="bkb" type="submit" id="bkdl" data-t="k_dl"></button><p class="bke" id="bke2" role="alert"></p></div></form>
-        <p class="n" data-t="k_priv"></p></div>
-    </div>
-  </div>
-</section>
-
-<dialog id="look" aria-labelledby="lkt"><div class="lh"><h3 id="lkt"></h3><button type="button" id="lkx" data-t="k_px"></button></div><div id="lkp"></div>
-<div class="lf"><p id="lkn" data-t="k_pn"></p><button type="button" class="bkb" id="lkr" data-t="k_pr"></button></div></dialog>
-
-<section id="courts">
-  <div class="wrap">
-    <h2 data-t="ct_h"></h2>
-    <p class="lead" data-t="ct_lead"></p>
-    <div class="ct" id="ct"></div>
-    <p class="ctn" data-t="ct_note"></p>
-  </div>
-</section>
-
-<style>
-.fq{margin-top:24px;border-top:1px solid var(--line)}
-.fq details{border-bottom:1px solid var(--line)}
-.fq summary{cursor:pointer;font-weight:700;padding:16px 0;min-height:48px;list-style:none;display:flex;justify-content:space-between;gap:12px}
-.fq summary::-webkit-details-marker{display:none}
-.fq summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}
-.fq details[open] summary::after{content:"–"}
-.fq p{margin:0 0 16px;color:var(--ink)}
-.ck{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px;margin-top:24px}
-.ck div{border:1px solid var(--line);border-top:3px solid var(--gold);padding:20px;background:var(--bg)}
-.ck h4{font:700 21px/1.25 var(--serif);margin:0 0 10px}
-.ck ul{margin:0;padding-left:20px}.ck li{margin-bottom:6px;text-align:justify}
-.ck small{display:block;margin-top:10px;color:var(--mut);font-size:13.5px}
-</style>
-<section id="faq" style="background:var(--soft)">
-  <div class="wrap">
-    <h2 data-t="fq_h"></h2>
-    <div class="fq" id="fq"></div>
-    <h3 style="margin-top:44px" data-t="ck_h"></h3>
-    <p class="lead" data-t="ck_lead"></p>
-    <div class="ck" id="ck"></div>
-  </div>
-</section>
-
-<style>
-#feedback .fbw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:24px;max-width:860px;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--gold);padding:24px}
-#feedback .w{grid-column:1/-1}
-#feedback label.f{display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:var(--ink)}
-#feedback input[type=text],#feedback textarea{width:100%;font:16px var(--sans);padding:11px 12px;min-height:46px;border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--ink)}
-#feedback textarea{min-height:110px;resize:vertical}
-#feedback input:focus-visible,#feedback textarea:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
-.stars{display:flex;gap:6px}
-.stars input{position:absolute;opacity:0;width:1px;height:1px}
-.stars label{font-size:34px;line-height:1;color:var(--line);cursor:pointer;padding:4px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center}
+.fbg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px 72px;align-items:start}
+.stars{display:flex;gap:4px}
+.stars input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0}
+.stars label{font-size:34px;line-height:1;color:var(--fld);cursor:pointer;margin:0;width:44px;height:44px;display:grid;place-items:center}
 .stars label.on{color:var(--gold)}
-.stars input:focus-visible+label{outline:3px solid var(--gold);border-radius:4px}
-#fbmsg{font-size:15px;margin:8px 0 0;min-height:1em;color:#b3261e}
-.fbnote{font-size:14px;color:var(--mut);margin:10px 0 0}
-.af{margin:22px 0 4px;padding:16px;border:1px solid var(--line);border-radius:12px;max-width:780px}
-.afq{font-weight:700;margin:0 0 10px}
-.afr{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
-.afb{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:transparent;color:inherit;font:inherit;cursor:pointer}
-.afb[aria-pressed="true"]{border-color:var(--gold);background:var(--gold);color:#fff;font-weight:700}
-.afc{width:100%;box-sizing:border-box;font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;margin-bottom:12px;background:transparent;color:inherit}
-.afs{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;background:#25D366;color:#fff;font-weight:700;text-decoration:none}
-.afm{margin:8px 0 0;font-size:14px;min-height:1em}
-@media(max-width:560px){#feedback .fbw{grid-template-columns:minmax(0,1fr);padding:18px}}
+.stars input:focus-visible+label{outline:3px solid var(--gold)}
+#fbmsg{margin:8px 0 0;min-height:1em;color:light-dark(#b3261e,#ffb4a8)}
+.fbnote{font-size:15px;color:var(--mut);margin:8px 0 0}
+@media(max-width:900px){.fbg{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="feedback">
-  <div class="wrap">
-    <h2 data-t="fb_h"></h2>
-    <p class="lead" data-t="fb_lead"></p>
+  <div class="wrap fbg">
+    <div><h2 data-t="fb_h"></h2><p class="lead" data-t="fb_lead"></p></div>
     <form class="fbw" id="fbf" novalidate>
       <div class="w"><label class="f" id="fbrl" data-t="fb_rate"></label>
         <div class="stars" role="radiogroup" aria-labelledby="fbrl" id="stars"></div></div>
@@ -484,40 +486,37 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
 </section>
 
 <style>
-#contact{background:var(--navy);color:#fff}
-#contact h2{color:#fff}
-.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
-.cg div{border-top:2px solid var(--gold);padding-top:16px}
-.cg small{display:block;color:var(--gold);font-weight:700;font-size:14px;margin-bottom:6px}
-.cg p{margin:0;color:#e6ebf4}
-.cg a{color:#fff;text-decoration-color:var(--gold);text-underline-offset:4px;overflow-wrap:anywhere}
-@media(max-width:900px){.cg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-@media(max-width:560px){.cg{grid-template-columns:minmax(0,1fr)}}
+#contact{background:var(--deep);color:#fff;padding-bottom:56px}
+.cg{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:36px 56px;margin-top:36px}
+.cg small{display:block;color:#b4bfd4;font-size:15px;margin-bottom:4px}
+.cg p{margin:0;font-size:18px;text-align:left}
+.cg a{text-decoration-color:var(--gold);text-underline-offset:5px;overflow-wrap:anywhere}
+.cg .ad p:first-of-type{font-size:21px;font-weight:600;line-height:1.5;max-width:460px}
+.cg>div>div+div{margin-top:24px}
+@media(max-width:900px){.cg{grid-template-columns:repeat(2,minmax(0,1fr))}.cg .ad{grid-column:1/-1}}
+@media(max-width:480px){.cg{grid-template-columns:minmax(0,1fr);gap:24px}.cg .ad p:first-of-type{font-size:19px}}
+footer{background:var(--deep);color:#b4bfd4;font-size:15px;padding:0 0 40px}
+.ff{border-top:1px solid #2b3f68;padding-top:32px;display:grid;grid-template-columns:84px minmax(0,1fr);gap:28px}
+footer p{margin:0 0 12px}
+footer b{color:#fff}
+@media(max-width:560px){.ff{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="contact">
   <div class="wrap">
     <h2 data-t="c_h"></h2>
     <div class="cg">
-      <div><small data-t="c_addr"></small><p data-t="c_addrv"></p><p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&query=Satyam+Shivam+Shopping+Complex+Nallasopara+West" data-t="c_map"></a></p></div>
-      <div><small data-t="f_hrs"></small><p data-t="hours_v"></p></div>
-      <div><small data-t="c_mob"></small><p><a href="tel:+919967823430">+91 99678 23430</a></p></div>
-      <div><small>WhatsApp</small><p><a href="https://wa.me/919967823430" target="_blank" rel="noopener">+91 99678 23430</a></p></div>
-      <div><small data-t="c_mail"></small><p><a href="mailto:Lawmind@myyahoo.com">Lawmind@myyahoo.com</a></p></div>
+      <div class="ad"><small data-t="c_addr"></small><p data-t="c_addrv"></p><p style="margin-top:14px"><a href="https://www.google.com/maps/search/?api=1&query=Satyam+Shivam+Shopping+Complex+Nallasopara+West" target="_blank" rel="noopener" data-t="c_map"></a></p></div>
+      <div><div><small data-t="f_hrs"></small><p data-t="hours_v"></p></div><div><small data-t="c_mail"></small><p><a href="mailto:Lawmind@myyahoo.com">Lawmind@myyahoo.com</a></p></div></div>
+      <div><div><small data-t="c_mob"></small><p><a href="tel:+919967823430">+91 99678 23430</a></p></div><div><small>WhatsApp</small><p><a href="https://wa.me/919967823430" target="_blank" rel="noopener">+91 99678 23430</a></p></div></div>
     </div>
   </div>
 </section>
-
-<style>
-footer{background:#0a1630;color:#aab4c8;font-size:14px;padding:28px 0;border-top:1px solid #24345a}
-footer p{margin:0 0 10px;max-width:920px}
-footer b{color:#fff}
-</style>
 <footer>
-  <div class="wrap">
+  <div class="wrap"><div class="ff"><img src="crest.svg" alt="LawMind" width="84" height="84" loading="lazy"><div>
     <p><b data-t="f_db"></b> <span data-t="f_d"></span></p>
     <p><b data-t="f_pb"></b> <span data-t="f_p"></span></p>
     <p>© 2026 LawMind Legal Services, Nallasopara West.</p>
-  </div>
+  </div></div></div>
 </footer>
 
 <style>
@@ -540,11 +539,11 @@ footer b{color:#fff}
 const T={
 en:{g_t:"Disclaimer",g_p1:"As per the rules of the Bar Council of India, advocates are not permitted to solicit work or advertise in any manner.",g_p2:"By clicking \"I Agree\", you confirm that you are seeking information about LawMind Legal Services of your own accord, and that there has been no advertisement, solicitation, invitation or inducement of any sort from the advocate or anyone on his behalf.",g_p3:"The information on this website, including the articles, is for general information only and is not legal advice. Viewing this website or sending a message does not create an advocate–client relationship.",g_ok:"I Agree",g_exit:"Exit",
 n_adv:"Advocate",n_prac:"Practice",n_blog:"Blog",n_sc:"SC judgments",sc_h:"Supreme Court judgments – quashing of FIR",sc_lead:"Short notes on recent Supreme Court judgments on quashing of FIRs and criminal proceedings (Section 528 BNSS, earlier Section 482 CrPC, and Article 226). General information only; read the full judgment before relying on it.",sc_read:"Read the case note",sc_case:"Case",sc_bench:"Bench",sc_src:"Source",sc_dr:"Reported",sc_dd:"Decided",sc_none:"Judgment notes could not be loaded. Please refresh the page.",n_upd:"Updates",n_con:"Contact",n_appt:"Appointment",
-h_name:"Adv. Vijaykant Upadhyay, B.Sc., LL.B., MBA",h_sub:"Practising before the courts at Vasai and Palghar, forums in Mumbai, and the Bombay High Court. Office meetings and online consultations by appointment.",hours:"Office hours: 7:00 PM – 11:00 PM",hours_v:"7:00 PM – 11:00 PM",h_cta1:"Request an appointment",h_cta2:"Areas of practice",
+h_name:"Adv. Vijaykant Upadhyay, B.Sc., LL.B., MBA",h_sub:"Practising before the courts at Vasai and Palghar, forums in Mumbai, and the Bombay High Court. Office meetings and online consultations by appointment.",hours_v:"Monday to Saturday, 6:00 PM – 10:00 PM",h_cta1:"Request an appointment",h_cta2:"Areas of practice",
 a_h:"The advocate",a_intro:"<p><b>Adv. Vijaykant Upadhyay</b> practises as an advocate under the name <b>LawMind Legal Services</b>, with his office at Nallasopara West, District Palghar. He holds an LL.B. (First Class), an MBA in Marketing and Finance, and a B.Sc. in Physics.</p><p>His practice covers civil suits under the Specific Relief Act, co-operative housing society matters including deemed conveyance, family court and matrimonial matters, cheque bounce cases under the Negotiable Instruments Act, and bank recovery matters before the Debts Recovery Tribunal.</p><p>He appears before the courts at Vasai and Palghar, co-operative and RERA authorities, the Debts Recovery Tribunals in Mumbai, and the Bombay High Court. Office meetings are held in the evenings, and online consultations are available by appointment.</p>",a_enr:"Details",f_name:"Name",f_namev:"Adv. Vijaykant Upadhyay",f_no:"Enrolment no.",f_bc:"State Bar Council",f_bcv:"Bar Council of Maharashtra &amp; Goa",f_off:"Office",f_offv:"LawMind Legal Services, Nallasopara West",f_hrs:"Office hours",a_qual:"Qualifications",q_fc:"First Class",q1:"University of Mumbai",q2:"Nagpur University",q3:"University of Mumbai",
 p_h:"Areas of practice",p_courts:"Courts &amp; forums",
 ap_h:"Request an appointment",ap_lead:"Fill in the details and tap the button. Your request opens in WhatsApp, addressed to the office, for you to send.",l_nm:"Full name",l_ph:"Mobile number",l_mt:"Nature of matter",l_dt:"Preferred date",l_md:"Consultation mode",m1:"Office visit",m2:"Online – video",m3:"Online – phone",l_br:"Brief description (optional)",br_ph:"Court, case number if any, and a short note on the issue",send:"Send request on WhatsApp",hw_h:"How it works",
-steps:[["Send your request","Your details reach the office on WhatsApp at +91 99678 23430."],["Confirmation","The office replies with an available slot and the consultation terms."],["Share papers","For online consultations, send your case papers (PDF) at least 48 hours before the slot."],["Consultation","Meet at the office between 7 and 11 PM, or join the video or phone call at the confirmed time."]],
+steps:[["Send your request","Your details reach the office on WhatsApp at +91 99678 23430."],["Confirmation","The office replies with an available slot and the consultation terms."],["Share papers","For online consultations, send your case papers (PDF) at least 48 hours before the slot."],["Consultation","Meet at the office between 6 and 10 PM, or join the video or phone call at the confirmed time."]],
 ap_note:"Please do not send confidential documents until your appointment is confirmed. Sending a request does not create an advocate–client relationship.",e_pre:"Please enter ",e_nm:"your name",e_ph:"a 10-digit mobile number",e_and:" and ",
 n_faq:"FAQ",fq_h:"Frequently asked questions",ck_h:"Document checklists",ck_lead:"Documents commonly needed in some frequent matters. Requirements can differ from case to case.",ck_note:"General list only; the court or authority may ask for more.",b_all:"All",b_copy:"Copy link",b_copied:"Link copied",fb_h:"Client feedback",fb_lead:"Clients can share how their experience was. Feedback is sent privately to the office on WhatsApp.",fb_rate:"Your rating",fb_name:"Name (optional)",fb_matter:"Type of matter (optional)",fb_comment:"Your feedback",fb_send:"Send feedback on WhatsApp",fb_note:"Feedback is private: it goes only to the office and is never published on this website.",fb_err:"Please choose a rating from 1 to 5.",fb_stars:"star",af_q:"Was this article useful?",af_yes:"👍 Useful",af_no:"👎 Not useful",af_ph:"Your feedback or suggestion on this article (optional)",af_send:"Send feedback on WhatsApp",af_note:"Your feedback goes privately to the office on WhatsApp and is not published.",af_err:"Please tap Useful or Not useful first.",af_ty:"Thank you!",n_ct:"Court tools",ct_h:"Court tools",ct_lead:"Quick links to official court websites for calendars, cause lists and case status. These open the government websites directly.",ct_note:"These are official government websites; this office is not connected with them and their contents may change.",b_min:"min read",b_h:"Blog – know the law",b_lead:"Short legal-awareness notes, added regularly. They give general information only and are not legal advice for any particular case.",b_read:"Read the article",b_law:"Law",b_more:"Show older articles",b_none:"Articles could not be loaded. Please refresh the page.",
 u_h:"Law updates",u_lead:"Changes in the law that affect matters handled at this office.",
@@ -552,11 +551,11 @@ c_h:"Office &amp; contact",c_addr:"Office address",c_addrv:"Shop No. 229, Satyam
 f_db:"Disclaimer:",f_d:"As per the rules of the Bar Council of India, advocates are not permitted to solicit work or advertise. The information on this website is true and genuine, is for general information only, and does not constitute legal advice or create an advocate–client relationship.",f_pb:"Privacy:",f_p:"This website does not store the details you type in the appointment form. They go only into the WhatsApp message you choose to send, and are used only to respond to your request."},
 mr:{g_t:"अस्वीकरण",g_p1:"भारतीय विधिज्ञ परिषदेच्या (बार कौन्सिल ऑफ इंडिया) नियमांनुसार वकिलांना कोणत्याही प्रकारे काम मागण्याची किंवा जाहिरात करण्याची परवानगी नाही.",g_p2:"\"मी सहमत आहे\" वर क्लिक करून, तुम्ही खात्री देता की लॉमाइंड लीगल सर्व्हिसेसबद्दलची माहिती तुम्ही स्वतःहून घेत आहात, आणि वकिलांकडून किंवा त्यांच्या वतीने कोणाकडूनही कोणतीही जाहिरात, विनंती, आमंत्रण किंवा प्रलोभन दिलेले नाही.",g_p3:"या संकेतस्थळावरील माहिती, लेखांसह, केवळ सर्वसाधारण माहितीसाठी आहे; तो कायदेशीर सल्ला नाही. हे संकेतस्थळ पाहिल्याने किंवा संदेश पाठवल्याने वकील–पक्षकार संबंध निर्माण होत नाही.",g_ok:"मी सहमत आहे",g_exit:"बाहेर पडा",
 n_adv:"वकील",n_prac:"कार्यक्षेत्र",n_blog:"ब्लॉग",n_sc:"सर्वोच्च न्यायालय निकाल",sc_h:"सर्वोच्च न्यायालयाचे निकाल – FIR रद्द करणे",sc_lead:"FIR आणि फौजदारी कार्यवाही रद्द करण्याबाबत (कलम 528 BNSS, पूर्वीचे कलम 482 CrPC, आणि अनुच्छेद 226) सर्वोच्च न्यायालयाच्या अलीकडील निकालांवरील संक्षिप्त नोंदी. केवळ सर्वसाधारण माहिती; त्यावर अवलंबून राहण्यापूर्वी संपूर्ण निकाल वाचा.",sc_read:"निकालाची नोंद वाचा",sc_case:"प्रकरण",sc_bench:"खंडपीठ",sc_src:"स्रोत",sc_dr:"वृत्त प्रसिद्ध",sc_dd:"निकाल दिनांक",sc_none:"निकालांच्या नोंदी लोड होऊ शकल्या नाहीत. कृपया पान रिफ्रेश करा.",n_upd:"अद्ययावत माहिती",n_con:"संपर्क",n_appt:"भेटीची वेळ",
-h_name:"ॲड. विजयकांत उपाध्याय, B.Sc., LL.B., MBA",h_sub:"वसई व पालघर येथील न्यायालये, मुंबईतील न्यायाधिकरणे आणि मुंबई उच्च न्यायालयात वकिली. कार्यालयीन भेट व ऑनलाइन सल्ला पूर्वनियोजित वेळेनुसार.",hours:"कार्यालयीन वेळ: सायं. 7:00 ते रात्री 11:00",hours_v:"सायं. 7:00 ते रात्री 11:00",h_cta1:"भेटीची वेळ मागा",h_cta2:"कार्यक्षेत्र",
+h_name:"ॲड. विजयकांत उपाध्याय, B.Sc., LL.B., MBA",h_sub:"वसई व पालघर येथील न्यायालये, मुंबईतील न्यायाधिकरणे आणि मुंबई उच्च न्यायालयात वकिली. कार्यालयीन भेट व ऑनलाइन सल्ला पूर्वनियोजित वेळेनुसार.",hours_v:"सोमवार ते शनिवार, सायं. 6:00 ते रात्री 10:00",h_cta1:"भेटीची वेळ मागा",h_cta2:"कार्यक्षेत्र",
 a_h:"वकिलांविषयी",a_intro:"<p><b>ॲड. विजयकांत उपाध्याय</b> हे <b>लॉमाइंड लीगल सर्व्हिसेस</b> या नावाने वकिली करतात. त्यांचे कार्यालय नालासोपारा (पश्चिम), जिल्हा पालघर येथे आहे. त्यांनी एलएल.बी. (प्रथम श्रेणी), मार्केटिंग व फायनान्स विषयात एमबीए आणि भौतिकशास्त्रात बी.एस्सी. पदवी प्राप्त केली आहे.</p><p>त्यांच्या कार्यक्षेत्रात विशिष्ट दिलासा कायद्यांतर्गत दिवाणी दावे, मानीव अभिहस्तांतरणासह सहकारी गृहनिर्माण संस्थांची प्रकरणे, कुटुंब न्यायालय व वैवाहिक प्रकरणे, परक्राम्य संलेख अधिनियमांतर्गत चेक बाऊन्स प्रकरणे आणि कर्ज वसुली न्यायाधिकरणासमोरील बँक वसुली प्रकरणे यांचा समावेश आहे.</p><p>ते वसई व पालघर येथील न्यायालये, सहकार व रेरा प्राधिकरणे, मुंबईतील कर्ज वसुली न्यायाधिकरणे आणि मुंबई उच्च न्यायालयासमोर काम पाहतात. कार्यालयीन भेटी सायंकाळी होतात आणि ऑनलाइन सल्ला पूर्वनियोजित वेळेनुसार उपलब्ध आहे.</p>",a_enr:"तपशील",f_name:"नाव",f_namev:"ॲड. विजयकांत उपाध्याय",f_no:"नोंदणी क्रमांक",f_bc:"राज्य विधिज्ञ परिषद",f_bcv:"महाराष्ट्र व गोवा विधिज्ञ परिषद",f_off:"कार्यालय",f_offv:"लॉमाइंड लीगल सर्व्हिसेस, नालासोपारा पश्चिम",f_hrs:"कार्यालयीन वेळ",a_qual:"शैक्षणिक पात्रता",q_fc:"प्रथम श्रेणी",q1:"मुंबई विद्यापीठ",q2:"नागपूर विद्यापीठ",q3:"मुंबई विद्यापीठ",
 p_h:"कार्यक्षेत्र",p_courts:"न्यायालये व न्यायाधिकरणे",
 ap_h:"भेटीची वेळ मागा",ap_lead:"माहिती भरा आणि बटण दाबा. तुमची विनंती कार्यालयाच्या WhatsApp वर पाठवण्यासाठी तयार होऊन उघडेल.",l_nm:"पूर्ण नाव",l_ph:"मोबाइल क्रमांक",l_mt:"प्रकरणाचा प्रकार",l_dt:"सोयीची तारीख",l_md:"सल्ल्याची पद्धत",m1:"कार्यालयात भेट",m2:"ऑनलाइन – व्हिडिओ",m3:"ऑनलाइन – फोन",l_br:"थोडक्यात माहिती (ऐच्छिक)",br_ph:"न्यायालय, प्रकरण क्रमांक असल्यास, आणि समस्येबद्दल थोडक्यात",send:"WhatsApp वर विनंती पाठवा",hw_h:"प्रक्रिया",
-steps:[["विनंती पाठवा","तुमची माहिती +91 99678 23430 या WhatsApp क्रमांकावर कार्यालयाला मिळते."],["निश्चिती","कार्यालय उपलब्ध वेळ आणि सल्ल्याच्या अटी कळवते."],["कागदपत्रे पाठवा","ऑनलाइन सल्ल्यासाठी, ठरलेल्या वेळेच्या किमान 48 तास आधी प्रकरणाची कागदपत्रे (PDF) पाठवा."],["सल्ला","सायं. 7 ते रात्री 11 दरम्यान कार्यालयात भेटा, किंवा ठरलेल्या वेळी व्हिडिओ/फोन कॉलवर जोडा."]],
+steps:[["विनंती पाठवा","तुमची माहिती +91 99678 23430 या WhatsApp क्रमांकावर कार्यालयाला मिळते."],["निश्चिती","कार्यालय उपलब्ध वेळ आणि सल्ल्याच्या अटी कळवते."],["कागदपत्रे पाठवा","ऑनलाइन सल्ल्यासाठी, ठरलेल्या वेळेच्या किमान 48 तास आधी प्रकरणाची कागदपत्रे (PDF) पाठवा."],["सल्ला","सायं. 6 ते रात्री 10 दरम्यान कार्यालयात भेटा, किंवा ठरलेल्या वेळी व्हिडिओ/फोन कॉलवर जोडा."]],
 ap_note:"भेट निश्चित होईपर्यंत गोपनीय कागदपत्रे पाठवू नका. विनंती पाठवल्याने वकील–पक्षकार संबंध निर्माण होत नाही.",e_pre:"कृपया ",e_nm:"तुमचे नाव",e_ph:"10 अंकी मोबाइल क्रमांक",e_and:" आणि ",e_post:" भरा.",
 n_faq:"प्रश्नोत्तरे",fq_h:"नेहमी विचारले जाणारे प्रश्न",ck_h:"कागदपत्रांची यादी",ck_lead:"काही नेहमीच्या प्रकरणांत सामान्यतः लागणारी कागदपत्रे. प्रत्येक प्रकरणानुसार आवश्यकता वेगळी असू शकते.",ck_note:"ही केवळ सर्वसाधारण यादी आहे; न्यायालय किंवा प्राधिकारी अधिक कागदपत्रे मागू शकतात.",b_all:"सर्व",b_copy:"लिंक कॉपी करा",b_copied:"लिंक कॉपी झाली",fb_h:"पक्षकारांचा अभिप्राय",fb_lead:"पक्षकार आपला अनुभव कळवू शकतात. अभिप्राय WhatsApp वर फक्त कार्यालयाला खासगीरित्या पाठवला जातो.",fb_rate:"तुमचे मूल्यांकन",fb_name:"नाव (ऐच्छिक)",fb_matter:"प्रकरणाचा प्रकार (ऐच्छिक)",fb_comment:"तुमचा अभिप्राय",fb_send:"WhatsApp वर अभिप्राय पाठवा",fb_note:"अभिप्राय खासगी आहे: तो फक्त कार्यालयाला जातो आणि या संकेतस्थळावर कधीही प्रसिद्ध केला जात नाही.",fb_err:"कृपया 1 ते 5 पैकी मूल्यांकन निवडा.",fb_stars:"तारे",af_q:"हा लेख उपयुक्त वाटला का?",af_yes:"👍 उपयुक्त",af_no:"👎 उपयुक्त नाही",af_ph:"या लेखाबद्दल तुमचा अभिप्राय किंवा सूचना (ऐच्छिक)",af_send:"WhatsApp वर अभिप्राय पाठवा",af_note:"तुमचा अभिप्राय WhatsApp वर फक्त कार्यालयाला खासगीरित्या जातो आणि प्रसिद्ध केला जात नाही.",af_err:"कृपया आधी उपयुक्त किंवा उपयुक्त नाही यापैकी एक निवडा.",af_ty:"धन्यवाद!",n_ct:"न्यायालयीन साधने",ct_h:"न्यायालयीन साधने",ct_lead:"दिनदर्शिका, दैनंदिन बोर्ड आणि प्रकरणाची सद्यस्थिती यासाठी अधिकृत न्यायालयीन संकेतस्थळांच्या थेट लिंक. या लिंक थेट शासकीय संकेतस्थळे उघडतात.",ct_note:"ही अधिकृत शासकीय संकेतस्थळे आहेत; हे कार्यालय त्यांच्याशी संबंधित नाही आणि त्यांतील माहिती बदलू शकते.",b_min:"मिनिटांचे वाचन",b_h:"ब्लॉग – कायदा जाणून घ्या",b_lead:"नियमितपणे प्रसिद्ध होणाऱ्या कायदेविषयक जागृतीपर छोट्या नोंदी. या केवळ सर्वसाधारण माहितीसाठी आहेत; कोणत्याही विशिष्ट प्रकरणासाठी कायदेशीर सल्ला नाहीत.",b_read:"संपूर्ण लेख वाचा",b_law:"कायदा",b_more:"जुने लेख पाहा",b_none:"लेख लोड होऊ शकले नाहीत. कृपया पान रिफ्रेश करा.",
 u_h:"कायद्यातील बदल",u_lead:"या कार्यालयात हाताळल्या जाणाऱ्या प्रकरणांवर परिणाम करणारे कायद्यातील बदल.",
@@ -564,11 +563,11 @@ c_h:"कार्यालय व संपर्क",c_addr:"कार्या
 f_db:"अस्वीकरण:",f_d:"भारतीय विधिज्ञ परिषदेच्या नियमांनुसार वकिलांना काम मागण्याची किंवा जाहिरात करण्याची परवानगी नाही. या संकेतस्थळावरील माहिती खरी व अचूक असून केवळ सर्वसाधारण माहितीसाठी आहे; ती कायदेशीर सल्ला नाही आणि त्यातून वकील–पक्षकार संबंध निर्माण होत नाही.",f_pb:"गोपनीयता:",f_p:"भेटीच्या अर्जात तुम्ही भरलेली माहिती हे संकेतस्थळ साठवत नाही. ती फक्त तुम्ही पाठवायचे ठरवलेल्या WhatsApp संदेशात जाते आणि केवळ तुमच्या विनंतीला उत्तर देण्यासाठी वापरली जाते."},
 hi:{g_t:"अस्वीकरण",g_p1:"बार काउंसिल ऑफ इंडिया के नियमों के अनुसार अधिवक्ताओं को किसी भी प्रकार से काम माँगने या विज्ञापन करने की अनुमति नहीं है।",g_p2:"\"मैं सहमत हूँ\" पर क्लिक करके आप पुष्टि करते हैं कि आप लॉमाइंड लीगल सर्विसेज़ के बारे में जानकारी स्वयं अपनी इच्छा से ले रहे हैं, और अधिवक्ता या उनकी ओर से किसी के द्वारा कोई विज्ञापन, आग्रह, निमंत्रण या प्रलोभन नहीं दिया गया है।",g_p3:"इस वेबसाइट की जानकारी, लेखों सहित, केवल सामान्य जानकारी के लिए है; यह क़ानूनी सलाह नहीं है। वेबसाइट देखने या संदेश भेजने से अधिवक्ता–मुवक्किल संबंध नहीं बनता।",g_ok:"मैं सहमत हूँ",g_exit:"बाहर निकलें",
 n_adv:"अधिवक्ता",n_prac:"कार्यक्षेत्र",n_blog:"ब्लॉग",n_sc:"सुप्रीम कोर्ट निर्णय",sc_h:"सुप्रीम कोर्ट के निर्णय – FIR रद्द करना",sc_lead:"FIR और आपराधिक कार्यवाही रद्द करने पर (धारा 528 BNSS, पहले धारा 482 CrPC, और अनुच्छेद 226) सुप्रीम कोर्ट के हाल के निर्णयों पर संक्षिप्त नोट। केवल सामान्य जानकारी; इस पर भरोसा करने से पहले पूरा निर्णय पढ़ें।",sc_read:"निर्णय का नोट पढ़ें",sc_case:"मामला",sc_bench:"पीठ",sc_src:"स्रोत",sc_dr:"रिपोर्ट",sc_dd:"निर्णय तिथि",sc_none:"निर्णय नोट लोड नहीं हो सके। कृपया पेज रीफ़्रेश करें।",n_upd:"अपडेट",n_con:"संपर्क",n_appt:"अपॉइंटमेंट",
-h_name:"एडवोकेट विजयकांत उपाध्याय, B.Sc., LL.B., MBA",h_sub:"वसई और पालघर के न्यायालयों, मुंबई के अधिकरणों और बॉम्बे उच्च न्यायालय में वकालत। कार्यालय में मुलाक़ात और ऑनलाइन परामर्श पूर्व-निर्धारित समय पर।",hours:"कार्यालय समय: शाम 7:00 से रात 11:00 बजे तक",hours_v:"शाम 7:00 से रात 11:00 बजे तक",h_cta1:"अपॉइंटमेंट का अनुरोध करें",h_cta2:"कार्यक्षेत्र",
+h_name:"एडवोकेट विजयकांत उपाध्याय, B.Sc., LL.B., MBA",h_sub:"वसई और पालघर के न्यायालयों, मुंबई के अधिकरणों और बॉम्बे उच्च न्यायालय में वकालत। कार्यालय में मुलाक़ात और ऑनलाइन परामर्श पूर्व-निर्धारित समय पर।",hours_v:"सोमवार से शनिवार, शाम 6:00 से रात 10:00 बजे तक",h_cta1:"अपॉइंटमेंट का अनुरोध करें",h_cta2:"कार्यक्षेत्र",
 a_h:"अधिवक्ता के बारे में",a_intro:"<p><b>एडवोकेट विजयकांत उपाध्याय</b> <b>लॉमाइंड लीगल सर्विसेज़</b> के नाम से वकालत करते हैं। उनका कार्यालय नालासोपारा (पश्चिम), ज़िला पालघर में है। उन्होंने एलएल.बी. (प्रथम श्रेणी), मार्केटिंग और फ़ाइनेंस में एमबीए तथा भौतिकी में बी.एससी. की उपाधि प्राप्त की है।</p><p>उनके कार्यक्षेत्र में विनिर्दिष्ट अनुतोष अधिनियम के तहत दीवानी वाद, डीम्ड कन्वेयन्स सहित सहकारी आवास संस्थाओं के मामले, पारिवारिक न्यायालय व वैवाहिक मामले, परक्राम्य लिखत अधिनियम के तहत चेक बाउंस मामले और ऋण वसूली अधिकरण के समक्ष बैंक वसूली मामले शामिल हैं।</p><p>वे वसई और पालघर के न्यायालयों, सहकारिता व रेरा प्राधिकरणों, मुंबई के ऋण वसूली अधिकरणों तथा बॉम्बे उच्च न्यायालय के समक्ष पेश होते हैं। कार्यालय में मुलाक़ात शाम को होती है और ऑनलाइन परामर्श पूर्व-निर्धारित समय पर उपलब्ध है।</p>",a_enr:"विवरण",f_name:"नाम",f_namev:"एडवोकेट विजयकांत उपाध्याय",f_no:"पंजीकरण संख्या",f_bc:"राज्य बार काउंसिल",f_bcv:"बार काउंसिल ऑफ महाराष्ट्र एंड गोवा",f_off:"कार्यालय",f_offv:"लॉमाइंड लीगल सर्विसेज़, नालासोपारा पश्चिम",f_hrs:"कार्यालय समय",a_qual:"शैक्षणिक योग्यता",q_fc:"प्रथम श्रेणी",q1:"मुंबई विश्वविद्यालय",q2:"नागपुर विश्वविद्यालय",q3:"मुंबई विश्वविद्यालय",
 p_h:"कार्यक्षेत्र",p_courts:"न्यायालय और अधिकरण",
 ap_h:"अपॉइंटमेंट का अनुरोध करें",ap_lead:"विवरण भरें और बटन दबाएँ। आपका अनुरोध कार्यालय के WhatsApp पर भेजने के लिए तैयार होकर खुलेगा।",l_nm:"पूरा नाम",l_ph:"मोबाइल नंबर",l_mt:"मामले का प्रकार",l_dt:"सुविधाजनक तारीख़",l_md:"परामर्श का तरीक़ा",m1:"कार्यालय में मुलाक़ात",m2:"ऑनलाइन – वीडियो",m3:"ऑनलाइन – फ़ोन",l_br:"संक्षिप्त विवरण (वैकल्पिक)",br_ph:"न्यायालय, केस नंबर यदि हो, और समस्या के बारे में संक्षेप में",send:"WhatsApp पर अनुरोध भेजें",hw_h:"प्रक्रिया",
-steps:[["अनुरोध भेजें","आपका विवरण +91 99678 23430 पर WhatsApp के ज़रिए कार्यालय तक पहुँचता है।"],["पुष्टि","कार्यालय उपलब्ध समय और परामर्श की शर्तें बताता है।"],["दस्तावेज़ भेजें","ऑनलाइन परामर्श के लिए, तय समय से कम से कम 48 घंटे पहले केस के दस्तावेज़ (PDF) भेजें।"],["परामर्श","शाम 7 से रात 11 बजे के बीच कार्यालय में मिलें, या तय समय पर वीडियो/फ़ोन कॉल से जुड़ें।"]],
+steps:[["अनुरोध भेजें","आपका विवरण +91 99678 23430 पर WhatsApp के ज़रिए कार्यालय तक पहुँचता है।"],["पुष्टि","कार्यालय उपलब्ध समय और परामर्श की शर्तें बताता है।"],["दस्तावेज़ भेजें","ऑनलाइन परामर्श के लिए, तय समय से कम से कम 48 घंटे पहले केस के दस्तावेज़ (PDF) भेजें।"],["परामर्श","शाम 6 से रात 10 बजे के बीच कार्यालय में मिलें, या तय समय पर वीडियो/फ़ोन कॉल से जुड़ें।"]],
 ap_note:"अपॉइंटमेंट की पुष्टि होने तक गोपनीय दस्तावेज़ न भेजें। अनुरोध भेजने से अधिवक्ता–मुवक्किल संबंध नहीं बनता।",e_pre:"कृपया ",e_nm:"अपना नाम",e_ph:"10 अंकों का मोबाइल नंबर",e_and:" और ",e_post:" भरें।",
 n_faq:"सवाल-जवाब",fq_h:"अक्सर पूछे जाने वाले प्रश्न",ck_h:"दस्तावेज़ों की सूची",ck_lead:"कुछ आम मामलों में आमतौर पर ज़रूरी दस्तावेज़। हर मामले में आवश्यकता अलग हो सकती है।",ck_note:"यह केवल सामान्य सूची है; न्यायालय या प्राधिकारी और दस्तावेज़ माँग सकते हैं।",b_all:"सभी",b_copy:"लिंक कॉपी करें",b_copied:"लिंक कॉपी हो गया",fb_h:"मुवक्किलों की प्रतिक्रिया",fb_lead:"मुवक्किल अपना अनुभव बता सकते हैं। प्रतिक्रिया WhatsApp पर केवल कार्यालय को निजी रूप से भेजी जाती है।",fb_rate:"आपकी रेटिंग",fb_name:"नाम (वैकल्पिक)",fb_matter:"मामले का प्रकार (वैकल्पिक)",fb_comment:"आपकी प्रतिक्रिया",fb_send:"WhatsApp पर प्रतिक्रिया भेजें",fb_note:"प्रतिक्रिया निजी है: यह केवल कार्यालय तक जाती है और इस वेबसाइट पर कभी प्रकाशित नहीं की जाती।",fb_err:"कृपया 1 से 5 के बीच रेटिंग चुनें।",fb_stars:"स्टार",af_q:"क्या यह लेख उपयोगी लगा?",af_yes:"👍 उपयोगी",af_no:"👎 उपयोगी नहीं",af_ph:"इस लेख पर आपकी प्रतिक्रिया या सुझाव (वैकल्पिक)",af_send:"WhatsApp पर प्रतिक्रिया भेजें",af_note:"आपकी प्रतिक्रिया WhatsApp पर केवल कार्यालय को निजी रूप से जाती है और प्रकाशित नहीं की जाती।",af_err:"कृपया पहले उपयोगी या उपयोगी नहीं में से एक चुनें।",af_ty:"धन्यवाद!",n_ct:"न्यायालय साधन",ct_h:"न्यायालय साधन",ct_lead:"कैलेंडर, दैनिक वाद सूची और मामले की स्थिति के लिए आधिकारिक न्यायालय वेबसाइटों के सीधे लिंक। ये लिंक सीधे सरकारी वेबसाइटें खोलते हैं।",ct_note:"ये आधिकारिक सरकारी वेबसाइटें हैं; यह कार्यालय इनसे जुड़ा नहीं है और इनकी सामग्री बदल सकती है।",b_min:"मिनट का पाठ",b_h:"ब्लॉग – क़ानून जानें",b_lead:"नियमित रूप से जोड़े जाने वाले क़ानूनी जागरूकता के छोटे लेख। ये केवल सामान्य जानकारी के लिए हैं; किसी विशेष मामले के लिए क़ानूनी सलाह नहीं हैं।",b_read:"पूरा लेख पढ़ें",b_law:"क़ानून",b_more:"पुराने लेख देखें",b_none:"लेख लोड नहीं हो सके। कृपया पेज रीफ़्रेश करें।",
 u_h:"क़ानूनी अपडेट",u_lead:"इस कार्यालय में संभाले जाने वाले मामलों को प्रभावित करने वाले क़ानूनी बदलाव।",
@@ -576,9 +575,10 @@ c_h:"कार्यालय और संपर्क",c_addr:"कार्य
 f_db:"अस्वीकरण:",f_d:"बार काउंसिल ऑफ इंडिया के नियमों के अनुसार अधिवक्ताओं को काम माँगने या विज्ञापन करने की अनुमति नहीं है। इस वेबसाइट की जानकारी सत्य और वास्तविक है, केवल सामान्य जानकारी के लिए है, और यह न तो क़ानूनी सलाह है न इससे अधिवक्ता–मुवक्किल संबंध बनता है।",f_pb:"गोपनीयता:",f_p:"अपॉइंटमेंट फ़ॉर्म में भरी गई जानकारी यह वेबसाइट संग्रहीत नहीं करती। वह केवल उस WhatsApp संदेश में जाती है जिसे आप भेजना चुनते हैं, और केवल आपके अनुरोध का उत्तर देने के लिए उपयोग होती है।"}
 };
 const AREAS={
-en:[["Civil suits","Recovery, injunction, declaration and Specific Relief Act matters"],["Criminal matters","Complaints, applications under BNSS and bail matters"],["Family court","Divorce, maintenance and other matrimonial matters"],["Co-operative societies","Disputes and applications under the MCS Act, 1960"],["Cheque bounce","Complaints under Section 138, Negotiable Instruments Act"],["DRT &amp; SARFAESI","Original applications, securitisation applications and bank recovery suits"],["RERA &amp; consumer","MahaRERA complaints and consumer commission matters"],["Writ petitions","Matters before the Bombay High Court"],["Property documents","Drafting and registration of sale agreements, legal notices"],["RTI","Applications and appeals under the Right to Information Act"]],
-mr:[["दिवाणी दावे","वसुली, मनाई हुकूम, घोषणा आणि विशिष्ट दिलासा कायद्यांतर्गत प्रकरणे"],["फौजदारी प्रकरणे","तक्रारी, BNSS अंतर्गत अर्ज आणि जामीन प्रकरणे"],["कुटुंब न्यायालय","घटस्फोट, पोटगी आणि इतर वैवाहिक प्रकरणे"],["सहकारी संस्था","महाराष्ट्र सहकारी संस्था अधिनियम, 1960 अंतर्गत वाद व अर्ज"],["चेक बाऊन्स","परक्राम्य संलेख अधिनियम कलम 138 अंतर्गत तक्रारी"],["DRT व SARFAESI","मूळ अर्ज, सिक्युरिटायझेशन अर्ज आणि बँक वसुली दावे"],["RERA व ग्राहक","महारेरा तक्रारी आणि ग्राहक आयोगातील प्रकरणे"],["रिट याचिका","मुंबई उच्च न्यायालयातील प्रकरणे"],["मालमत्ता दस्तऐवज","विक्री करारनामे तयार करणे व नोंदणी, कायदेशीर नोटिसा"],["माहिती अधिकार","माहिती अधिकार कायद्यांतर्गत अर्ज व अपिले"]],
-hi:[["दीवानी वाद","वसूली, निषेधाज्ञा, घोषणा और विनिर्दिष्ट अनुतोष अधिनियम के मामले"],["आपराधिक मामले","शिकायतें, BNSS के तहत आवेदन और ज़मानत मामले"],["पारिवारिक न्यायालय","तलाक़, भरण-पोषण और अन्य वैवाहिक मामले"],["सहकारी संस्थाएँ","महाराष्ट्र सहकारी संस्था अधिनियम, 1960 के तहत विवाद और आवेदन"],["चेक बाउंस","परक्राम्य लिखत अधिनियम की धारा 138 के तहत शिकायतें"],["DRT और SARFAESI","मूल आवेदन, सिक्योरिटाइज़ेशन आवेदन और बैंक वसूली वाद"],["RERA और उपभोक्ता","महारेरा शिकायतें और उपभोक्ता आयोग के मामले"],["रिट याचिकाएँ","बॉम्बे उच्च न्यायालय के मामले"],["संपत्ति दस्तावेज़","बिक्री अनुबंधों का मसौदा व पंजीकरण, क़ानूनी नोटिस"],["सूचना का अधिकार","सूचना का अधिकार अधिनियम के तहत आवेदन और अपील"]]};
+en:[["Co-operative societies","Disputes and applications under the MCS Act, 1960"],["Redevelopment &amp; conveyance","Society redevelopment, development agreements and deemed conveyance"],["Family court","Divorce, maintenance and other matrimonial matters"],["Civil suits","Recovery, injunction, declaration and Specific Relief Act matters"],["Criminal matters","Complaints, applications under BNSS and bail matters"],["DRT &amp; SARFAESI","Original applications, securitisation applications and bank recovery suits"],["Cheque bounce","Complaints under Section 138, Negotiable Instruments Act"],["RERA &amp; consumer","MahaRERA complaints and consumer commission matters"],["Writ petitions","Matters before the Bombay High Court"],["Property documents","Drafting and registration of sale agreements, legal notices"],["RTI","Applications and appeals under the Right to Information Act"]],
+mr:[["सहकारी संस्था","महाराष्ट्र सहकारी संस्था अधिनियम, 1960 अंतर्गत वाद व अर्ज"],["पुनर्विकास व अभिहस्तांतरण","संस्थेचा पुनर्विकास, विकास करार आणि मानीव अभिहस्तांतरण"],["कुटुंब न्यायालय","घटस्फोट, पोटगी आणि इतर वैवाहिक प्रकरणे"],["दिवाणी दावे","वसुली, मनाई हुकूम, घोषणा आणि विशिष्ट दिलासा कायद्यांतर्गत प्रकरणे"],["फौजदारी प्रकरणे","तक्रारी, BNSS अंतर्गत अर्ज आणि जामीन प्रकरणे"],["DRT व SARFAESI","मूळ अर्ज, सिक्युरिटायझेशन अर्ज आणि बँक वसुली दावे"],["चेक बाऊन्स","परक्राम्य संलेख अधिनियम कलम 138 अंतर्गत तक्रारी"],["RERA व ग्राहक","महारेरा तक्रारी आणि ग्राहक आयोगातील प्रकरणे"],["रिट याचिका","मुंबई उच्च न्यायालयातील प्रकरणे"],["मालमत्ता दस्तऐवज","विक्री करारनामे तयार करणे व नोंदणी, कायदेशीर नोटिसा"],["माहिती अधिकार","माहिती अधिकार कायद्यांतर्गत अर्ज व अपिले"]],
+hi:[["सहकारी संस्थाएँ","महाराष्ट्र सहकारी संस्था अधिनियम, 1960 के तहत विवाद और आवेदन"],["पुनर्विकास और अभिहस्तांतरण","सोसाइटी का पुनर्विकास, विकास करार और मानित अभिहस्तांतरण"],["पारिवारिक न्यायालय","तलाक़, भरण-पोषण और अन्य वैवाहिक मामले"],["दीवानी वाद","वसूली, निषेधाज्ञा, घोषणा और विनिर्दिष्ट अनुतोष अधिनियम के मामले"],["आपराधिक मामले","शिकायतें, BNSS के तहत आवेदन और ज़मानत मामले"],["DRT और SARFAESI","मूल आवेदन, सिक्योरिटाइज़ेशन आवेदन और बैंक वसूली वाद"],["चेक बाउंस","परक्राम्य लिखत अधिनियम की धारा 138 के तहत शिकायतें"],["RERA और उपभोक्ता","महारेरा शिकायतें और उपभोक्ता आयोग के मामले"],["रिट याचिकाएँ","बॉम्बे उच्च न्यायालय के मामले"],["संपत्ति दस्तावेज़","बिक्री अनुबंधों का मसौदा व पंजीकरण, क़ानूनी नोटिस"],["सूचना का अधिकार","सूचना का अधिकार अधिनियम के तहत आवेदन और अपील"]]
+};
 const FORUMS={
 en:["Civil &amp; Criminal Courts, Vasai","Family Court, Vasai","Courts at Palghar","Co-operative authorities, Vasai","Debts Recovery Tribunals, Mumbai","MahaRERA","Consumer Commission, Palghar","Bombay High Court"],
 mr:["दिवाणी व फौजदारी न्यायालये, वसई","कुटुंब न्यायालय, वसई","पालघर येथील न्यायालये","सहकार विभाग प्राधिकारी, वसई","कर्ज वसुली न्यायाधिकरणे, मुंबई","महारेरा","ग्राहक आयोग, पालघर","मुंबई उच्च न्यायालय"],
@@ -597,6 +597,11 @@ const CT={"en": [["Court calendar & holidays", "Working days and holidays for th
 const FAQ={"en": [["What should I bring to the first meeting?", "All papers connected with the matter – agreements, notices, court papers, receipts and letters – along with identity proof and a short written note of the events in date order. Please carry originals for reference and a set of copies."], ["How does an online consultation work?", "Send a request through the appointment form. The office replies on WhatsApp with an available slot and the consultation terms. For online consultations, send your papers as PDF at least 48 hours before the slot, then join the video or phone call at the confirmed time."], ["Can I get legal advice directly on WhatsApp?", "Advice depends on the documents and full facts, so it is given only in a scheduled consultation. The WhatsApp number is meant for appointment requests."], ["Will my information be kept confidential?", "Yes. Communications made to an advocate in the course of professional engagement are protected by law (Section 132, Bharatiya Sakshya Adhiniyam, 2023), and papers shared are kept confidential."], ["Are the blog articles legal advice?", "No. They explain the general law for awareness. The right course in any matter depends on its own facts and documents, and laws can change."], ["Which areas are covered?", "Matters in Vasai, Nallasopara, Virar and Palghar district, and before forums in Mumbai including the Debts Recovery Tribunals and the Bombay High Court."]], "mr": [["पहिल्या भेटीला काय घेऊन यावे?", "प्रकरणाशी संबंधित सर्व कागदपत्रे – करारनामे, नोटिसा, न्यायालयीन कागदपत्रे, पावत्या व पत्रव्यवहार – तसेच ओळखपत्र आणि घटनाक्रम तारखेनुसार लिहिलेली छोटी टिपणी. संदर्भासाठी मूळ कागदपत्रे आणि त्यांच्या प्रती सोबत आणाव्यात."], ["ऑनलाइन सल्ला कसा होतो?", "भेटीच्या अर्जाद्वारे विनंती पाठवा. कार्यालय WhatsApp वर उपलब्ध वेळ आणि सल्ल्याच्या अटी कळवते. ऑनलाइन सल्ल्यासाठी ठरलेल्या वेळेच्या किमान 48 तास आधी कागदपत्रे PDF स्वरूपात पाठवा आणि ठरलेल्या वेळी व्हिडिओ किंवा फोन कॉलवर जोडा."], ["WhatsApp वर थेट कायदेशीर सल्ला मिळेल का?", "सल्ला कागदपत्रे आणि संपूर्ण तथ्यांवर अवलंबून असतो, म्हणून तो केवळ ठरलेल्या भेटीतच दिला जातो. WhatsApp क्रमांक भेटीच्या विनंतीसाठी आहे."], ["माझी माहिती गोपनीय ठेवली जाईल का?", "होय. व्यावसायिक कामकाजादरम्यान वकिलांना केलेला संवाद कायद्याने संरक्षित आहे (कलम 132, भारतीय साक्ष्य अधिनियम, 2023), आणि दिलेली कागदपत्रे गोपनीय ठेवली जातात."], ["ब्लॉगमधील लेख म्हणजे कायदेशीर सल्ला आहे का?", "नाही. ते जागृतीसाठी सर्वसाधारण कायदा समजावतात. कोणत्याही प्रकरणातील योग्य मार्ग त्या प्रकरणातील तथ्ये व कागदपत्रांवर अवलंबून असतो, आणि कायदे बदलू शकतात."], ["कोणत्या भागातील प्रकरणे हाताळली जातात?", "वसई, नालासोपारा, विरार आणि पालघर जिल्ह्यातील प्रकरणे, तसेच कर्ज वसुली न्यायाधिकरणे व मुंबई उच्च न्यायालयासह मुंबईतील न्यायिक मंचांसमोरील प्रकरणे."]], "hi": [["पहली मुलाक़ात में क्या लेकर आएँ?", "मामले से जुड़े सभी काग़ज़ – अनुबंध, नोटिस, अदालती काग़ज़, रसीदें और पत्राचार – साथ में पहचान पत्र और घटनाओं का तारीख़वार छोटा लिखित विवरण। संदर्भ के लिए मूल दस्तावेज़ और उनकी प्रतियाँ साथ लाएँ।"], ["ऑनलाइन परामर्श कैसे होता है?", "अपॉइंटमेंट फ़ॉर्म से अनुरोध भेजें। कार्यालय WhatsApp पर उपलब्ध समय और परामर्श की शर्तें बताता है। ऑनलाइन परामर्श के लिए तय समय से कम से कम 48 घंटे पहले दस्तावेज़ PDF में भेजें और तय समय पर वीडियो या फ़ोन कॉल से जुड़ें।"], ["क्या WhatsApp पर सीधे क़ानूनी सलाह मिल सकती है?", "सलाह दस्तावेज़ों और पूरे तथ्यों पर निर्भर करती है, इसलिए वह केवल तय परामर्श में दी जाती है। WhatsApp नंबर अपॉइंटमेंट के अनुरोध के लिए है।"], ["क्या मेरी जानकारी गोपनीय रहेगी?", "हाँ। पेशेवर कार्य के दौरान अधिवक्ता से किया गया संवाद क़ानून द्वारा संरक्षित है (धारा 132, भारतीय साक्ष्य अधिनियम, 2023), और दिए गए दस्तावेज़ गोपनीय रखे जाते हैं।"], ["क्या ब्लॉग के लेख क़ानूनी सलाह हैं?", "नहीं। वे जागरूकता के लिए सामान्य क़ानून समझाते हैं। किसी भी मामले में सही रास्ता उसके अपने तथ्यों और दस्तावेज़ों पर निर्भर करता है, और क़ानून बदल सकते हैं।"], ["किन क्षेत्रों के मामले देखे जाते हैं?", "वसई, नालासोपारा, विरार और पालघर ज़िले के मामले, तथा ऋण वसूली अधिकरणों और बॉम्बे उच्च न्यायालय सहित मुंबई के मंचों के समक्ष मामले।"]]};
 const CK={"en": [["Deemed conveyance (MOFA s.11)", ["Application in the prescribed form, signed by the person authorised by the society's resolution", "Society registration certificate and list of members", "Copies of members' registered agreements for sale, with Index II", "7/12 extract or property card of the land", "Approved plans, Commencement Certificate and Occupancy Certificate (if issued)", "Copy of the notice to the promoter demanding conveyance, with proof of delivery", "Title documents and search report, if available"]], ["Cheque bounce complaint (NI Act s.138)", ["Original dishonoured cheque", "Bank's return memo showing the reason", "Copy of the demand notice, with postal receipts and proof of delivery", "Documents showing the debt or liability – agreement, invoices, ledger or messages", "If the payee is a company or firm: resolution or authority for the person filing", "Identity proof of the complainant"]], ["Mutual consent divorce (HMA s.13B)", ["Proof of marriage – marriage certificate, invitation card or photographs", "Identity and address proof of both spouses", "Details showing which court has jurisdiction (place of marriage or of residence)", "Details of separate residence for one year or more", "Written terms agreed between the spouses – alimony, stridhan and articles, custody and visitation of children", "Details of children, if any"]]], "mr": [["मानीव अभिहस्तांतरण (MOFA कलम 11)", ["विहित नमुन्यातील अर्ज, संस्थेच्या ठरावाद्वारे प्राधिकृत व्यक्तीच्या सहीने", "संस्था नोंदणी प्रमाणपत्र आणि सभासदांची यादी", "सभासदांच्या नोंदणीकृत विक्री करारनाम्यांच्या प्रती, सूची II सह", "जमिनीचा 7/12 उतारा किंवा मालमत्ता पत्रक", "मंजूर नकाशे, बांधकाम प्रारंभ प्रमाणपत्र आणि भोगवटा प्रमाणपत्र (दिले असल्यास)", "अभिहस्तांतरणाची मागणी करणाऱ्या प्रवर्तकाला दिलेल्या नोटिसीची प्रत, पोहोचीच्या पुराव्यासह", "मालकी हक्काची कागदपत्रे व शोध अहवाल, उपलब्ध असल्यास"]], ["चेक बाऊन्स तक्रार (परक्राम्य संलेख अधिनियम कलम 138)", ["न वटलेला मूळ चेक", "कारण नमूद असलेला बँकेचा रिटर्न मेमो", "मागणी नोटिसीची प्रत, टपाल पावत्या व पोहोचीच्या पुराव्यासह", "कर्ज किंवा देयता दाखवणारी कागदपत्रे – करार, बिले, खातेवही किंवा संदेश", "चेक घेणारी कंपनी किंवा फर्म असल्यास: तक्रार दाखल करणाऱ्या व्यक्तीचा ठराव किंवा अधिकारपत्र", "तक्रारदाराचा ओळखीचा पुरावा"]], ["परस्पर संमतीने घटस्फोट (हिंदू विवाह कायदा कलम 13B)", ["विवाहाचा पुरावा – विवाह प्रमाणपत्र, लग्नपत्रिका किंवा छायाचित्रे", "दोघांचे ओळख व पत्त्याचे पुरावे", "कोणत्या न्यायालयाला अधिकारक्षेत्र आहे हे दाखवणारा तपशील (विवाहाचे किंवा राहण्याचे ठिकाण)", "एक वर्ष किंवा अधिक काळ वेगळे राहत असल्याचा तपशील", "पती-पत्नीमध्ये ठरलेल्या लेखी अटी – पोटगी, स्त्रीधन व वस्तू, मुलांचा ताबा व भेटीचा हक्क", "मुले असल्यास त्यांचा तपशील"]]], "hi": [["डीम्ड कन्वेयन्स (MOFA धारा 11)", ["निर्धारित प्रारूप में आवेदन, सोसाइटी के प्रस्ताव द्वारा अधिकृत व्यक्ति के हस्ताक्षर से", "सोसाइटी पंजीकरण प्रमाणपत्र और सदस्यों की सूची", "सदस्यों के पंजीकृत बिक्री अनुबंधों की प्रतियाँ, इंडेक्स II सहित", "ज़मीन का 7/12 उतारा या प्रॉपर्टी कार्ड", "स्वीकृत नक़्शे, कमेंसमेंट सर्टिफ़िकेट और ऑक्युपेंसी सर्टिफ़िकेट (यदि जारी हुआ हो)", "कन्वेयन्स की माँग करते हुए प्रमोटर को दिए नोटिस की प्रति, प्राप्ति के प्रमाण सहित", "स्वामित्व दस्तावेज़ और सर्च रिपोर्ट, यदि उपलब्ध हों"]], ["चेक बाउंस शिकायत (परक्राम्य लिखत अधिनियम धारा 138)", ["अनादरित मूल चेक", "कारण सहित बैंक का रिटर्न मेमो", "माँग नोटिस की प्रति, डाक रसीदों और प्राप्ति के प्रमाण सहित", "कर्ज़ या देनदारी दिखाने वाले दस्तावेज़ – अनुबंध, बिल, खाता-बही या संदेश", "यदि चेक पाने वाला कंपनी या फ़र्म है: शिकायत दायर करने वाले व्यक्ति का प्रस्ताव या प्राधिकार पत्र", "शिकायतकर्ता का पहचान प्रमाण"]], ["आपसी सहमति से तलाक़ (हिंदू विवाह अधिनियम धारा 13B)", ["विवाह का प्रमाण – विवाह प्रमाणपत्र, निमंत्रण पत्र या तस्वीरें", "दोनों पक्षों के पहचान और पते के प्रमाण", "किस न्यायालय का क्षेत्राधिकार है यह दिखाने वाला विवरण (विवाह या निवास का स्थान)", "एक वर्ष या अधिक समय से अलग रहने का विवरण", "पति-पत्नी के बीच तय लिखित शर्तें – भरण-पोषण राशि, स्त्रीधन व सामान, बच्चों की कस्टडी और मुलाक़ात", "बच्चे हों तो उनका विवरण"]]]};
 const $=i=>document.getElementById(i);
+T.en.k_in="What it covers";T.mr.k_in="पुस्तकात काय आहे";T.hi.k_in="पुस्तक में क्या है";
+{const h=$('hdr'),m=$('mn'),set=o=>{h.classList.toggle('open',o);m.setAttribute('aria-expanded',o)};
+m.addEventListener('click',()=>set(!h.classList.contains('open')));
+$('nav').addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape')set(false)})}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let lang='en',posts=null,showAll=false,cat='all',rating=0;
 Object.assign(T.en,{k_pv:"See the first 4 pages",k_px:"Close",k_pn:"This is a preview of the first 4 pages. Managing committee members can request the full book.",k_pr:"Request the full book",k_pg:"Page",d_meta:"Pocket size (A6) · 40 pages · Marathi, Hindi, English · PDF",d_d:"For the managing committee: how a society gets the land in its name when the builder does not convey it.",d_1:"Who can apply and when, for MOFA and RERA projects",d_2:"Document checklist, application and hearing",d_3:"Answers to common objections by the builder",d_4:"Stamp duty, registration and entry on the property card",d_5:"6 ready formats and a progress chart",k_ln:"Language",a_meta:"Pocket size (A6) · 44 pages · Marathi, Hindi, English · PDF",a_d:"For the managing committee: what to check before signing a development agreement for redevelopment.",a_1:"Clauses required by the Government order of 30 September 2026",a_2:"Area, rent, corpus, bank guarantee and power of attorney",a_3:"Vacating, possession, delay and termination",a_4:"Dangerous clauses and court decisions",a_5:"12 model clauses and a final checklist",k_bk:"Which book?",m_meta:"Pocket size (A6) · 48 pages · Marathi, Hindi, English · PDF",m_d:"A working handbook for housing society office bearers and committee members.",m_1:"Election, taking charge and duties of office bearers",m_2:"Committee meetings, minutes, AGM and SGM",m_3:"Accounts, audit, returns and yearly calendar",m_4:"Recovery of dues, repairs, tenders and redevelopment",m_5:"8 ready formats for notices and resolutions",n_bk:"Publications",k_h:"Publications",k_lead:"Legal awareness reading for managing committee members of housing societies. Receiving a book does not create an advocate–client relationship.",k_meta:"Pocket size (A6) · 44 pages · Marathi, Hindi, English · PDF",k_d:"A plain-language guide to everyday housing society rules, with illustrations.",k_1:"General body, managing committee, AGM and quorum",k_2:"Maintenance bills, funds, interest and penalties",k_3:"Leakage, repairs and parking",k_4:"Transfer, nomination and complaints",k_5:"7 ready application formats",k_dl:"Download PDF",k_note:"For general legal awareness only, not legal advice or an advertisement. Not for sale.",k_rh:"For managing committee members only",k_rp:"Send a request on WhatsApp. If it is approved, you will receive a download link that works once, only in this browser on this phone or computer.",k_mob:"Mobile no.",k_soc:"Name of the society",k_post:"Post in the committee",k_reg:"Society registration no.",k_cf:"I am a member of the managing committee of this society.",k_req:"Send request on WhatsApp",k_ch:"Received the link?",k_cl:"Open the link here, or paste it in this box",k_priv:"This website does not store these details. They go only into the WhatsApp message you choose to send. Your name is printed on every page of the PDF. Please do not share it.",k_e1:"Please fill in all the boxes and tick the confirmation.",k_e2:"This link does not match your request. Open it in the same browser from which you sent the request.",k_e3:"The file could not be opened. Please check your internet connection and try again.",k_wait:"Opening the file…",k_ok:"Your download has started. PDF password: your 10-digit mobile number.",k_e4:"This browser cannot send a request. Please turn off private mode, or use Chrome or Safari.",k_e5:"Please enter a valid 10-digit mobile number.",k_e6:"This link is already used, or the request was sent from another browser. Please send a new request.",k_again:"Ready. Please press the button again.",k_posts:["Chairman", "Secretary", "Treasurer", "Committee member"]});
@@ -678,27 +683,27 @@ function renderPosts(){
   if(!posts.length){box.innerHTML=`<p>${t.b_none}</p>`;$('more').hidden=true;return}
   const loc={en:'en-IN',mr:'mr-IN',hi:'hi-IN'}[lang];
   const pool=cat==='all'?posts:posts.filter(p=>(p.cat||'other')===cat);
-  const list=showAll?pool:pool.slice(0,6);
+  const list=showAll?pool:pool.slice(0,4);
   box.innerHTML=list.map(p=>{const c=p[lang]||p.en,[y,m,d]=String(p.date).split('-').map(Number);
     const dt=y?new Date(y,m-1,d).toLocaleDateString(loc,{day:'numeric',month:'long',year:'numeric'}):'';
     const id='post-'+String(p.id||'').replace(/[^a-z0-9-]/gi,'');
     const mins=p.words?Math.max(1,Math.round(p.words/200)):0;
-    return `<article class="post" id="${id}" data-full="${p.full?1:''}" data-pid="${esc(p.id)}"><div class="tg">${esc(c.tag)} · ${esc(dt)}${mins?` · <span class="rt">${mins} ${t.b_min}</span>`:''}</div><h3>${esc(c.t)}</h3><p>${esc(c.s)}</p><details><summary>${t.b_read}</summary><ul>${(c.b||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="art"></div><p class="src">${t.b_law}: ${esc(c.law)}</p><div class="af"><p class="afq">${t.af_q}</p><div class="afr"><button type="button" class="afb" data-v="1" aria-pressed="false">${t.af_yes}</button><button type="button" class="afb" data-v="0" aria-pressed="false">${t.af_no}</button></div><textarea class="afc" rows="3" aria-label="${t.af_ph}" placeholder="${t.af_ph}"></textarea><a class="afs" href="https://wa.me/919967823430" target="_blank" rel="noopener">${t.af_send}</a><p class="afm" role="status"></p><p class="fbnote">${t.af_note}</p></div></details><button type="button" class="cl" data-id="${id}">${t.b_copy}</button></article>`}).join('');
-  $('more').hidden=showAll||pool.length<=6;
+    return `<article class="post" id="${id}" data-full="${p.full?1:''}" data-pid="${esc(p.id)}"><div class="tg"><b>${esc(c.tag)}</b><span>${esc(dt)}</span>${mins?`<span>${mins} ${t.b_min}</span>`:''}</div><h3>${esc(c.t)}</h3><p>${esc(c.s)}</p><details><summary>${t.b_read}</summary><ul>${(c.b||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="art"></div><p class="src">${t.b_law}: ${esc(c.law)}</p><div class="af"><p class="afq">${t.af_q}</p><div class="afr"><button type="button" class="afb" data-v="1" aria-pressed="false">${t.af_yes}</button><button type="button" class="afb" data-v="0" aria-pressed="false">${t.af_no}</button></div><textarea class="afc" rows="3" aria-label="${t.af_ph}" placeholder="${t.af_ph}"></textarea><a class="afs" href="https://wa.me/919967823430" target="_blank" rel="noopener">${t.af_send}</a><p class="afm" role="status"></p><p class="fbnote">${t.af_note}</p></div></details><button type="button" class="cl" data-id="${id}">${t.b_copy}</button></article>`}).join('');
+  $('more').hidden=showAll||pool.length<=4;
 }
 let sc=null,scAll=false;
 function renderSC(){const t=T[lang],box=$('scg');if(!box)return;
   if(!sc){box.innerHTML='';return}
   if(!sc.length){box.innerHTML=`<p>${t.sc_none}</p>`;$('scmore').hidden=true;return}
   const loc={en:'en-IN',mr:'mr-IN',hi:'hi-IN'}[lang];
-  const list=scAll?sc:sc.slice(0,4);
+  const list=scAll?sc:sc.slice(0,3);
   box.innerHTML=list.map(u=>{const c=u[lang]||u.en,[y,m,d]=String(u.date).split('-').map(Number);
     const dt=y?new Date(y,m-1,d).toLocaleDateString(loc,{day:'numeric',month:'long',year:'numeric'}):'';
     const id='sc-'+String(u.id||'').replace(/[^a-z0-9-]/gi,'');
     const body=(c.body||[]).map(x=>x.h?`<h4>${esc(x.h)}</h4>`:x.ul?`<ul>${x.ul.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`:`<p>${esc(x.p)}</p>`).join('');
     const src=(u.src||[]).filter(s=>/^https:\/\//.test(s[1])).map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(' · ');
-    return `<article class="post" id="${id}"><div class="tg">${u.dk==='d'?t.sc_dd:t.sc_dr}: ${esc(dt)}</div><h3>${esc(c.t)}</h3><p>${esc(c.s)}</p><details><summary>${t.sc_read}</summary><div class="art">${body}</div><p class="src"><b>${t.sc_case}:</b> ${esc(u.case)}${u.no?' – '+esc(u.no):''}<br><b>${t.sc_bench}:</b> ${esc(u.bench)}${src?`<br><b>${t.sc_src}:</b> ${src}`:''}</p></details><button type="button" class="cl" data-id="${id}">${t.b_copy}</button></article>`}).join('');
-  $('scmore').hidden=scAll||sc.length<=4;
+    return `<article class="post" id="${id}"><div class="tg"><b>${u.dk==='d'?t.sc_dd:t.sc_dr}</b><span>${esc(dt)}</span></div><h3>${esc(c.t)}</h3><p>${esc(c.s)}</p><details><summary>${t.sc_read}</summary><div class="art">${body}</div><p class="src"><b>${t.sc_case}:</b> ${esc(u.case)}${u.no?' – '+esc(u.no):''}<br><b>${t.sc_bench}:</b> ${esc(u.bench)}${src?`<br><b>${t.sc_src}:</b> ${src}`:''}</p></details><button type="button" class="cl" data-id="${id}">${t.b_copy}</button></article>`}).join('');
+  $('scmore').hidden=scAll||sc.length<=3;
 }
 function openHash(){
   const s0=location.hash.match(/^#(sc-[a-z0-9-]+)$/i);
@@ -725,7 +730,7 @@ function apply(l){
   $('err').textContent='';
   $('ct').innerHTML=CT[l].map(c=>`<div><h4>${c[0]}</h4><p>${c[1]}</p><ul>${c[2].map(x=>`<li><a href="${x[1]}" target="_blank" rel="noopener">${x[0]}</a></li>`).join('')}</ul></div>`).join('');
   $('fq').innerHTML=FAQ[l].map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
-  $('ck').innerHTML=CK[l].map(c=>`<div><h4>${c[0]}</h4><ul>${c[1].map(x=>`<li>${x}</li>`).join('')}</ul><small>${t.ck_note}</small></div>`).join('');
+  $('ck').innerHTML=CK[l].map(c=>`<details><summary>${c[0]}</summary><ul>${c[1].map(x=>`<li>${x}</li>`).join('')}</ul><small>${t.ck_note}</small></details>`).join('');
   $('stars').innerHTML=[1,2,3,4,5].map(n=>`<input type="radio" name="fbr" id="fbr${n}" value="${n}"${n===rating?' checked':''}><label for="fbr${n}" aria-label="${n} ${t.fb_stars}" class="${n<=rating?'on':''}">★</label>`).join('');
   renderPosts();renderSC();build();fbBuild();
   document.dispatchEvent(new Event('lm-lang'));try{localStorage.setItem('lm_lang',l)}catch(e){}
