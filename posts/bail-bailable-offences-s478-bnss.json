@@ -1,0 +1,314 @@
+{
+ "en": [
+  {
+   "p": "Last week's article set out the general framework of bail under the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS). This second part looks at the simplest, yet often misunderstood, situation: a person arrested or brought before a court for a bailable offence. Here the accused has a right to be released, and the officer in charge of the police station can himself grant bail. Knowing how this works helps the accused, his family and the complainant understand what should happen at the police station and before the Magistrate."
+  },
+  {
+   "h": "What makes an offence bailable"
+  },
+  {
+   "p": "Section 2(1)(c) BNSS (earlier Section 2(a) CrPC) defines a bailable offence as one shown as bailable in the First Schedule, or made bailable by any other law in force. Every other offence is non-bailable. The BNSS also defines a \"bail bond\" as an undertaking for release with surety, and a \"bond\" as a personal bond without surety."
+  },
+  {
+   "p": "Part I of the First Schedule classifies offences under the Bharatiya Nyaya Sanhita, 2023 (BNS) section by section. For example, voluntarily causing hurt under Section 115(2) BNS (earlier Section 323 IPC) is bailable. Where a special law does not itself classify an offence, Part II applies: offences punishable with imprisonment of less than three years, or with fine only, are bailable. Bailable and cognizable are separate questions, so the Schedule should be checked for every section in the FIR."
+  },
+  {
+   "h": "What Section 478 provides"
+  },
+  {
+   "p": "Section 478 BNSS corresponds to Section 436 CrPC. Its main points are:"
+  },
+  {
+   "ul": [
+    "Sub-section (1): a person not accused of a non-bailable offence who is arrested or detained without warrant by the officer in charge of a police station, or who appears or is brought before a court, shall be released on bail if he is prepared to give bail at any stage.",
+    "First proviso: the officer or court may release him on a bond for appearance without sureties, and must do so if he is indigent and cannot furnish a surety.",
+    "Explanation: inability to give a bail bond within a week of arrest is a sufficient ground to presume that the person is indigent.",
+    "Second proviso: the section does not affect Section 135(3) (earlier Section 116(3) CrPC), on interim bonds in proceedings for keeping the peace, or Section 492 (earlier Section 446A CrPC), on cancellation of bonds after forfeiture.",
+    "Sub-section (2): if a person has failed to attend as required by his bond, the court may refuse him bail when he later appears or is brought before it in the same case, apart from recovering the penalty under Section 491 (earlier Section 446 CrPC)."
+   ]
+  },
+  {
+   "h": "Being told about bail at the time of arrest"
+  },
+  {
+   "p": "Under Section 47(1) BNSS (earlier Section 50(1) CrPC), a person arrested without warrant must be told the grounds of arrest. Section 47(2) (earlier Section 50(2) CrPC) adds that where the person is not accused of a non-bailable offence, the police officer must inform him that he is entitled to be released on bail and may arrange for sureties."
+  },
+  {
+   "p": "Arrest is not automatic either. The police may instead issue a notice of appearance under Section 35(3) BNSS (earlier Section 41A CrPC). A person who complies is ordinarily not arrested unless the officer records reasons, but ignoring the notice can lead to arrest, so it should always be answered."
+  },
+  {
+   "h": "Bonds, sureties and the amount"
+  },
+  {
+   "p": "Before release, the officer or court fixes an amount under Section 485 BNSS (earlier Section 441 CrPC). The person executes a bond and, where required, one or more sureties undertake that he will attend. Under Section 484 (earlier Section 440 CrPC), the amount must suit the circumstances of the case and must not be excessive, and the High Court or Sessions Court may reduce the bail required by a police officer or Magistrate. Each surety must also declare how many persons he has already stood surety for (Section 486, earlier Section 441A CrPC)."
+  },
+  {
+   "p": "In Moti Ram v. State of Madhya Pradesh (1978), the Supreme Court held that bail covers release on one's own bond, with or without sureties, and criticised demanding sureties far beyond the means of a poor accused or rejecting a surety only because his property was in another district. In In Re: Policy Strategy for Grant of Bail (2023), the Court said that if bail bonds are not furnished within one month, the court may on its own consider relaxing the conditions, and asked courts to avoid insisting on a local surety."
+  },
+  {
+   "h": "What the Supreme Court said in Rasiklal"
+  },
+  {
+   "p": "In Rasiklal v. Kishore Khanchand Wadhwani (2009), the Supreme Court called the right to bail in a bailable offence absolute and indefeasible. There is no discretion to refuse it; the only choice is between a personal bond and sureties. The court granting such bail is not bound to issue notice to the complainant, and the bail cannot be cancelled merely because the complainant was not heard."
+  },
+  {
+   "p": "The right is not a licence, however. The High Court can cancel such bail under its inherent powers (then Section 482 CrPC, now Section 528 BNSS) if the accused's conduct after release prejudices a fair trial, for example by threatening witnesses, interfering with the investigation, committing similar offences or absconding."
+  },
+  {
+   "h": "Practical steps at the police station and before the Magistrate"
+  },
+  {
+   "ul": [
+    "Check every section in the FIR or arrest memo against the First Schedule. If even one is non-bailable, Section 478 does not cover the case.",
+    "At the police station, ask the officer in charge for release on bail and keep a surety ready with identity and address proof.",
+    "If the person is produced before the Magistrate without being released, apply for bail under Section 478 there; the Magistrate must release him once he furnishes bail.",
+    "If no surety can be arranged, ask for release on a personal bond; after a week in custody, rely on the presumption of indigence.",
+    "If the amount fixed is beyond the person's means, apply for reduction to the Sessions Court or High Court under Section 484(2).",
+    "After release, attend every date and answer every police notice; if attendance is genuinely impossible, apply to the court in advance."
+   ]
+  },
+  {
+   "p": "Documents usually useful:"
+  },
+  {
+   "ul": [
+    "Copy of the FIR, arrest memo or notice, if available.",
+    "Identity and address proof of the accused.",
+    "Identity and address proof of the surety, and proof of means such as property, salary or bank documents, as required.",
+    "Copy of any earlier bail order in the same case."
+   ]
+  },
+  {
+   "h": "Common mistakes"
+  },
+  {
+   "ul": [
+    "Assuming that a bailable offence means no arrest or no case. Bail only means release; the investigation and trial continue.",
+    "Not re-checking when new sections are added to the case.",
+    "Paying money outside the official process. A bond is an undertaking, not a fee, and any cash deposit permitted under Section 490 (earlier Section 445 CrPC) should be receipted.",
+    "Missing court dates, which can lead to refusal of bail under Section 478(2) and recovery of the bond amount.",
+    "Standing surety without understanding the liability. Under Section 491 the penalty can be recovered from a surety, who may face civil imprisonment of up to six months if he does not pay."
+   ]
+  },
+  {
+   "h": "The complainant's and victim's side"
+  },
+  {
+   "p": "For a complainant, bail in a bailable offence can feel unfair, but it is not a finding of innocence and does not end the case. The complainant can continue to assist the police, give evidence and follow the proceedings. If the accused threatens witnesses or misuses his liberty, this can be brought to the notice of the police and the court, and cancellation can be sought before the High Court. If the facts actually disclose a more serious, non-bailable offence, the proper course is to place that material before the investigating officer."
+  },
+  {
+   "h": "Conclusion"
+  },
+  {
+   "p": "In bailable offences the law is clear: a person ready to give bail must be released, and poverty alone should not keep him in custody. That right comes with the duty to attend whenever required and to respect the investigation and trial. Later parts of this series will look at bail in non-bailable offences. This article is general information only, and the right course of action depends on the facts of each case."
+  }
+ ],
+ "mr": [
+  {
+   "p": "मागील आठवड्याच्या लेखात भारतीय नागरिक सुरक्षा संहिता, 2023 (BNSS) अंतर्गत जामिनाची सर्वसाधारण चौकट मांडली होती. हा दुसरा भाग सर्वात सोप्या, तरीही अनेकदा गैरसमज होणाऱ्या परिस्थितीकडे पाहतो: जामीनपात्र गुन्ह्यासाठी अटक झालेली किंवा न्यायालयासमोर आणलेली व्यक्ती. अशा वेळी आरोपीला सुटकेचा हक्क असतो, आणि पोलीस ठाण्याचा प्रभारी अधिकारी स्वतः जामीन देऊ शकतो. हे कसे चालते हे समजल्यास आरोपी, त्याचे कुटुंब आणि तक्रारदार यांना पोलीस ठाण्यात व दंडाधिकाऱ्यांसमोर काय घडायला हवे हे कळते."
+  },
+  {
+   "h": "गुन्हा जामीनपात्र कशामुळे ठरतो"
+  },
+  {
+   "p": "BNSS चे कलम 2(1)(c) (पूर्वीचे कलम 2(a) CrPC) जामीनपात्र गुन्ह्याची व्याख्या अशी करते: पहिल्या अनुसूचीत जामीनपात्र म्हणून दाखवलेला, किंवा अमलात असलेल्या इतर कोणत्याही कायद्याने जामीनपात्र केलेला गुन्हा. इतर प्रत्येक गुन्हा अजामीनपात्र आहे. BNSS \"जामीन बंधपत्र\" म्हणजे जामीनदारासह सुटकेसाठीचे हमीपत्र, आणि \"बंधपत्र\" म्हणजे जामीनदाराशिवायचे वैयक्तिक बंधपत्र, अशीही व्याख्या करते."
+  },
+  {
+   "p": "पहिल्या अनुसूचीचा भाग I भारतीय न्याय संहिता, 2023 (BNS) अंतर्गतच्या गुन्ह्यांचे कलमनिहाय वर्गीकरण करतो. उदाहरणार्थ, BNS कलम 115(2) अंतर्गत स्वेच्छेने दुखापत करणे (पूर्वीचे कलम 323 IPC) जामीनपात्र आहे. एखाद्या विशेष कायद्याने स्वतः गुन्ह्याचे वर्गीकरण केले नसेल तर भाग II लागू होतो: तीन वर्षांपेक्षा कमी कारावास किंवा केवळ दंडाची शिक्षा असलेले गुन्हे जामीनपात्र असतात. जामीनपात्र आणि दखलपात्र हे वेगवेगळे प्रश्न आहेत, म्हणून FIR मधील प्रत्येक कलमासाठी अनुसूची तपासावी."
+  },
+  {
+   "h": "कलम 478 काय सांगते"
+  },
+  {
+   "p": "BNSS चे कलम 478 हे CrPC च्या कलम 436 शी संबंधित आहे. त्याचे मुख्य मुद्दे असे:"
+  },
+  {
+   "ul": [
+    "पोटकलम (1): अजामीनपात्र गुन्ह्याचा आरोप नसलेल्या व्यक्तीला पोलीस ठाण्याच्या प्रभारी अधिकाऱ्याने वॉरंटशिवाय अटक केली किंवा ताब्यात ठेवले, किंवा ती न्यायालयासमोर हजर झाली किंवा आणली गेली, आणि ती कोणत्याही टप्प्यावर जामीन देण्यास तयार असेल, तर तिची जामिनावर सुटका केली जाईल.",
+    "पहिले परंतुक: अधिकारी किंवा न्यायालय त्या व्यक्तीला जामीनदाराशिवाय हजेरीच्या बंधपत्रावर सोडू शकते, आणि ती निर्धन असून जामीनदार देऊ शकत नसेल तर तसे करणे बंधनकारक आहे.",
+    "स्पष्टीकरण: अटकेपासून एका आठवड्यात जामीन बंधपत्र देऊ न शकणे हे ती व्यक्ती निर्धन असल्याचे गृहीत धरण्यासाठी पुरेसे कारण आहे.",
+    "दुसरे परंतुक: हे कलम शांतता राखण्याच्या कार्यवाहीतील अंतरिम बंधपत्राबाबतच्या कलम 135(3) (पूर्वीचे कलम 116(3) CrPC) ला, किंवा जप्तीनंतर बंधपत्र रद्द करण्याबाबतच्या कलम 492 (पूर्वीचे कलम 446A CrPC) ला बाधा आणत नाही.",
+    "पोटकलम (2): एखादी व्यक्ती बंधपत्रानुसार आवश्यक तेव्हा हजर राहिली नसेल, तर त्याच प्रकरणात ती नंतर हजर झाल्यावर किंवा आणली गेल्यावर न्यायालय तिला जामीन नाकारू शकते; याशिवाय कलम 491 (पूर्वीचे कलम 446 CrPC) अंतर्गत दंडाची वसुली करता येते."
+   ]
+  },
+  {
+   "h": "अटकेच्या वेळी जामिनाच्या हक्काची माहिती"
+  },
+  {
+   "p": "BNSS च्या कलम 47(1) (पूर्वीचे कलम 50(1) CrPC) नुसार वॉरंटशिवाय अटक केलेल्या व्यक्तीला अटकेची कारणे सांगितली पाहिजेत. कलम 47(2) (पूर्वीचे कलम 50(2) CrPC) पुढे सांगते की त्या व्यक्तीवर अजामीनपात्र गुन्ह्याचा आरोप नसेल, तर पोलीस अधिकाऱ्याने तिला ती जामिनावर सुटकेस पात्र आहे आणि जामीनदारांची व्यवस्था करू शकते, याची माहिती दिली पाहिजे."
+  },
+  {
+   "p": "अटकही आपोआप होत नाही. पोलीस त्याऐवजी BNSS कलम 35(3) (पूर्वीचे कलम 41A CrPC) अंतर्गत हजर राहण्याची नोटीस देऊ शकतात. नोटिशीचे पालन करणाऱ्या व्यक्तीला अधिकाऱ्याने कारणे नोंदवल्याशिवाय सहसा अटक होत नाही, पण नोटिशीकडे दुर्लक्ष केल्यास अटक होऊ शकते, म्हणून तिला नेहमी प्रतिसाद द्यावा."
+  },
+  {
+   "h": "बंधपत्र, जामीनदार आणि रक्कम"
+  },
+  {
+   "p": "सुटकेपूर्वी अधिकारी किंवा न्यायालय BNSS कलम 485 (पूर्वीचे कलम 441 CrPC) अंतर्गत रक्कम ठरवते. व्यक्ती बंधपत्र करून देते आणि आवश्यक असल्यास एक किंवा अधिक जामीनदार ती हजर राहील याची हमी देतात. कलम 484 (पूर्वीचे कलम 440 CrPC) नुसार रक्कम प्रकरणाच्या परिस्थितीला अनुरूप असावी आणि अवाजवी नसावी, आणि पोलीस अधिकारी किंवा दंडाधिकाऱ्यांनी मागितलेला जामीन उच्च न्यायालय किंवा सत्र न्यायालय कमी करू शकते. प्रत्येक जामीनदाराने आपण यापूर्वी किती व्यक्तींसाठी जामीनदार राहिलो आहोत हेही जाहीर करावे लागते (कलम 486, पूर्वीचे कलम 441A CrPC)."
+  },
+  {
+   "p": "मोती राम वि. मध्य प्रदेश राज्य (1978) मध्ये सर्वोच्च न्यायालयाने ठरवले की जामिनात जामीनदारांसह किंवा जामीनदारांशिवाय स्वतःच्या बंधपत्रावरील सुटकेचाही समावेश होतो, आणि गरीब आरोपीच्या ऐपतीपलीकडे जामीनदार मागणे किंवा केवळ मालमत्ता दुसऱ्या जिल्ह्यात आहे म्हणून जामीनदार नाकारणे यावर टीका केली. इन रे: पॉलिसी स्ट्रॅटेजी फॉर ग्रँट ऑफ बेल (2023) मध्ये न्यायालयाने सांगितले की एका महिन्यात जामीन बंधपत्र सादर न झाल्यास न्यायालय स्वतःहून अटी शिथिल करण्याचा विचार करू शकते, आणि न्यायालयांनी स्थानिक जामीनदाराचा आग्रह टाळावा असे सुचवले."
+  },
+  {
+   "h": "रसिकलाल प्रकरणात सर्वोच्च न्यायालय काय म्हणाले"
+  },
+  {
+   "p": "रसिकलाल वि. किशोर खानचंद वाधवानी (2009) मध्ये सर्वोच्च न्यायालयाने जामीनपात्र गुन्ह्यातील जामिनाचा हक्क निरपेक्ष आणि अबाधित असल्याचे म्हटले. तो नाकारण्याचा विवेकाधिकार नाही; निवड फक्त वैयक्तिक बंधपत्र आणि जामीनदार यांच्यात आहे. असा जामीन देणारे न्यायालय तक्रारदाराला नोटीस देण्यास बांधील नाही, आणि केवळ तक्रारदाराचे म्हणणे ऐकले नाही या कारणावरून जामीन रद्द करता येत नाही."
+  },
+  {
+   "p": "मात्र हा हक्क म्हणजे मोकळीक नव्हे. सुटकेनंतर आरोपीच्या वर्तनामुळे निष्पक्ष खटल्याला बाधा येत असेल, उदाहरणार्थ साक्षीदारांना धमकावणे, तपासात हस्तक्षेप करणे, तत्सम गुन्हे करणे किंवा फरार होणे, तर उच्च न्यायालय आपल्या अंतर्निहित अधिकारांखाली (तेव्हाचे कलम 482 CrPC, आताचे कलम 528 BNSS) असा जामीन रद्द करू शकते."
+  },
+  {
+   "h": "पोलीस ठाण्यात आणि दंडाधिकाऱ्यांसमोर व्यावहारिक पावले"
+  },
+  {
+   "ul": [
+    "FIR किंवा अटक पंचनाम्यातील प्रत्येक कलम पहिल्या अनुसूचीशी पडताळून पाहा. एक जरी कलम अजामीनपात्र असेल तर कलम 478 त्या प्रकरणाला लागू होत नाही.",
+    "पोलीस ठाण्यात प्रभारी अधिकाऱ्याकडे जामिनावर सुटकेची मागणी करा आणि ओळख व पत्त्याच्या पुराव्यासह जामीनदार तयार ठेवा.",
+    "व्यक्तीची सुटका न होता तिला दंडाधिकाऱ्यांसमोर हजर केले, तर तेथे कलम 478 अंतर्गत जामीन अर्ज करा; जामीन दिल्यावर दंडाधिकाऱ्यांनी तिची सुटका केलीच पाहिजे.",
+    "जामीनदार मिळत नसेल तर वैयक्तिक बंधपत्रावर सुटकेची मागणी करा; एक आठवडा कोठडीत गेल्यानंतर निर्धनतेच्या गृहीतकाचा आधार घ्या.",
+    "ठरवलेली रक्कम व्यक्तीच्या ऐपतीपलीकडे असेल तर कलम 484(2) अंतर्गत सत्र न्यायालय किंवा उच्च न्यायालयाकडे ती कमी करण्यासाठी अर्ज करा.",
+    "सुटकेनंतर प्रत्येक तारखेला हजर राहा आणि पोलिसांच्या प्रत्येक नोटिशीला प्रतिसाद द्या; हजर राहणे खरोखरच अशक्य असल्यास आधीच न्यायालयाकडे अर्ज करा."
+   ]
+  },
+  {
+   "p": "सहसा उपयोगी पडणारी कागदपत्रे:"
+  },
+  {
+   "ul": [
+    "उपलब्ध असल्यास FIR, अटक पंचनामा किंवा नोटिशीची प्रत.",
+    "आरोपीचा ओळख व पत्त्याचा पुरावा.",
+    "जामीनदाराचा ओळख व पत्त्याचा पुरावा, आणि आवश्यकतेनुसार मालमत्ता, पगार किंवा बँक कागदपत्रांसारखा ऐपतीचा पुरावा.",
+    "त्याच प्रकरणातील यापूर्वीच्या कोणत्याही जामीन आदेशाची प्रत."
+   ]
+  },
+  {
+   "h": "सामान्य चुका"
+  },
+  {
+   "ul": [
+    "जामीनपात्र गुन्हा म्हणजे अटक नाही किंवा प्रकरणच नाही असे गृहीत धरणे. जामीन म्हणजे केवळ सुटका; तपास आणि खटला सुरूच राहतात.",
+    "प्रकरणात नवीन कलमे जोडली गेल्यावर पुन्हा तपासणी न करणे.",
+    "अधिकृत प्रक्रियेबाहेर पैसे देणे. बंधपत्र हे हमीपत्र आहे, शुल्क नव्हे, आणि कलम 490 (पूर्वीचे कलम 445 CrPC) अंतर्गत परवानगी असलेल्या कोणत्याही रोख ठेवीची पावती घ्यावी.",
+    "न्यायालयाच्या तारखा चुकवणे, ज्यामुळे कलम 478(2) अंतर्गत जामीन नाकारला जाऊ शकतो आणि बंधपत्राची रक्कम वसूल होऊ शकते.",
+    "दायित्व न समजता जामीनदार राहणे. कलम 491 नुसार जामीनदाराकडून दंड वसूल करता येतो, आणि त्याने तो न भरल्यास त्याला सहा महिन्यांपर्यंत दिवाणी कारावास होऊ शकतो."
+   ]
+  },
+  {
+   "h": "तक्रारदार आणि पीडितांची बाजू"
+  },
+  {
+   "p": "तक्रारदाराला जामीनपात्र गुन्ह्यातील जामीन अन्यायकारक वाटू शकतो, पण तो निर्दोषत्वाचा निष्कर्ष नाही आणि त्याने प्रकरण संपत नाही. तक्रारदार पोलिसांना मदत करणे, साक्ष देणे आणि कार्यवाहीचा पाठपुरावा करणे सुरू ठेवू शकतो. आरोपीने साक्षीदारांना धमकावले किंवा स्वातंत्र्याचा गैरवापर केला, तर ही बाब पोलीस व न्यायालयाच्या निदर्शनास आणता येते, आणि उच्च न्यायालयाकडे जामीन रद्द करण्याची मागणी करता येते. तथ्यांवरून प्रत्यक्षात अधिक गंभीर, अजामीनपात्र गुन्हा उघड होत असेल, तर ती सामग्री तपास अधिकाऱ्यासमोर ठेवणे हा योग्य मार्ग आहे."
+  },
+  {
+   "h": "निष्कर्ष"
+  },
+  {
+   "p": "जामीनपात्र गुन्ह्यांत कायदा स्पष्ट आहे: जामीन देण्यास तयार असलेल्या व्यक्तीची सुटका झालीच पाहिजे, आणि केवळ गरिबीमुळे तिला कोठडीत राहावे लागू नये. या हक्कासोबत आवश्यक तेव्हा हजर राहण्याचे आणि तपास व खटल्याचा आदर करण्याचे कर्तव्यही येते. या मालिकेतील पुढील भाग अजामीनपात्र गुन्ह्यांतील जामिनाचा विचार करतील. हा लेख केवळ सर्वसाधारण माहितीसाठी आहे, आणि योग्य मार्ग प्रत्येक प्रकरणातील तथ्यांवर अवलंबून असतो."
+  }
+ ],
+ "hi": [
+  {
+   "p": "पिछले सप्ताह के लेख में भारतीय नागरिक सुरक्षा संहिता, 2023 (BNSS) के तहत ज़मानत का सामान्य ढाँचा बताया गया था। यह दूसरा भाग सबसे सरल, फिर भी अक्सर ग़लत समझी जाने वाली स्थिति को देखता है: ज़मानती अपराध के लिए गिरफ़्तार या न्यायालय के समक्ष लाया गया व्यक्ति। ऐसे में आरोपी को रिहाई का अधिकार है, और थाने का भारसाधक अधिकारी स्वयं ज़मानत दे सकता है। यह कैसे काम करता है, यह जानने से आरोपी, उसके परिवार और शिकायतकर्ता को समझ आता है कि थाने में और मजिस्ट्रेट के समक्ष क्या होना चाहिए।"
+  },
+  {
+   "h": "कोई अपराध ज़मानती कैसे होता है"
+  },
+  {
+   "p": "BNSS की धारा 2(1)(c) (पहले धारा 2(a) CrPC) ज़मानती अपराध की परिभाषा इस प्रकार देती है: वह अपराध जो पहली अनुसूची में ज़मानती दिखाया गया है, या जिसे किसी अन्य प्रवृत्त क़ानून ने ज़मानती बनाया है। हर अन्य अपराध ग़ैर-ज़मानती है। BNSS \"ज़मानत बंधपत्र\" को प्रतिभू सहित रिहाई के वचनपत्र के रूप में, और \"बंधपत्र\" को प्रतिभू रहित व्यक्तिगत बंधपत्र के रूप में भी परिभाषित करती है।"
+  },
+  {
+   "p": "पहली अनुसूची का भाग I भारतीय न्याय संहिता, 2023 (BNS) के अपराधों का धारावार वर्गीकरण करता है। उदाहरण के लिए, BNS की धारा 115(2) के तहत स्वेच्छा से चोट पहुँचाना (पहले धारा 323 IPC) ज़मानती है। जहाँ कोई विशेष क़ानून स्वयं अपराध का वर्गीकरण नहीं करता, वहाँ भाग II लागू होता है: तीन वर्ष से कम कारावास या केवल जुर्माने से दंडनीय अपराध ज़मानती हैं। ज़मानती और संज्ञेय अलग-अलग प्रश्न हैं, इसलिए FIR की हर धारा के लिए अनुसूची देखनी चाहिए।"
+  },
+  {
+   "h": "धारा 478 क्या कहती है"
+  },
+  {
+   "p": "BNSS की धारा 478, CrPC की धारा 436 के अनुरूप है। इसके मुख्य बिंदु हैं:"
+  },
+  {
+   "ul": [
+    "उप-धारा (1): ग़ैर-ज़मानती अपराध के आरोप से रहित व्यक्ति को थाने के भारसाधक अधिकारी ने बिना वारंट गिरफ़्तार या निरुद्ध किया हो, या वह न्यायालय के समक्ष उपस्थित हो या लाया जाए, और वह किसी भी चरण पर ज़मानत देने को तैयार हो, तो उसे ज़मानत पर रिहा किया जाएगा।",
+    "पहला परंतुक: अधिकारी या न्यायालय उसे बिना प्रतिभू के उपस्थिति के बंधपत्र पर रिहा कर सकता है, और यदि वह निर्धन है और प्रतिभू नहीं दे सकता, तो ऐसा करना अनिवार्य है।",
+    "स्पष्टीकरण: गिरफ़्तारी के एक सप्ताह के भीतर ज़मानत बंधपत्र न दे पाना यह मानने का पर्याप्त आधार है कि व्यक्ति निर्धन है।",
+    "दूसरा परंतुक: यह धारा शांति बनाए रखने की कार्यवाही में अंतरिम बंधपत्र से संबंधित धारा 135(3) (पहले धारा 116(3) CrPC) को, या ज़ब्ती के बाद बंधपत्र रद्द करने से संबंधित धारा 492 (पहले धारा 446A CrPC) को प्रभावित नहीं करती।",
+    "उप-धारा (2): यदि कोई व्यक्ति बंधपत्र के अनुसार अपेक्षित समय पर उपस्थित नहीं हुआ, तो उसी मामले में बाद में उपस्थित होने या लाए जाने पर न्यायालय उसे ज़मानत देने से इनकार कर सकता है; इसके अलावा धारा 491 (पहले धारा 446 CrPC) के तहत शास्ति वसूल की जा सकती है।"
+   ]
+  },
+  {
+   "h": "गिरफ़्तारी के समय ज़मानत के अधिकार की जानकारी"
+  },
+  {
+   "p": "BNSS की धारा 47(1) (पहले धारा 50(1) CrPC) के तहत बिना वारंट गिरफ़्तार व्यक्ति को गिरफ़्तारी के आधार बताए जाने चाहिए। धारा 47(2) (पहले धारा 50(2) CrPC) आगे कहती है कि यदि व्यक्ति पर ग़ैर-ज़मानती अपराध का आरोप नहीं है, तो पुलिस अधिकारी को उसे बताना होगा कि वह ज़मानत पर रिहा होने का हक़दार है और प्रतिभुओं की व्यवस्था कर सकता है।"
+  },
+  {
+   "p": "गिरफ़्तारी भी अपने-आप नहीं होती। पुलिस इसके बजाय BNSS की धारा 35(3) (पहले धारा 41A CrPC) के तहत उपस्थिति का नोटिस दे सकती है। नोटिस का पालन करने वाले व्यक्ति को आम तौर पर तब तक गिरफ़्तार नहीं किया जाता जब तक अधिकारी कारण दर्ज न करे, लेकिन नोटिस की अनदेखी से गिरफ़्तारी हो सकती है, इसलिए उसका हमेशा जवाब देना चाहिए।"
+  },
+  {
+   "h": "बंधपत्र, प्रतिभू और राशि"
+  },
+  {
+   "p": "रिहाई से पहले अधिकारी या न्यायालय BNSS की धारा 485 (पहले धारा 441 CrPC) के तहत राशि तय करता है। व्यक्ति बंधपत्र निष्पादित करता है और आवश्यक होने पर एक या अधिक प्रतिभू यह वचन देते हैं कि वह उपस्थित होगा। धारा 484 (पहले धारा 440 CrPC) के अनुसार राशि मामले की परिस्थितियों के अनुरूप होनी चाहिए और अत्यधिक नहीं होनी चाहिए, और पुलिस अधिकारी या मजिस्ट्रेट द्वारा माँगी गई ज़मानत को उच्च न्यायालय या सत्र न्यायालय कम कर सकता है। हर प्रतिभू को यह भी घोषित करना होता है कि वह पहले कितने व्यक्तियों का प्रतिभू रह चुका है (धारा 486, पहले धारा 441A CrPC)।"
+  },
+  {
+   "p": "मोती राम बनाम मध्य प्रदेश राज्य (1978) में सर्वोच्च न्यायालय ने कहा कि ज़मानत में प्रतिभुओं सहित या उनके बिना अपने बंधपत्र पर रिहाई भी शामिल है, और ग़रीब आरोपी की हैसियत से कहीं अधिक प्रतिभू माँगने या केवल इसलिए प्रतिभू अस्वीकार करने की आलोचना की कि उसकी संपत्ति दूसरे ज़िले में है। इन रे: पॉलिसी स्ट्रैटेजी फ़ॉर ग्रांट ऑफ़ बेल (2023) में न्यायालय ने कहा कि यदि एक महीने में ज़मानत बंधपत्र प्रस्तुत न हों, तो न्यायालय स्वयं शर्तों में ढील देने पर विचार कर सकता है, और न्यायालयों से स्थानीय प्रतिभू पर ज़ोर न देने को कहा।"
+  },
+  {
+   "h": "रसिकलाल मामले में सर्वोच्च न्यायालय ने क्या कहा"
+  },
+  {
+   "p": "रसिकलाल बनाम किशोर खानचंद वाधवानी (2009) में सर्वोच्च न्यायालय ने ज़मानती अपराध में ज़मानत के अधिकार को पूर्ण और अपरिहार्य बताया। इसे नकारने का कोई विवेक नहीं है; चुनाव केवल व्यक्तिगत बंधपत्र और प्रतिभुओं के बीच है। ऐसी ज़मानत देने वाला न्यायालय शिकायतकर्ता को नोटिस देने के लिए बाध्य नहीं है, और केवल इस आधार पर ज़मानत रद्द नहीं की जा सकती कि शिकायतकर्ता को सुना नहीं गया।"
+  },
+  {
+   "p": "फिर भी यह अधिकार कोई खुली छूट नहीं है। यदि रिहाई के बाद आरोपी का आचरण निष्पक्ष विचारण को प्रभावित करता है, जैसे गवाहों को धमकाना, जाँच में हस्तक्षेप करना, वैसे ही अपराध करना या फ़रार होना, तो उच्च न्यायालय अपनी अंतर्निहित शक्तियों (तब धारा 482 CrPC, अब धारा 528 BNSS) के तहत ऐसी ज़मानत रद्द कर सकता है।"
+  },
+  {
+   "h": "थाने में और मजिस्ट्रेट के समक्ष व्यावहारिक कदम"
+  },
+  {
+   "ul": [
+    "FIR या गिरफ़्तारी मेमो की हर धारा को पहली अनुसूची से मिलाएँ। यदि एक भी धारा ग़ैर-ज़मानती है, तो धारा 478 उस मामले पर लागू नहीं होती।",
+    "थाने में भारसाधक अधिकारी से ज़मानत पर रिहाई की माँग करें और पहचान व पते के प्रमाण के साथ प्रतिभू तैयार रखें।",
+    "यदि व्यक्ति को रिहा किए बिना मजिस्ट्रेट के समक्ष पेश किया जाए, तो वहाँ धारा 478 के तहत ज़मानत आवेदन करें; ज़मानत देने पर मजिस्ट्रेट को उसे रिहा करना ही होगा।",
+    "यदि प्रतिभू की व्यवस्था न हो सके, तो व्यक्तिगत बंधपत्र पर रिहाई माँगें; एक सप्ताह हिरासत में रहने के बाद निर्धनता की उपधारणा का सहारा लें।",
+    "यदि तय राशि व्यक्ति की हैसियत से बाहर है, तो धारा 484(2) के तहत सत्र न्यायालय या उच्च न्यायालय में उसे कम कराने का आवेदन करें।",
+    "रिहाई के बाद हर तारीख़ पर उपस्थित हों और पुलिस के हर नोटिस का पालन करें; यदि उपस्थित होना सचमुच असंभव हो, तो पहले से न्यायालय में आवेदन करें।"
+   ]
+  },
+  {
+   "p": "आम तौर पर उपयोगी दस्तावेज़:"
+  },
+  {
+   "ul": [
+    "उपलब्ध हो तो FIR, गिरफ़्तारी मेमो या नोटिस की प्रति।",
+    "आरोपी की पहचान और पते का प्रमाण।",
+    "प्रतिभू की पहचान और पते का प्रमाण, और आवश्यकतानुसार संपत्ति, वेतन या बैंक दस्तावेज़ जैसा हैसियत का प्रमाण।",
+    "उसी मामले के किसी पिछले ज़मानत आदेश की प्रति।"
+   ]
+  },
+  {
+   "h": "आम ग़लतियाँ"
+  },
+  {
+   "ul": [
+    "यह मान लेना कि ज़मानती अपराध का अर्थ है न गिरफ़्तारी, न मुक़दमा। ज़मानत का अर्थ केवल रिहाई है; जाँच और विचारण जारी रहते हैं।",
+    "मामले में नई धाराएँ जुड़ने पर दोबारा जाँच न करना।",
+    "आधिकारिक प्रक्रिया से बाहर पैसे देना। बंधपत्र एक वचन है, शुल्क नहीं, और धारा 490 (पहले धारा 445 CrPC) के तहत अनुमत किसी भी नक़द जमा की रसीद लेनी चाहिए।",
+    "न्यायालय की तारीख़ें चूकना, जिससे धारा 478(2) के तहत ज़मानत से इनकार और बंधपत्र की राशि की वसूली हो सकती है।",
+    "दायित्व समझे बिना प्रतिभू बनना। धारा 491 के तहत प्रतिभू से शास्ति वसूल की जा सकती है, और भुगतान न करने पर उसे छह महीने तक के सिविल कारावास का सामना करना पड़ सकता है।"
+   ]
+  },
+  {
+   "h": "शिकायतकर्ता और पीड़ित का पक्ष"
+  },
+  {
+   "p": "शिकायतकर्ता को ज़मानती अपराध में ज़मानत अनुचित लग सकती है, लेकिन यह निर्दोषता का निष्कर्ष नहीं है और इससे मामला समाप्त नहीं होता। शिकायतकर्ता पुलिस की सहायता करना, गवाही देना और कार्यवाही पर नज़र रखना जारी रख सकता है। यदि आरोपी गवाहों को धमकाए या अपनी स्वतंत्रता का दुरुपयोग करे, तो यह बात पुलिस और न्यायालय के ध्यान में लाई जा सकती है, और उच्च न्यायालय से ज़मानत रद्द करने की माँग की जा सकती है। यदि तथ्यों से वास्तव में कोई अधिक गंभीर, ग़ैर-ज़मानती अपराध बनता है, तो सही रास्ता यह है कि वह सामग्री जाँच अधिकारी के समक्ष रखी जाए।"
+  },
+  {
+   "h": "निष्कर्ष"
+  },
+  {
+   "p": "ज़मानती अपराधों में क़ानून स्पष्ट है: ज़मानत देने को तैयार व्यक्ति को रिहा किया ही जाना चाहिए, और केवल ग़रीबी के कारण उसे हिरासत में नहीं रहना चाहिए। इस अधिकार के साथ आवश्यकता पड़ने पर उपस्थित होने और जाँच व विचारण का सम्मान करने का कर्तव्य भी जुड़ा है। इस शृंखला के आगे के भाग ग़ैर-ज़मानती अपराधों में ज़मानत पर विचार करेंगे। यह लेख केवल सामान्य जानकारी है, और सही रास्ता हर मामले के तथ्यों पर निर्भर करता है।"
+  }
+ ]
+}
